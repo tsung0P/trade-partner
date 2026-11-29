@@ -164,4 +164,15 @@ let rt=0;function renderLiq(force){if(!force&&Date.now()-rt<800)return;rt=Date.n
 $('liqfeed').innerHTML=liq.list.map(x=>'<div><span class="'+(x.long?'L':'S')+'">'+x.s.replace('USDT','')+' '+(x.long?'多單爆':'空單爆')+'</span><span>'+x.p+'｜'+fm(x.usd)+'U</span></div>').join('');
 const sym=$('lsym').value,b=liq.bins[sym];if(b){const rows=Object.entries(b).sort((a,c)=>(c[1].l+c[1].s)-(a[1].l+a[1].s)).slice(0,8).sort((a,c)=>c[0]-a[0]);const mx=Math.max(...rows.map(r=>r[1].l+r[1].s));$('liqhist').innerHTML='<div class="muted" style="font-size:12px;margin-bottom:6px">'+sym+'（跟上方選單同步），紅＝多單被清算，綠＝空單被清算</div>'+rows.map(([p,v])=>'<div style="display:flex;align-items:center;gap:6px;font-size:12px;margin:3px 0"><span style="width:70px">'+(+p).toFixed(2)+'</span><div style="flex:1;display:flex;height:10px"><i style="width:'+v.l/mx*100+'%;background:#f87171"></i><i style="width:'+v.s/mx*100+'%;background:#34d399"></i></div><span style="width:56px;text-align:right">'+fm(v.l+v.s)+'</span></div>').join('');}}
 show(+(localStorage.getItem('hub_tab2')||0));
-</script><script src="events.js"></script></body></html>
+</script><script src="events.js"></script>
+<script>
+(function(){
+var d=document.createElement('div');
+d.style.cssText='margin:12px;padding:12px;background:#181b22;border:1px solid #262b36;border-radius:14px;color:#e8eaed;font:15px -apple-system,sans-serif';
+d.innerHTML='<div style="font-size:13px;color:#8b93a1;margin-bottom:8px">我的助理</div>'
++'<a href="coach.html" style="display:inline-block;background:#2b6cff;color:#fff;text-decoration:none;border-radius:10px;padding:10px 16px;margin:0 8px 6px 0">嚴師</a>'
++'<a href="desk.html" style="display:inline-block;background:#1f7a52;color:#fff;text-decoration:none;border-radius:10px;padding:10px 16px;margin:0 8px 6px 0">同事</a>';
+document.body.insertBefore(d,document.body.firstChild);
+})();
+</script>
+</body></html>

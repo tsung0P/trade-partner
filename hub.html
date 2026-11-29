@@ -1,0 +1,167 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="交易中心"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#0b1220"><link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png"><link rel="icon" type="image/png" href="icon-512.png"><title>交易中心</title><style>*{box-sizing:border-box}html,body{margin:0;height:100%}body{background:#0b1220;color:#e2e8f0;font-family:-apple-system,Helvetica,sans-serif}
+.tab{display:none;padding:0 0 76px;min-height:100%}.tab.on{display:block}
+header{position:sticky;top:0;z-index:5;padding:calc(env(safe-area-inset-top) + 10px) 14px 8px;background:#111827;font-weight:700;display:flex;justify-content:space-between}header small{color:#64748b;font-weight:400}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#111827;border-top:1px solid #1e293b;padding-bottom:env(safe-area-inset-bottom);z-index:9}
+nav button{flex:1;padding:12px 0 10px;background:none;border:0;color:#64748b;font-size:12.5px}nav button.on{color:#38bdf8;font-weight:700}
+.card{background:#1e293b;margin:10px;border-radius:12px;padding:12px}.card h3{margin:0 0 8px;font-size:15px;color:#93c5fd}.card h4{margin:12px 0 4px;font-size:14px;color:#fbbf24}.card p{margin:4px 0;font-size:13px;line-height:1.7}
+.tvbox{margin:10px;border-radius:12px;overflow:hidden;background:#0f172a;min-height:80px}
+.row{display:flex;gap:6px;flex-wrap:wrap;padding:0 10px}.chip{padding:7px 12px;border-radius:16px;border:1px solid #334155;background:#1e293b;color:#94a3b8;font-size:13px}.chip.on{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
+.news a{display:block;color:#e2e8f0;text-decoration:none;padding:9px 0;border-bottom:1px solid #334155;font-size:14px;line-height:1.5}.news small{color:#64748b;display:block}
+.big{font-size:44px;font-weight:800;line-height:1}.kv{display:flex;justify-content:space-between;font-size:13px;padding:4px 0;gap:8px}.muted{color:#64748b}
+.bar{height:10px;border-radius:5px;background:linear-gradient(90deg,#ef4444,#f59e0b,#eab308,#84cc16,#22c55e);position:relative;margin:12px 0 6px}.bar i{position:absolute;top:-4px;width:4px;height:18px;background:#fff;border-radius:2px}
+.hist{display:flex;gap:2px;align-items:flex-end;height:46px;margin-top:8px}.hist b{flex:1;border-radius:2px 2px 0 0}
+.feed div{display:flex;justify-content:space-between;font-size:13px;padding:5px 0;border-bottom:1px solid #334155}.L{color:#f87171}.S{color:#34d399}
+select{padding:7px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#e2e8f0;font-size:14px}
+iframe{border:0;width:100%;height:calc(100vh - 150px);display:block}.btn{display:inline-block;padding:9px 14px;border-radius:8px;background:#2563eb;color:#fff;border:0;text-decoration:none;font-size:14px;margin:4px 6px 4px 0}.btn.g{background:#334155}
+table.ft{width:100%;border-collapse:collapse}.ft th,.ft td{padding:8px 4px;border-bottom:1px solid #334155;font-size:13px;text-align:right}.ft th:first-child,.ft td:first-child{text-align:left}.ft th{color:#94a3b8;font-weight:400}
+.up{color:#f87171}.dn{color:#34d399}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini{background:#0f172a;border-radius:10px;overflow:hidden}.mini small{display:block;padding:6px 8px 0;color:#94a3b8;font-size:12px}
+.read p{background:#0f172a;border-radius:8px;padding:8px 10px}.mac{background:#0f172a;border-radius:10px;padding:10px;margin:8px 0}.mac .v{font-size:24px;font-weight:800}.mac svg{display:block;margin-top:6px}
+.evd{border-top:1px solid #334155;padding:10px 0}.evd:first-child{border-top:0}.evd b.d{font-size:14px}.tg{padding:1px 7px;border-radius:4px;font-size:11px;background:#334155;color:#cbd5e1;margin-left:6px}.tg.now{background:#1d4ed8;color:#fff}
+.yv{display:flex;gap:10px;text-decoration:none;color:#e2e8f0}.yv img{width:128px;height:72px;border-radius:8px;object-fit:cover;background:#0f172a;flex:0 0 auto}.yv div{font-size:13.5px;line-height:1.5}.yv small{display:block;color:#64748b;margin-top:4px}.yh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.yh b{font-size:14px}</style></head><body><header><span id="ttl">總覽</span><small id="clock"></small></header>
+<section class="tab on" id="t0"><div class="tvbox" id="tape"></div>
+<div class="card"><h3>今日與明日高重要度事項</h3><div id="todayev" class="muted">載入中…</div></div>
+<div class="card"><h3>恐懼與貪婪指數（crypto）</h3><div id="fng" class="muted">載入中…</div></div>
+<div class="card"><h3>黃金 / 原油 / 美元 / 美債 / crypto / 股</h3><div id="mo" style="margin:-8px"></div></div>
+<div class="card"><h3>經濟日曆（利率、CPI、非農、官員講話）</h3><div id="cal" style="margin:-8px"></div></div></section>
+<section class="tab" id="t1"><div class="row" id="fsw" style="padding:8px 10px"></div><div id="fl"></div>
+<div id="fd" style="display:none">
+<div class="card"><h3>資金讀法（先看這個）</h3><p>「資金在哪」沒有單一答案，這頁分四層，可信度由高到低：<br><b>① 真實存量／槓桿</b>：穩定幣總量、比特幣合約未平倉量。<br><b>② 總體流動性</b>：美元淨流動性、日圓。<br><b>③ 價格輪動</b>：各類資產漲跌，是結果，不是資金帳本。<br><b>④ 官方流量</b>：ETF 淨流入流出，多數要付費。</p></div>
+<div class="card"><h3>② 總體流動性（每日自動更新）</h3><div id="macro" class="muted">載入中…</div></div>
+<div class="card"><h3>① crypto 資金（真實資料）</h3><div id="flowtb" class="muted">載入中…</div><p class="muted" style="font-size:12px">紅漲綠跌（台灣慣例）。最後一天含今日未收盤。黃金用幣安的 PAXG（黃金代幣）當代理。</p></div>
+<div class="card read"><h3>白話解讀（程式依上面數字自動產生）</h3><div id="flowread" class="muted">載入中…</div></div>
+<div class="card"><h3>穩定幣總量（近 60 天）</h3><div id="stab" class="muted">載入中…</div></div>
+<div class="card"><h3>③ 傳統資產輪動（TradingView 小圖）</h3><div class="row" id="rng" style="padding:0 0 8px"></div><div class="grid2" id="minis"></div><p class="muted" style="font-size:12px">股、債、金、原油、美元、房地產 REITs 的 ETF。切換期間就能比較誰強誰弱。</p></div>
+<div class="card"><h3>美股板塊熱力圖（資金在哪個產業）</h3><div id="heat2" style="margin:-8px"></div></div>
+<div class="card"><h3>④ ETF 流量與其他官方數據</h3><p>比特幣現貨 ETF 每日淨流入流出，要看專門網站：</p><a class="btn" target="_blank" href="https://www.coinglass.com/currencies/BTC/etf">Coinglass BTC ETF</a><a class="btn" target="_blank" href="https://farside.co.uk/btc/">Farside</a><a class="btn" target="_blank" href="https://www.ici.org/research/stats/mmf">ICI 貨幣基金</a><a class="btn" target="_blank" href="https://defillama.com/stablecoins">穩定幣總覽</a></div></div></section>
+<section class="tab" id="t2"><div class="row" id="isw" style="padding:8px 10px"></div>
+<div id="i0"><div id="evroot"><div class="card muted">載入中…</div></div></div>
+<div id="i1" style="display:none"><div class="card"><h3>事件</h3><div class="row" id="topics" style="padding:0 0 8px"></div><div id="news" class="news muted">選一個主題</div><p class="muted" style="font-size:12px">來源：Google 新聞聚合，已用關鍵字排除娛樂八卦。點標題開原文。這是關鍵字篩選，不代表一定重要或正確，請自己判斷。</p></div>
+<div class="card"><h3>TradingView 即時新聞</h3><div class="row" id="mk" style="padding:0 0 8px"></div><div id="tl" style="margin:-8px"></div></div></div>
+<div id="i2" style="display:none"><div id="ytlist"></div></div></section>
+<section class="tab" id="t3"><div class="card"><h3>槓桿情緒（幣安合約）</h3><div class="row" style="padding:0 0 8px"><select id="lsym"><option>BTCUSDT</option><option>ETHUSDT</option><option>SOLUSDT</option><option>XRPUSDT</option><option>DOGEUSDT</option></select></div><div id="lev" class="muted">載入中…</div></div>
+<div class="card"><h3>即時清算（幣安，連線後累計）</h3><div class="row" style="padding:0 0 8px"><select id="minv"><option value="0">全部</option><option value="10000">≥1萬U</option><option value="50000" selected>≥5萬U</option><option value="200000">≥20萬U</option></select><span id="ws" class="muted" style="align-self:center;font-size:12px"></span></div><div id="liqsum"></div><div id="liqfeed" class="feed"></div></div>
+<div class="card"><h3>本次連線清算價位分佈</h3><div id="liqhist" class="muted">等待清算資料…</div></div>
+<div class="card"><h3>清算地圖（完整版）</h3><p>真正的「預估清算熱力圖」需要付費資料，這裡做不到。想看就開下面的網站：</p><a class="btn" target="_blank" href="https://www.coinglass.com/pro/futures/LiquidationMap">Coinglass 清算地圖</a><a class="btn" target="_blank" href="https://www.coinglass.com/LiquidationData">清算統計</a></div>
+<div class="card"><h3>crypto 熱力圖</h3><div id="heat" style="margin:-8px"></div></div></section>
+<section class="tab" id="t4"><div class="row" id="lsw" style="padding:8px 10px"></div><div id="lf"></div></section>
+<section class="tab" id="t5"></section>
+<nav id="nav"><button data-t="0" class="on">總覽</button><button data-t="1">資金</button><button data-t="2">資訊</button><button data-t="3">清算</button><button data-t="4">學習</button><button data-t="5">日記</button></nav><script>
+const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const TITLES=['總覽','資金流動','資訊','清算','學習','交易日記'];const mounted={};
+function tv(el,name,cfg){el.innerHTML='';const w=document.createElement('div');w.className='tradingview-widget-container';const i=document.createElement('div');i.className='tradingview-widget-container__widget';w.appendChild(i);const s=document.createElement('script');s.src='https://s3.tradingview.com/external-embedding/embed-widget-'+name+'.js';s.async=true;s.text=JSON.stringify(cfg);w.appendChild(s);el.appendChild(w);}
+function show(k){document.querySelectorAll('.tab').forEach((t,i)=>t.classList.toggle('on',i==k));document.querySelectorAll('nav button').forEach((b,i)=>b.classList.toggle('on',i==k));$('ttl').textContent=TITLES[k];window.scrollTo(0,0);localStorage.setItem('hub_tab2',k);
+if(mounted[k])return;mounted[k]=1;
+if(k==1){buildFsw();flowSub(0);}
+if(k==2){buildIsw();infoSub(+(localStorage.getItem('hub_info')||0));}
+if(k==3){startLev();startLiq();tv($('heat'),'crypto-coins-heatmap',{dataSource:'Crypto',blockSize:'market_cap_calc',blockColor:'24h_close_change|5',locale:'zh_TW',symbolUrl:'',colorTheme:'dark',hasTopBar:false,isDataSetEnabled:false,isZoomEnabled:true,hasSymbolTooltip:true,isMonoSize:false,width:'100%',height:420});}
+if(k==4)buildLearn();
+if(k==5)$('t5').innerHTML='<iframe src="app.html"></iframe>';}
+$('nav').addEventListener('click',e=>{const b=e.target.closest('button');if(b)show(+b.dataset.t);});
+function ago(t){const m=Math.round((Date.now()-t)/60000);return m<60?m+' 分鐘前':m<1440?Math.round(m/60)+' 小時前':Math.round(m/1440)+' 天前';}
+setInterval(()=>{$('clock').textContent=new Date().toLocaleString('zh-TW',{hour12:false,month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit'});},1000);
+const ISW=['本週事件','新聞','YouTube'];
+function buildIsw(){$('isw').innerHTML=ISW.map((s,i)=>'<button class="chip" data-i="'+i+'">'+s+'</button>').join('');}
+function infoSub(i){localStorage.setItem('hub_info',i);document.querySelectorAll('#isw .chip').forEach((b,k)=>b.classList.toggle('on',k==i));['i0','i1','i2'].forEach((id,k)=>$(id).style.display=k==i?'block':'none');
+if(i==1&&!mounted.news){mounted.news=1;buildTopics();loadNews(TOPICS[0]);buildMk();tlMount('crypto');}
+if(i==2&&!mounted.yt){mounted.yt=1;loadYT();}}
+$('isw').addEventListener('click',e=>{const b=e.target.closest('button');if(b)infoSub(+b.dataset.i);});
+const YT=['82trade','giantcutie-k','giantcutie-ch','youtubercrypto','nickydnf','dump.money.earns.more.','bonnieblockchain','brainbrocrypto'];
+const YR={};
+async function prox(url){const ps=['https://api.allorigins.win/raw?url=','https://api.codetabs.com/v1/proxy?quest='];for(const p of ps){try{const r=await fetch(p+encodeURIComponent(url));if(r.ok){const t=await r.text();if(t&&t.length>500)return t;}}catch(e){}}throw 0;}
+async function ytId(h){const c=localStorage.getItem('yt_id_'+h);if(c)return c;const t=await prox('https://www.youtube.com/@'+h);const m=t.match(/"(?:channelId|externalId)":"(UC[\w-]{22})"/)||t.match(/channel\/(UC[\w-]{22})/);if(!m)throw 0;localStorage.setItem('yt_id_'+h,m[1]);return m[1];}
+async function ytLatest(h){const cc=localStorage.getItem('yt_c_'+h);if(cc){try{const o=JSON.parse(cc);if(Date.now()-o.t<1200000)return o.v;}catch(e){}}const id=await ytId(h);const r=await fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent('https://www.youtube.com/feeds/videos.xml?channel_id='+id));const d=await r.json();if(d.status!=='ok'||!d.items.length)throw 0;const it=d.items[0],g=String(it.guid||'').split(':').pop();const v={name:d.feed.title||h,title:it.title,link:it.link,thumb:it.thumbnail||('https://i.ytimg.com/vi/'+g+'/mqdefault.jpg'),ts:Date.parse(String(it.pubDate).replace(' ','T')+'Z')};localStorage.setItem('yt_c_'+h,JSON.stringify({t:Date.now(),v:v}));return v;}
+function ytRender(){const done=YT.filter(h=>YR[h]&&YR[h].v).sort((a,b)=>YR[b].v.ts-YR[a].v.ts),rest=YT.filter(h=>!(YR[h]&&YR[h].v));
+$('ytlist').innerHTML='<div class="card"><p class="muted" style="font-size:12px;margin:0">每位 KOL 顯示最新一支影片，依發布時間排序。點擊會開啟 YouTube。</p></div>'+done.map(h=>{const v=YR[h].v;return '<div class="card"><div class="yh"><b>'+esc(v.name)+'</b><a class="btn g" style="margin:0" target="_blank" href="https://www.youtube.com/@'+h+'">頻道</a></div><a class="yv" target="_blank" href="'+esc(v.link)+'"><img loading="lazy" src="'+esc(v.thumb)+'"><div>'+esc(v.title)+'<small>'+(isNaN(v.ts)?'':ago(v.ts))+'</small></div></a></div>';}).join('')+rest.map(h=>'<div class="card"><div class="yh"><b>@'+esc(h)+'</b><a class="btn g" style="margin:0" target="_blank" href="https://www.youtube.com/@'+h+'">開啟頻道</a></div><p class="muted" style="font-size:12.5px">'+(YR[h]&&YR[h].err?'暫時抓不到最新影片，請直接開頻道。':'載入中…')+'</p></div>').join('');}
+function loadYT(){ytRender();YT.forEach(h=>{YR[h]={};ytLatest(h).then(v=>{YR[h]={v:v};ytRender();}).catch(()=>{YR[h]={err:1};ytRender();});});}
+const FS=['板塊泡泡圖','資金數據'];
+function buildFsw(){$('fsw').innerHTML=FS.map((s,i)=>'<button class="chip" data-i="'+i+'">'+s+'</button>').join('');}
+function spark(v,col){const mn=Math.min(...v),mx=Math.max(...v),n=v.length;const pts=v.map((x,i)=>(i/(n-1)*300).toFixed(1)+','+(44-(x-mn)/(mx-mn||1)*40).toFixed(1)).join(' ');return '<svg viewBox="0 0 300 46" preserveAspectRatio="none" style="width:100%;height:46px"><polyline fill="none" stroke="'+col+'" stroke-width="2" points="'+pts+'"/></svg>';}
+function flowSub(i){document.querySelectorAll('#fsw .chip').forEach((b,k)=>b.classList.toggle('on',k==i));$('fl').style.display=i==0?'block':'none';$('fd').style.display=i==1?'block':'none';
+if(i==0&&!$('fl').firstChild){const f=document.createElement('iframe');f.src='flow.html';f.style.height='calc(100vh - 150px)';$('fl').appendChild(f);}
+if(i==1&&!mounted.fd){mounted.fd=1;loadMacro();loadFlow();buildRng();mountMinis('1M');tv($('heat2'),'stock-heatmap',{exchanges:[],dataSource:'SPX500',grouping:'sector',blockSize:'market_cap_basic',blockColor:'change',locale:'zh_TW',symbolUrl:'',colorTheme:'dark',hasTopBar:false,isDataSetEnabled:false,isZoomEnabled:true,hasSymbolTooltip:true,isMonoSize:false,width:'100%',height:420});}}
+$('fsw').addEventListener('click',e=>{const b=e.target.closest('button');if(b)flowSub(+b.dataset.i);});
+const dlt=(v,k)=>v.length>k?v[v.length-1]-v[v.length-1-k]:null;
+const sg=(x,d)=>x==null?'—':(x>=0?'+':'')+x.toFixed(d);
+function macroLiq(m){const v=m.v,now=v[v.length-1],w1=dlt(v,1),w4=dlt(v,4),w13=dlt(v,13);const lab=w4==null?'':w4>0.1?'近 4 週擴張，對風險資產偏友善':w4<-0.1?'近 4 週收縮，對風險資產偏逆風':'近 4 週大致持平';
+return '<div class="mac"><h4 style="margin:0 0 4px">美元淨流動性</h4><div class="v">'+now.toFixed(2)+' 兆美元</div><div class="kv"><span>1週 / 4週 / 13週變化（十億美元）</span><b>'+sg(w1==null?null:w1*1000,0)+' / '+sg(w4==null?null:w4*1000,0)+' / '+sg(w13==null?null:w13*1000,0)+'</b></div>'+spark(v,'#38bdf8')+'<p>'+lab+'。</p><p class="muted" style="font-size:12px">算法：聯準會總資產 − 財政部帳戶（TGA）− 隔夜逆回購（RRP）。可以想成「真正流進金融市場的美元水位」。更新日 '+m.t[m.t.length-1]+'。門檻（±1,000 億）是我自己訂的參考值，不是官方指標。</p></div>';}
+function macroJpy(m){const c=m.c,now=c[c.length-1],d5=c.length>5?(now/c[c.length-6]-1)*100:null,d20=c.length>20?(now/c[c.length-21]-1)*100:null;const lab=d5!=null&&d5<=-3?'⚠ 近 5 日日圓急升超過 3%：日圓套利有平倉壓力，風險資產容易同步下跌（類似 2024 年 8 月的情境）。':d5!=null&&d5<=-1.5?'近 5 日日圓明顯走強，值得留意。':d20!=null&&d20>3?'近 20 日日圓持續走弱：借日圓投資的成本較低，套利環境偏穩。':'日圓近期沒有劇烈波動。';
+return '<div class="mac"><h4 style="margin:0 0 4px">日圓（美元兌日圓）</h4><div class="v">'+now.toFixed(2)+'</div><div class="kv"><span>近 5 日 / 20 日變化</span><b>'+sg(d5,1)+'% / '+sg(d20,1)+'%</b></div>'+spark(c.slice(-90),'#fb923c')+'<p>'+lab+'</p><p class="muted" style="font-size:12px">數字下降＝日圓升值。日圓套利：借低利率的日圓去買其他資產，日圓突然升值或日本利率上升時，會被迫賣出這些資產還錢。資料：'+m.src+'。</p></div>';}
+async function loadMacro(){try{const r=await fetch('flow-data.json?'+Date.now(),{cache:'no-store'}),d=await r.json(),M=d.macro||{};let h='';if(M.liq&&M.liq.v.length>14)h+=macroLiq(M.liq);if(M.jpy&&M.jpy.c.length>25)h+=macroJpy(M.jpy);$('macro').innerHTML=h?h+'<p class="muted" style="font-size:12px">資料檔更新：'+String(d.updated).slice(0,16).replace('T',' ')+' UTC（每個交易日自動更新）。貨幣基金規模因資料站擋住自動讀取，請點下方 ICI 連結查看。</p>':'尚未取得總體流動性資料。請等每日自動更新跑完，或到 GitHub 的 Actions 頁面看有沒有錯誤。';}catch(e){$('macro').textContent='讀不到資料檔 flow-data.json，請確認每日自動更新已經跑過。';}}
+const SUB=[['course.html','課程'],['systems.html','圖表分析'],['exam.html','系統考試'],['prep.html','機構考試']];
+function buildLearn(){$('lsw').innerHTML=SUB.map((s,i)=>'<button class="chip" data-i="'+i+'">'+s[1]+'</button>').join('');learnSub(+(localStorage.getItem('hub_sub2')||0));}
+function learnSub(i){localStorage.setItem('hub_sub2',i);document.querySelectorAll('#lsw .chip').forEach((b,k)=>b.classList.toggle('on',k==i));SUB.forEach((s,k)=>{let f=document.getElementById('lf'+k);if(!f&&k==i){f=document.createElement('iframe');f.id='lf'+k;f.src=s[0];$('lf').appendChild(f);}if(f)f.style.display=k==i?'block':'none';});}
+$('lsw').addEventListener('click',e=>{const b=e.target.closest('button');if(b)learnSub(+b.dataset.i);});
+tv($('tape'),'ticker-tape',{symbols:[{proName:'BITSTAMP:BTCUSD',title:'BTC'},{proName:'BITSTAMP:ETHUSD',title:'ETH'},{proName:'OANDA:XAUUSD',title:'黃金'},{proName:'TVC:USOIL',title:'原油'},{proName:'TVC:DXY',title:'美元指數'},{proName:'FOREXCOM:SPXUSD',title:'S&P500'},{proName:'TVC:US10Y',title:'美債10年'}],showSymbolLogo:true,colorTheme:'dark',isTransparent:true,displayMode:'adaptive',locale:'zh_TW'});
+tv($('mo'),'market-overview',{colorTheme:'dark',dateRange:'1D',showChart:true,locale:'zh_TW',width:'100%',height:520,isTransparent:true,showSymbolLogo:true,showFloatingTooltip:false,tabs:[{title:'商品/美元',symbols:[{s:'OANDA:XAUUSD',d:'黃金'},{s:'TVC:USOIL',d:'WTI原油'},{s:'TVC:UKOIL',d:'布蘭特原油'},{s:'TVC:DXY',d:'美元指數'},{s:'TVC:US10Y',d:'美債10年'},{s:'OANDA:XAGUSD',d:'白銀'}]},{title:'crypto',symbols:[{s:'BITSTAMP:BTCUSD',d:'BTC'},{s:'BITSTAMP:ETHUSD',d:'ETH'},{s:'COINBASE:SOLUSD',d:'SOL'},{s:'BITSTAMP:XRPUSD',d:'XRP'}]},{title:'股市',symbols:[{s:'FOREXCOM:SPXUSD',d:'S&P 500'},{s:'FOREXCOM:NSXUSD',d:'那斯達克100'},{s:'NASDAQ:NVDA',d:'輝達'},{s:'NASDAQ:TSLA',d:'特斯拉'},{s:'NASDAQ:COIN',d:'Coinbase'}]}]});
+tv($('cal'),'events',{colorTheme:'dark',isTransparent:true,width:'100%',height:520,locale:'zh_TW',importanceFilter:'0,1',countryFilter:'us,eu,jp,cn,tw'});
+const FC=v=>v<25?['極度恐懼','#ef4444']:v<45?['恐懼','#f59e0b']:v<55?['中性','#eab308']:v<75?['貪婪','#84cc16']:['極度貪婪','#22c55e'];
+async function loadFng(){try{const r=await fetch('https://api.alternative.me/fng/?limit=30'),d=(await r.json()).data;const v=+d[0].value,c=FC(v);const at=i=>d[i]?+d[i].value:null;
+$('fng').innerHTML='<div style="display:flex;align-items:flex-end;gap:12px"><div class="big" style="color:'+c[1]+'">'+v+'</div><div style="font-size:18px;font-weight:700;color:'+c[1]+'">'+c[0]+'</div></div><div class="bar"><i style="left:calc('+v+'% - 2px)"></i></div><div class="kv"><span>昨天</span><b>'+at(1)+' '+FC(at(1))[0]+'</b></div><div class="kv"><span>一週前</span><b>'+at(7)+' '+FC(at(7))[0]+'</b></div><div class="kv"><span>一個月前</span><b>'+at(29)+' '+FC(at(29))[0]+'</b></div><div class="hist">'+d.slice().reverse().map(x=>'<b title="'+x.value+'" style="height:'+Math.max(4,x.value*0.46)+'px;background:'+FC(+x.value)[1]+'"></b>').join('')+'</div><div class="muted" style="font-size:12px;margin-top:4px">近 30 天（左舊右新）。極度恐懼常見於接近低點，但可以持續很久，不是單獨的買點。</div>';}catch(e){$('fng').textContent='抓不到資料，稍後重整。';}}
+loadFng();
+const BH=['https://api.binance.com','https://data-api.binance.vision'];
+async function bget(p){for(const h of BH){try{const r=await fetch(h+p);if(r.ok)return await r.json();}catch(e){}}throw 0;}
+const pc=(a,b)=>b?(a/b-1)*100:null;
+function ret(c){const n=c.length-1;return{d1:pc(c[n],c[n-1]),d7:pc(c[n],c[n-7]),d30:pc(c[n],c[n-30]),d90:c.length>90?pc(c[n],c[n-90]):null};}
+const cell=v=>v==null||isNaN(v)?'<td class="muted">—</td>':'<td class="'+(v>=0?'up':'dn')+'">'+(v>=0?'+':'')+v.toFixed(1)+'%</td>';
+async function loadFlow(){const R={};const tasks=[['btc','BTCUSDT','比特幣 BTC'],['eth','ETHUSDT','以太幣 ETH'],['gold','PAXGUSDT','黃金（PAXG 代幣）']];
+await Promise.all(tasks.map(async t=>{try{const k=await bget('/api/v3/klines?symbol='+t[1]+'&interval=1d&limit=100');R[t[0]]={name:t[2],...ret(k.map(x=>+x[4]))};}catch(e){}}));
+try{const r=await fetch('https://stablecoins.llama.fi/stablecoincharts/all');const d=await r.json();const v=d.map(x=>+x.totalCirculatingUSD.peggedUSD).filter(x=>x>0);R.stable={name:'穩定幣總量（場邊子彈）',...ret(v),now:v[v.length-1],series:v.slice(-60)};}catch(e){}
+try{const o=await fetch('https://fapi.binance.com/futures/data/openInterestHist?symbol=BTCUSDT&period=1d&limit=31').then(r=>r.json());const v=o.map(x=>+x.sumOpenInterestValue);R.oi={name:'BTC 合約未平倉量（槓桿資金）',d1:pc(v[v.length-1],v[v.length-2]),d7:pc(v[v.length-1],v[v.length-8]),d30:pc(v[v.length-1],v[0]),d90:null};}catch(e){}
+renderFlow(R);}
+function renderFlow(R){const keys=['btc','eth','gold','stable','oi'].filter(k=>R[k]);if(!keys.length){$('flowtb').textContent='資料抓不到（網路或地區限制），稍後重整。';$('flowread').textContent='無資料';return;}
+$('flowtb').innerHTML='<table class="ft"><tr><th>資產</th><th>1日</th><th>7日</th><th>30日</th><th>90日</th></tr>'+keys.map(k=>'<tr><td>'+R[k].name+'</td>'+cell(R[k].d1)+cell(R[k].d7)+cell(R[k].d30)+cell(R[k].d90)+'</tr>').join('')+'</table>';
+$('flowread').innerHTML=readFlow(R).map(x=>'<p>'+x+'</p>').join('');
+if(R.stable){const s=R.stable.series,mx=Math.max(...s),mn=Math.min(...s);$('stab').innerHTML='<div class="kv"><span>目前總量</span><b>'+(R.stable.now/1e9).toFixed(1)+' B 美元</b></div><div class="hist">'+s.map(x=>'<b style="height:'+Math.max(4,(x-mn)/(mx-mn||1)*42+4)+'px;background:#38bdf8"></b>').join('')+'</div><div class="muted" style="font-size:12px;margin-top:4px">資料：DefiLlama。穩定幣變多＝有更多美元準備好進場；變少＝有人把幣換回法幣離場。</div>';}else $('stab').textContent='抓不到穩定幣資料。';}
+function readFlow(R){const L=[],b=R.btc,g=R.gold,s=R.stable,o=R.oi;
+if(s&&b){if(s.d30>1&&b.d30>0)L.push('穩定幣 30 日增加 '+s.d30.toFixed(1)+'%，比特幣同步上漲：場外資金在流入 crypto 市場（順風）。');else if(s.d30>1)L.push('穩定幣增加但幣價沒漲：資金在場邊等待，還沒進場，可能是觀望或底部醞釀。');else if(s.d30<-1&&b.d30<0)L.push('穩定幣 30 日減少 '+Math.abs(s.d30).toFixed(1)+'%，幣價也跌：資金在撤出 crypto 市場（逆風）。');else if(s.d30<-1)L.push('穩定幣減少但幣價上漲：上漲靠槓桿與換手，缺少新增資金，要小心。');else L.push('穩定幣總量 30 日變化在 ±1% 內，資金面沒有明顯進出。');}
+if(b&&g){if(g.d30>b.d30+5)L.push('黃金代幣近 30 日明顯強過比特幣（'+g.d30.toFixed(1)+'% 對 '+b.d30.toFixed(1)+'%）：資金偏避險。');else if(b.d30>g.d30+5)L.push('比特幣近 30 日強過黃金（'+b.d30.toFixed(1)+'% 對 '+g.d30.toFixed(1)+'%）：風險偏好較高。');else L.push('比特幣與黃金近 30 日差距不大，沒有明顯的避險或冒險偏向。');}
+if(o&&b){if(o.d7>5&&b.d7<0)L.push('近 7 日價格下跌、未平倉量增加 '+o.d7.toFixed(1)+'%：新空單進場或多單被套，下跌有槓桿在推。');else if(o.d7<-5&&b.d7<0)L.push('近 7 日價格下跌、未平倉量減少：槓桿在退場（停損與清算），賣壓可能接近尾聲。');else if(o.d7>5&&b.d7>0)L.push('近 7 日價格上漲、未平倉量增加：槓桿在追多，過熱時容易被洗。');else L.push('槓桿資金近 7 日沒有明顯變化。');}
+L.push('<span class="muted">以上是依幾個指標寫死的規則，不是預測。資金面只能當背景，進場仍要看你的交易系統。</span>');return L;}
+const RNG=[['1D','1日'],['1M','1個月'],['3M','3個月'],['12M','1年']];
+function buildRng(){$('rng').innerHTML=RNG.map((r,i)=>'<button class="chip'+(i==1?' on':'')+'" data-r="'+r[0]+'">'+r[1]+'</button>').join('');}
+$('rng').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#rng .chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');mountMinis(b.dataset.r);});
+const MINI=[['AMEX:SPY','美股大盤 SPY'],['NASDAQ:QQQ','科技股 QQQ'],['NASDAQ:TLT','美國長債 TLT'],['AMEX:GLD','黃金 GLD'],['AMEX:USO','原油 USO'],['AMEX:UUP','美元 UUP'],['AMEX:VNQ','房地產 REITs VNQ'],['BITSTAMP:BTCUSD','比特幣 BTC']];
+function mountMinis(r){$('minis').innerHTML=MINI.map((m,i)=>'<div class="mini"><small>'+m[1]+'</small><div id="mn'+i+'"></div></div>').join('');MINI.forEach((m,i)=>tv($('mn'+i),'mini-symbol-overview',{symbol:m[0],width:'100%',height:200,locale:'zh_TW',dateRange:r,colorTheme:'dark',isTransparent:true,autosize:false,largeChartUrl:''}));}
+const NOISE=' -娛樂 -八卦 -明星 -藝人 -體育 -球賽';
+const TOPICS=[
+{n:'川普動向',q:'川普 (關稅 OR 制裁 OR 戰爭 OR 聯準會 OR 比特幣 OR 加密 OR 行政命令 OR 減稅 OR 原油)'+NOISE},
+{n:'美國官方公告',q:'(site:home.treasury.gov OR site:sec.gov OR site:whitehouse.gov OR site:federalreserve.gov) when:7d'},
+{n:'AI科技股',q:'(AI OR 人工智慧 OR 晶片 OR 半導體 OR 資料中心 OR OpenAI OR 輝達) (股價 OR 財報 OR 出口管制 OR 投資 OR 營收 OR 泡沫 OR 資本支出)'+NOISE},
+{n:'美國大公司',q:'(蘋果 OR 微軟 OR 輝達 OR 谷歌 OR Alphabet OR 亞馬遜 OR Meta OR 特斯拉 OR 博通 OR 波克夏) (財報 OR 股價 OR 市值 OR 裁員 OR 反壟斷 OR 收購 OR 監管)'+NOISE},
+{n:'台積電',q:'台積電 (股價 OR 財報 OR 營收 OR 先進製程 OR 美國設廠 OR 出口管制 OR 關稅 OR 輝達 OR 外資)'+NOISE},
+{n:'黃仁勳',q:'黃仁勳 (輝達 OR NVIDIA OR 晶片 OR AI OR 中國 OR 出口 OR 訂單 OR 財報 OR 聽證會)'+NOISE},
+{n:'貝佐斯',q:'貝佐斯 (亞馬遜 OR Amazon OR 藍色起源 OR 投資 OR 出售股票 OR 減持 OR 華盛頓郵報)'+NOISE},
+{n:'Anthropic',q:'(Anthropic OR Claude) (融資 OR 估值 OR 投資 OR 合作 OR 晶片 OR 監管 OR 訴訟 OR 營收 OR 版權)'+NOISE},
+{n:'馬斯克',q:'馬斯克 (特斯拉 OR SpaceX OR 比特幣 OR 狗狗幣 OR 政府 OR 川普 OR 監管 OR 補貼 OR 投資 OR 股東大會)'+NOISE},
+{n:'戰爭地緣',q:'(戰爭 OR 開戰 OR 飛彈 OR 空襲 OR 制裁 OR 停火 OR 荷莫茲 OR 台海 OR 烏克蘭 OR 以色列 OR 伊朗)'+NOISE},
+{n:'駭客資安',q:'(駭客 OR 被盜 OR 漏洞 OR 資安事件 OR 勒索) (交易所 OR 加密 OR 銀行 OR 央行 OR 支付 OR 基礎設施)'+NOISE},
+{n:'民主黨／國會',q:'(民主黨 OR 國會 OR 參議院 OR 眾議院) (預算 OR 政府關門 OR 債務上限 OR 稅 OR 加密法案 OR 制裁 OR 關稅 OR 彈劾)'+NOISE},
+{n:'索羅斯',q:'(索羅斯 OR Soros) (基金 OR 做空 OR 投資 OR 捐款 OR 政治 OR 市場)'+NOISE},
+{n:'做空基金',q:'(做空報告 OR 做空機構 OR 避險基金 OR 禁止放空 OR 空頭 OR 軋空) (美國 OR 美股 OR 公司 OR 加密)'+NOISE}];
+function buildTopics(){$('topics').innerHTML=TOPICS.map((t,i)=>'<button class="chip'+(i?'':' on')+'" data-i="'+i+'">'+t.n+'</button>').join('');}
+$('topics').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#topics .chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');loadNews(TOPICS[+b.dataset.i]);});
+function fallbackLink(t){return '<a class="btn" target="_blank" href="https://news.google.com/search?q='+encodeURIComponent(t.q)+'&hl=zh-TW">直接開 Google 新聞：'+esc(t.n)+'</a>';}
+async function loadNews(t){$('news').innerHTML='載入中…';const rss='https://news.google.com/rss/search?q='+encodeURIComponent(t.q+(t.q.indexOf('when:')<0?' when:3d':''))+'&hl=zh-TW&gl=TW&ceid=TW:zh-Hant';
+try{const r=await fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(rss));const d=await r.json();if(d.status!=='ok'||!d.items.length)throw 0;
+$('news').innerHTML=d.items.slice(0,20).map(i=>{const tt=i.title.split(' - '),src=tt.length>1?tt.pop():'';const ms=Date.parse(String(i.pubDate).replace(' ','T')+'Z');return '<a target="_blank" href="'+esc(i.link)+'">'+esc(tt.join(' - '))+'<small>'+esc(src)+'　'+(isNaN(ms)?'':ago(ms))+'</small></a>';}).join('');}
+catch(e){$('news').innerHTML='這個主題最近沒有結果，或新聞服務暫時抓不到。<br>'+fallbackLink(t);}}
+const MK=[['crypto','crypto'],['stock','股票'],['forex','外匯'],['index','指數'],['futures','期貨']];
+function buildMk(){$('mk').innerHTML=MK.map((m,i)=>'<button class="chip'+(i?'':' on')+'" data-m="'+m[0]+'">'+m[1]+'</button>').join('');}
+function tlMount(m){tv($('tl'),'timeline',{feedMode:'market',market:m,colorTheme:'dark',isTransparent:true,displayMode:'regular',width:'100%',height:520,locale:'zh_TW'});}
+$('mk').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#mk .chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');tlMount(b.dataset.m);});
+const fm=n=>n>=1e8?(n/1e8).toFixed(2)+'億':n>=1e4?(n/1e4).toFixed(1)+'萬':n.toFixed(0);
+async function loadLev(){const s=$('lsym').value,B='https://fapi.binance.com';try{const [a,b,c,d]=await Promise.all([fetch(B+'/fapi/v1/premiumIndex?symbol='+s).then(r=>r.json()),fetch(B+'/fapi/v1/openInterest?symbol='+s).then(r=>r.json()),fetch(B+'/futures/data/globalLongShortAccountRatio?symbol='+s+'&period=1h&limit=1').then(r=>r.json()),fetch(B+'/futures/data/topLongShortPositionRatio?symbol='+s+'&period=1h&limit=1').then(r=>r.json())]);
+const fr=+a.lastFundingRate*100,oi=+b.openInterest*+a.markPrice,g=c[0],t=d[0];
+$('lev').innerHTML='<div class="kv"><span>標記價</span><b>'+(+a.markPrice).toFixed(2)+'</b></div><div class="kv"><span>資金費率</span><b class="'+(fr>0.03?'L':fr<0?'S':'')+'">'+fr.toFixed(4)+'%</b></div><div class="kv"><span>未平倉量(約)</span><b>'+fm(oi)+' U</b></div>'+(g?'<div class="kv"><span>散戶多空帳戶比</span><b>'+(+g.longShortRatio).toFixed(2)+'（多 '+(g.longAccount*100).toFixed(0)+'% / 空 '+(g.shortAccount*100).toFixed(0)+'%）</b></div>':'')+(t?'<div class="kv"><span>大戶多空持倉比</span><b>'+(+t.longShortRatio).toFixed(2)+'（多 '+(t.longAccount*100).toFixed(0)+'% / 空 '+(t.shortAccount*100).toFixed(0)+'%）</b></div>':'')+'<p class="muted" style="font-size:12px">資金費率偏高代表多頭擁擠、容易被洗；為負代表空頭擁擠。每小時更新比例。</p>';}catch(e){$('lev').textContent='抓不到幣安合約資料（網路或地區限制）。';}}
+function startLev(){loadLev();$('lsym').onchange=()=>{loadLev();renderLiq(true);};setInterval(loadLev,60000);}
+const liq={long:0,short:0,n:0,list:[],bins:{}};let ws=null;
+function startLiq(){const urls=['wss://fstream.binance.com/market/ws/!forceOrder@arr','wss://fstream.binance.com/ws/!forceOrder@arr'];let ui=0;
+function open(){ws=new WebSocket(urls[ui]);ws.onopen=()=>{$('ws').textContent='● 已連線';};ws.onmessage=e=>{try{onLiq(JSON.parse(e.data));}catch(x){}};ws.onerror=()=>{ui=(ui+1)%urls.length;};ws.onclose=()=>{$('ws').textContent='○ 斷線，重連中…';setTimeout(open,3000);};}open();}
+function onLiq(m){const o=(m.data||m).o;if(!o)return;const usd=+o.ap*+o.z||+o.p*+o.q,isLong=o.S==='SELL';liq.n++;if(isLong)liq.long+=usd;else liq.short+=usd;
+const step=Math.pow(10,Math.floor(Math.log10(+o.ap))-2)*5,bin=Math.round(+o.ap/step)*step,key=o.s;(liq.bins[key]=liq.bins[key]||{})[bin]=liq.bins[key][bin]||{l:0,s:0};liq.bins[key][bin][isLong?'l':'s']+=usd;
+if(usd>=+$('minv').value){liq.list.unshift({s:o.s,long:isLong,usd,p:+o.ap,t:o.T||Date.now()});liq.list=liq.list.slice(0,40);}renderLiq();}
+let rt=0;function renderLiq(force){if(!force&&Date.now()-rt<800)return;rt=Date.now();$('liqsum').innerHTML='<div class="kv"><span class="L">多單被清算</span><b class="L">'+fm(liq.long)+' U</b></div><div class="kv"><span class="S">空單被清算</span><b class="S">'+fm(liq.short)+' U</b></div><div class="muted" style="font-size:12px;margin-bottom:6px">'+liq.n+' 筆（幣安每秒每幣種只推最大的一筆，實際更多）</div>';
+$('liqfeed').innerHTML=liq.list.map(x=>'<div><span class="'+(x.long?'L':'S')+'">'+x.s.replace('USDT','')+' '+(x.long?'多單爆':'空單爆')+'</span><span>'+x.p+'｜'+fm(x.usd)+'U</span></div>').join('');
+const sym=$('lsym').value,b=liq.bins[sym];if(b){const rows=Object.entries(b).sort((a,c)=>(c[1].l+c[1].s)-(a[1].l+a[1].s)).slice(0,8).sort((a,c)=>c[0]-a[0]);const mx=Math.max(...rows.map(r=>r[1].l+r[1].s));$('liqhist').innerHTML='<div class="muted" style="font-size:12px;margin-bottom:6px">'+sym+'（跟上方選單同步），紅＝多單被清算，綠＝空單被清算</div>'+rows.map(([p,v])=>'<div style="display:flex;align-items:center;gap:6px;font-size:12px;margin:3px 0"><span style="width:70px">'+(+p).toFixed(2)+'</span><div style="flex:1;display:flex;height:10px"><i style="width:'+v.l/mx*100+'%;background:#f87171"></i><i style="width:'+v.s/mx*100+'%;background:#34d399"></i></div><span style="width:56px;text-align:right">'+fm(v.l+v.s)+'</span></div>').join('');}}
+show(+(localStorage.getItem('hub_tab2')||0));
+</script><script src="events.js"></script></body></html>

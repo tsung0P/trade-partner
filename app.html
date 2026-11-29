@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="交易夥伴">
+<meta name="theme-color" content="#111827">
+<title>交易夥伴</title>
+<script src="https://unpkg.com/lightweight-charts@4.1.3/dist/lightweight-charts.standalone.production.js"></script>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang TC",sans-serif;background:#0f172a;color:#e5e7eb;padding-bottom:70px}
+header{padding:14px 16px;font-weight:700;font-size:18px;background:#111827;position:sticky;top:0;z-index:5}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#111827;border-top:1px solid #334155;padding-bottom:env(safe-area-inset-bottom);z-index:9}
+nav button{flex:1;padding:14px 0;background:none;border:0;color:#94a3b8;font-size:15px}nav button.on{color:#38bdf8;font-weight:700}
+section{display:none;padding:12px}section.on{display:block}
+.card{background:#1e293b;border-radius:12px;padding:12px;margin-bottom:12px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1;min-width:110px}
+label{font-size:12px;color:#94a3b8;display:block;margin:6px 0 2px}
+input,select{width:100%;padding:10px;border-radius:8px;border:1px solid #475569;background:#0f172a;color:#e5e7eb;font-size:16px}
+button.b{padding:10px 14px;border-radius:8px;border:0;background:#0284c7;color:#fff;font-size:15px;margin:4px 4px 4px 0}
+button.g{background:#334155}.tf button{padding:8px 12px;margin:2px;border-radius:8px;border:1px solid #475569;background:#0f172a;color:#e5e7eb}
+.tf button.on{background:#0284c7;border-color:#0284c7}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:6px 4px;border-bottom:1px solid #334155;text-align:center}
+.ok{color:#34d399}.bad{color:#f87171}.mid{color:#fbbf24}.small{font-size:12px;color:#94a3b8}
+#chart{height:300px}
+</style></head><body>
+<header>交易夥伴 <span class="small" id="px"></span></header>
+
+<section id="s1" class="on">
+<div class="card"><div class="tf" id="tfs"></div><div id="chart"></div>
+<div id="ind" class="small" style="margin-top:8px"></div></div>
+<div class="card"><b>五週期總覽</b> <button class="b g" onclick="loadAll()">更新</button>
+<table id="mtf"><tr><th>週期</th><th>MACD</th><th>KDJ</th><th>價格vs MA25</th></tr></table>
+<p class="small">這是依指標的機械式描述，不是買賣建議。高週期用來當背景，低週期才用來找時機。資料為 Binance 現貨 BTCUSDT，和合約價格可能有小差異。</p></div>
+</section>
+
+<section id="s2">
+<div class="card"><b>下單前檢查</b>
+<div class="row"><div><label>單的類型</label><select id="c_type"><option>波段(48小時內)</option><option>核心(長期)</option></select></div>
+<div><label>方向</label><select id="c_dir"><option>多</option><option>空</option></select></div></div>
+<div class="row"><div><label>進場價</label><input id="c_en" type="number" inputmode="decimal"></div>
+<div><label>停損價</label><input id="c_sl" type="number" inputmode="decimal"></div>
+<div><label>目標價</label><input id="c_tp" type="number" inputmode="decimal"></div></div>
+<div class="row"><div><label>倉位(BTC)</label><input id="c_q" type="number" inputmode="decimal"></div>
+<div><label>槓桿</label><input id="c_lev" type="number" inputmode="decimal" value="3"></div>
+<div><label>帳戶資金(USDT)</label><input id="c_acc" type="number" inputmode="decimal"></div></div>
+<button class="b" onclick="check()">檢查</button>
+<div id="c_out" style="margin-top:10px"></div></div>
+</section>
+
+<section id="s3">
+<div class="card"><b>新增日記（全選單）</b>
+<div class="row"><div><label>方向</label><select id="d_dir"><option>多</option><option>空</option></select></div>
+<div><label>單的類型</label><select id="d_type"><option>波段</option><option>核心</option></select></div>
+<div><label>交易方式</label><select id="d_way"><option>右側</option><option>左側</option></select></div></div>
+<div class="row"><div><label>策略標籤</label><select id="d_tag"><option>支撐反彈</option><option>壓力做空</option><option>突破回測</option><option>跌破回測</option><option>區間來回</option><option>型態</option><option>MACD</option><option>KDJ</option><option>清算地圖</option><option>其他</option></select></div>
+<div><label>大趨勢</label><select id="d_tr"><option>順大趨勢</option><option>逆大趨勢</option><option>區間</option></select></div></div>
+<div class="row"><div><label>進場</label><input id="d_en" type="number" inputmode="decimal"></div>
+<div><label>停損</label><input id="d_sl" type="number" inputmode="decimal"></div>
+<div><label>出場</label><input id="d_ex" type="number" inputmode="decimal"></div></div>
+<div class="row"><div><label>有照計畫</label><select id="d_plan"><option>是</option><option>否</option></select></div>
+<div><label>錯誤標籤</label><select id="d_err"><option>無</option><option>追單</option><option>FOMO</option><option>沒設停損</option><option>移動停損</option><option>過早出場</option><option>亂加倉</option><option>逆大趨勢重倉</option><option>高槓桿</option><option>報復單</option></select></div>
+<div><label>情緒(1-5)</label><select id="d_em"><option>1</option><option>2</option><option>3</option><option selected>4</option><option>5</option></select></div></div>
+<button class="b" onclick="addJ()">存入日記</button>
+<button class="b g" onclick="exportCSV()">匯出CSV備份</button></div>
+<div class="card"><b>統計</b><div id="stat" class="small"></div></div>
+<div class="card"><b>紀錄</b><table id="jt"></table></div>
+</section>
+
+<section id="s4"><div class="card"><b>使用規則（先讀）</b>
+<p>1. 進場前先做「下單前檢查」，沒有停損就不做。<br>2. 價格提醒請用交易所的警報；這個App目前不會推播。<br>3. 資料只存在這支手機的瀏覽器裡，請定期匯出CSV備份。<br>4. 指標描述不是預測，也不是買賣建議。<br>5. 消息出來後，先等15分鐘，先檢查你現有單的停損。</p>
+<button class="b g" onclick="if(confirm('確定清除所有日記？'))localStorage.removeItem('journal'),render()">清除日記</button></div></section>
+
+<nav><button class="on" onclick="go(1,this)">行情</button><button onclick="go(2,this)">檢查</button><button onclick="go(3,this)">日記</button><button onclick="go(4,this)">規則</button></nav>
+<script>
+const $=id=>document.getElementById(id);
+function go(n,b){document.querySelectorAll('section').forEach(s=>s.classList.remove('on'));$('s'+n).classList.add('on');document.querySelectorAll('nav button').forEach(x=>x.classList.remove('on'));b.classList.add('on');if(n==1&&chart)setTimeout(()=>chart.applyOptions({width:$('chart').clientWidth}),50);if(n==3)render()}
+const TFS=[['15m','15分'],['1h','1小時'],['4h','4小時'],['1d','日線'],['1w','週線']];
+let cur='4h',chart,cs;
+const BASE='https://data-api.binance.vision/api/v3/klines';
+async function klines(iv,n=300){const r=await fetch(`${BASE}?symbol=BTCUSDT&interval=${iv}&limit=${n}`);const j=await r.json();return j.map(k=>({time:Math.floor(k[0]/1000),open:+k[1],high:+k[2],low:+k[3],close:+k[4]}))}
+const ema=(a,n)=>{const k=2/(n+1);let e=a[0];return a.map((v,i)=>i?(e=v*k+e*(1-k)):e)};
+function macd(c){const e12=ema(c,12),e26=ema(c,26);const dif=c.map((_,i)=>e12[i]-e26[i]);const dea=ema(dif,9);return dif.map((d,i)=>({dif:d,dea:dea[i],h:d-dea[i]}))}
+function kdj(d){let K=50,D=50;return d.map((x,i)=>{const w=d.slice(Math.max(0,i-8),i+1);const lo=Math.min(...w.map(a=>a.low)),hi=Math.max(...w.map(a=>a.high));const rsv=hi==lo?50:(x.close-lo)/(hi-lo)*100;K=2/3*K+rsv/3;D=2/3*D+K/3;return{K,D,J:3*K-2*D}})}
+function sma(c,n){const s=c.slice(-n);return s.reduce((a,b)=>a+b,0)/s.length}
+function describe(d){const c=d.map(x=>x.close),m=macd(c),k=kdj(d),a=m[m.length-1],p=m[m.length-2],q=k[k.length-1];
+let ms=(a.dif>a.dea?'DIF在DEA上方':'DIF在DEA下方')+'，'+(a.dif>0?'零軸上':'零軸下')+'，柱子'+(Math.abs(a.h)>Math.abs(p.h)?'變長':'變短');
+let ks=q.J>100||q.K>80?'偏熱':(q.J<0||q.K<20?'偏冷':'中段');
+const ma=sma(c,25),last=c[c.length-1];
+return{ms,ks,kv:`K${q.K.toFixed(1)} D${q.D.toFixed(1)} J${q.J.toFixed(1)}`,pos:last>=ma?'在上方':'在下方',a,q,ma,last}}
+function drawTF(){$('tfs').innerHTML=TFS.map(([v,t])=>`<button class="${v==cur?'on':''}" onclick="setTF('${v}')">${t}</button>`).join('')}
+async function setTF(v){cur=v;drawTF();try{const d=await klines(v);cs.setData(d);chart.timeScale().fitContent();const x=describe(d);
+$('px').textContent=' BTC '+x.last.toLocaleString();
+$('ind').innerHTML=`MACD：DIF ${x.a.dif.toFixed(1)}、DEA ${x.a.dea.toFixed(1)}，${x.ms}<br>KDJ：${x.kv}（${x.ks}）<br>收盤價${x.pos} MA25（${x.ma.toFixed(0)}）<br>資料時間：${new Date().toLocaleTimeString()}`}catch(e){$('ind').textContent='取得資料失敗，請檢查網路。'}}
+async function loadAll(){let h='<tr><th>週期</th><th>MACD</th><th>KDJ</th><th>價格vs MA25</th></tr>';
+for(const[v,t]of TFS){try{const x=describe(await klines(v));const cls=x.a.dif>x.a.dea?'ok':'bad';h+=`<tr><td>${t}</td><td class="${cls}">${x.ms}</td><td class="mid">${x.kv}<br>${x.ks}</td><td class="${x.last>=x.ma?'ok':'bad'}">${x.pos}</td></tr>`}catch(e){h+=`<tr><td>${t}</td><td colspan=3>失敗</td></tr>`}}
+$('mtf').innerHTML=h}
+function init(){chart=LightweightCharts.createChart($('chart'),{width:$('chart').clientWidth,height:300,layout:{background:{color:'#1e293b'},textColor:'#cbd5e1'},grid:{vertLines:{color:'#334155'},horzLines:{color:'#334155'}},timeScale:{timeVisible:true}});
+cs=chart.addCandlestickSeries({upColor:'#10b981',downColor:'#ef4444',borderVisible:false,wickUpColor:'#10b981',wickDownColor:'#ef4444'});drawTF();setTF(cur);loadAll()}
+function check(){const g=id=>parseFloat($(id).value),dir=$('c_dir').value,en=g('c_en'),sl=g('c_sl'),tp=g('c_tp'),q=g('c_q'),lev=g('c_lev'),acc=g('c_acc');const w=[],o=[];
+if(!en||!q){$('c_out').innerHTML='<span class="bad">請填進場價與倉位。</span>';return}
+if(!sl){$('c_out').innerHTML='<span class="bad">沒有停損：不通過，先設停損。</span>';return}
+const long=dir=='多';if(long&&sl>=en||!long&&sl<=en){$('c_out').innerHTML='<span class="bad">停損方向錯誤：多單停損要低於進場，空單要高於進場。</span>';return}
+const dist=Math.abs(en-sl),loss=dist*q;o.push(`最大虧損（不含手續費、滑價、資金費率）：<b>${loss.toFixed(2)} USDT</b>`);
+if(acc){const p=loss/acc*100;o.push(`佔帳戶：${p.toFixed(2)}%`);if(p>2)w.push('單筆風險超過帳戶2%，建議縮小倉位');}
+if(tp){const rr=Math.abs(tp-en)/dist;o.push(`預估盈虧比：${rr.toFixed(2)} : 1`);if(rr<1.5)w.push('盈虧比低於1.5，勝率要很高才划算');}
+if(lev){const liq=long?en*(1-1/lev):en*(1+1/lev);o.push(`粗估爆倉價（簡化，不含維持保證金）：${liq.toFixed(0)}`);const ld=Math.abs(en-liq);if(ld<dist*1.5)w.push('爆倉價離停損太近，停損可能來不及，請降槓桿或縮倉');if(lev>10)w.push('槓桿大於10倍，容易被小波動掃出場')}
+if($('c_type').value.startsWith('波段')){const t=new Date(Date.now()+48*3600*1000);o.push(`時間停損：${t.toLocaleString()} 前出場或寫新理由`)}
+w.push('提醒：先確認週線、日線方向；逆大趨勢請縮倉');
+$('c_out').innerHTML=o.join('<br>')+'<br><br>'+w.map(x=>'⚠ '+x).join('<br>')}
+function J(){return JSON.parse(localStorage.getItem('journal')||'[]')}
+function addJ(){const g=id=>$(id).value,en=parseFloat(g('d_en')),sl=parseFloat(g('d_sl')),ex=parseFloat(g('d_ex'));
+if(!en||!sl){alert('請至少填進場與停損');return}
+const dir=g('d_dir');let r=null;if(ex){r=(ex-en)*(dir=='多'?1:-1)/Math.abs(en-sl)}
+const a=J();a.push({t:new Date().toISOString().slice(0,16).replace('T',' '),dir,type:g('d_type'),way:g('d_way'),tag:g('d_tag'),tr:g('d_tr'),en,sl,ex:ex||'',r:r==null?'':+r.toFixed(2),plan:g('d_plan'),err:g('d_err'),em:g('d_em')});
+localStorage.setItem('journal',JSON.stringify(a));render()}
+function render(){const a=J(),done=a.filter(x=>x.r!=='');let h='<tr><th>時間</th><th>向</th><th>類</th><th>方式</th><th>R</th><th>照計畫</th><th>錯誤</th></tr>';
+a.slice().reverse().forEach(x=>h+=`<tr><td>${x.t.slice(5)}</td><td>${x.dir}</td><td>${x.type}</td><td>${x.way}</td><td class="${x.r>0?'ok':x.r<0?'bad':''}">${x.r}</td><td>${x.plan}</td><td>${x.err}</td></tr>`);$('jt').innerHTML=h;
+if(!done.length){$('stat').textContent='還沒有已出場的單。樣本太少時，統計只能當參考。';return}
+const w=done.filter(x=>x.r>0.05).length,avg=done.reduce((s,x)=>s+x.r,0)/done.length,pl=done.filter(x=>x.plan=='是').length/done.length*100;
+let by={};done.forEach(x=>{const k=x.way+'/'+x.tag;(by[k]=by[k]||[]).push(x.r)});
+$('stat').innerHTML=`筆數 ${done.length}｜勝率 ${(w/done.length*100).toFixed(0)}%｜平均R ${avg.toFixed(2)}｜照計畫 ${pl.toFixed(0)}%<br>`+Object.entries(by).map(([k,v])=>`${k}：${v.length}筆，平均R ${(v.reduce((s,y)=>s+y,0)/v.length).toFixed(2)}`).join('<br>')+'<br>每個分類約30筆以上才比較有參考價值。'}
+function exportCSV(){const a=J();if(!a.length){alert('沒有資料');return}const k=Object.keys(a[0]);const csv='\ufeff'+k.join(',')+'\n'+a.map(x=>k.map(c=>x[c]).join(',')).join('\n');const l=document.createElement('a');l.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));l.download='trade_journal.csv';l.click()}
+window.addEventListener('load',()=>{init();render()});window.addEventListener('resize',()=>chart&&chart.applyOptions({width:$('chart').clientWidth}));
+</script></body></html>

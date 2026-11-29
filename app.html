@@ -27,7 +27,8 @@ table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:6px 4px;b
 
 <section id="s1" class="on">
 <div class="card"><div class="tf" id="tfs"></div><div class="inds" id="inds"></div><div id="chart"></div>
-<div id="ind" class="small" style="margin-top:8px"></div></div>
+<div id="ind" class="small" style="margin-top:8px"></div>
+<div class="small" style="margin-top:6px">圖表程式庫：<a href="https://www.tradingview.com/" target="_blank" rel="noopener" style="color:#38bdf8">TradingView Lightweight Charts™</a></div></div>
 <div class="card"><b>五週期總覽</b> <button class="b g" onclick="loadAll()">更新</button>
 <table id="mtf"><tr><th>週期</th><th>MACD</th><th>KDJ</th><th>價格vs MA25</th></tr></table>
 <p class="small">這是依指標的機械式描述，不是買賣建議。高週期用來當背景，低週期才用來找時機。資料為 Binance BTCUSDT 永續合約；若合約資料讀不到會自動改用現貨，並在圖表下方標明。</p></div>
@@ -114,7 +115,7 @@ $('ind').innerHTML=`資料：Binance BTCUSDT ${SRC}<br>MACD：DIF ${x.a.dif.toFi
 async function loadAll(){let h='<tr><th>週期</th><th>MACD</th><th>KDJ</th><th>價格vs MA25</th></tr>';
 for(const[v,t]of TFS){try{const x=describe(await klines(v));const cls=x.a.dif>x.a.dea?'ok':'bad';h+=`<tr><td>${t}</td><td class="${cls}">${x.ms}</td><td class="mid">${x.kv}<br>${x.ks}</td><td class="${x.last>=x.ma?'ok':'bad'}">${x.pos}</td></tr>`}catch(e){h+=`<tr><td>${t}</td><td colspan=3>失敗</td></tr>`}}
 $('mtf').innerHTML=h}
-function init(){chart=LightweightCharts.createChart($('chart'),{width:$('chart').clientWidth,height:300,layout:{background:{color:'#1e293b'},textColor:'#cbd5e1'},grid:{vertLines:{color:'#334155'},horzLines:{color:'#334155'}},timeScale:{timeVisible:true}});
+function init(){chart=LightweightCharts.createChart($('chart'),{width:$('chart').clientWidth,height:300,layout:{background:{color:'#1e293b'},textColor:'#cbd5e1',attributionLogo:true},grid:{vertLines:{color:'#334155'},horzLines:{color:'#334155'}},timeScale:{timeVisible:true}});
 cs=chart.addCandlestickSeries({upColor:'#10b981',downColor:'#ef4444',borderVisible:false,wickUpColor:'#10b981',wickDownColor:'#ef4444'});drawTF();drawInd();setInd();setTF(cur);loadAll()}
 function check(){const g=id=>parseFloat($(id).value),dir=$('c_dir').value,en=g('c_en'),sl=g('c_sl'),tp=g('c_tp'),q=g('c_q'),lev=g('c_lev'),acc=g('c_acc');const w=[],o=[];
 if(!en||!q){$('c_out').innerHTML='<span class="bad">請填進場價與倉位。</span>';return}

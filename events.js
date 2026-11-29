@@ -34,3 +34,9 @@ if(c)EV=EV.concat((c.events||[]).map(e=>norm(e,true)).filter(Boolean));
 if(!a&&$('evroot'))$('evroot').innerHTML='<div class="card"><p class="muted">尚未產生 events.json（每日自動更新還沒跑過）。人工查證清單仍會顯示在下方。</p></div>';
 render();today();})();
 })();
+(function(){
+var RULES=[{m:/exam\.html/,s:0,r:[[/嚴師訓話/g,'導師訓話']]},{m:/systems\.html|app\.html/,s:8,r:[[/K\s?線/g,'永續合約']]}];
+function fix(doc,ru){try{var w=doc.createTreeWalker(doc.body,4),n,l=[];while((n=w.nextNode()))l.push(n);l.forEach(function(t){var v=t.nodeValue;if(!v)return;if(ru.s&&v.trim().length>ru.s)return;var o=v;ru.r.forEach(function(p){o=o.replace(p[0],p[1]);});if(o!==v)t.nodeValue=o;});}catch(e){}}
+function hook(f){var src=f.getAttribute('src')||'',ru=null,d;RULES.forEach(function(x){if(x.m.test(src))ru=x;});if(!ru)return;try{d=f.contentDocument;}catch(e){return;}if(!d||!d.body||d.__fixed)return;d.__fixed=1;fix(d,ru);new MutationObserver(function(){fix(d,ru);}).observe(d.body,{childList:true,subtree:true,characterData:true});}
+setInterval(function(){document.querySelectorAll('iframe').forEach(hook);},800);
+})();

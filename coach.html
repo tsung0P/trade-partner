@@ -1,0 +1,86 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>嚴師</title><style>*{box-sizing:border-box}body{margin:0;background:#0f1115;color:#e8eaed;font:16px/1.6 -apple-system,"PingFang TC",sans-serif;padding:16px 16px 60px}
+h1{font-size:22px;margin:4px 0 2px}.sub{color:#8b93a1;font-size:13px;margin-bottom:14px}
+.warn{background:#2a2316;border:1px solid #5a4a1c;color:#f5c04a;border-radius:10px;padding:8px 12px;font-size:13px;margin-bottom:14px}
+.card{background:#181b22;border:1px solid #262b36;border-radius:14px;padding:14px;margin-bottom:14px}
+.t{font-size:13px;color:#8b93a1;margin-bottom:8px}
+.msg{font-size:16px;line-height:1.7;border-left:4px solid #e5484d;padding-left:12px;white-space:pre-line}.msg.ok{border-color:#30a46c}.msg.mid{border-color:#f5a524}
+input,select{width:100%;background:#0f1115;color:#e8eaed;border:1px solid #333a48;border-radius:10px;padding:10px;font-size:16px;margin-bottom:8px}
+button{background:#2b6cff;color:#fff;border:none;border-radius:10px;padding:11px 14px;font-size:15px;margin:6px 6px 0 0}
+button.g{background:#2a2f3b}button.r{background:#a8282d}button.ok{background:#1f7a52}
+a.btn{display:inline-block;background:#2a2f3b;color:#e8eaed;text-decoration:none;border-radius:10px;padding:10px 14px;margin:4px 6px 0 0;font-size:15px}
+.item{padding:10px 0;border-bottom:1px solid #262b36}.item:last-child{border:none}
+.od{color:#ff6369}.soon{color:#f5a524}.dim{color:#8b93a1;font-size:13px}
+.bar{height:10px;background:#262b36;border-radius:6px;overflow:hidden}.bar>i{display:block;height:100%;background:#2b6cff}
+.big{font-size:22px;font-weight:700}.long{color:#30a46c}.short{color:#ff6369}
+table{width:100%;border-collapse:collapse}td{padding:6px 0;border-bottom:1px solid #262b36}td:last-child{text-align:right;font-weight:600}</style></head><body>
+<h1>嚴師</h1><div class="sub">催功課 · 催考試 · 看進度 · 逼你檢討</div><div class="warn">本頁不會、也不需要你的帳號、密碼、API 金鑰或私鑰。請不要在任何欄位貼這類內容。</div>
+<div class="card"><div class="t">老師說</div><div id="msg" class="msg"></div></div>
+<div class="card"><div class="t">先去把課上了</div>
+<a class="btn" href="course.html">課程</a><a class="btn" href="systems.html">系統</a><a class="btn" href="prep.html">備考</a><a class="btn" href="exam.html">考試</a></div>
+<div class="card"><div class="t">待辦</div><div id="todo"></div></div>
+<div class="card"><div class="t">新增功課或考試</div>
+<input id="ti" type="text" placeholder="名稱，例如：左側交易第 2 章">
+<select id="ki"><option>功課</option><option>考試</option></select>
+<input id="tg" type="text" placeholder="主題標籤，例如：支撐壓力、KDJ、風控">
+<input id="du" type="date"><button id="add">加入</button></div>
+<div class="card"><div class="t">本週進度</div><div id="stat"></div><div class="bar" style="margin-top:8px"><i id="bar" style="width:0"></i></div></div>
+<div class="card"><div class="t">考試成績與弱點</div><div id="exams"></div></div>
+<div class="card"><div class="t">已完成（最近 8 筆）</div><div id="done"></div></div>
+<div class="card"><button class="g" id="ex">複製備份文字</button><button class="r" id="wipe">清除嚴師資料</button><div class="dim" style="margin-top:6px">只清嚴師自己的資料，不影響日記與其他頁面。</div></div>
+<script>
+var KEY='coach_v2';
+function looksSecret(s){s=String(s||'');
+if(/(密碼|私鑰|助記詞|password|passwd|secret|private\s*key|seed|mnemonic|api[\s_-]*key|token)/i.test(s))return true;
+if(/0x[0-9a-fA-F]{40,}/.test(s))return true;
+if(/\b[0-9a-fA-F]{64}\b/.test(s))return true;
+if(/[A-Za-z0-9+\/_-]{32,}/.test(s))return true;
+var w=s.trim().toLowerCase().split(/\s+/);
+if(w.length>=12&&w.every(function(x){return /^[a-z]{3,8}$/.test(x)}))return true;
+return false}
+function blockSecret(s){if(looksSecret(s)){alert('這段內容看起來像帳號密碼、金鑰或助記詞，已拒絕。請不要在這裡輸入。');return true}return false}
+document.addEventListener('input',function(e){var el=e.target;if(el&&el.tagName==='INPUT'&&el.type==='text'&&looksSecret(el.value)){el.value='';alert('偵測到疑似敏感內容，已清除。請不要在這裡輸入密碼或金鑰。')}});
+
+function ymd(d){var m=d.getMonth()+1,x=d.getDate();return d.getFullYear()+'-'+(m<10?'0':'')+m+'-'+(x<10?'0':'')+x}
+function parse(s){var a=s.split('-');return new Date(+a[0],+a[1]-1,+a[2])}
+function diff(a,b){return Math.round((parse(b)-parse(a))/86400000)}
+var today=ymd(new Date());
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.items)return s}catch(e){}return {items:[]}}
+var S=load();function save(){localStorage.setItem(KEY,JSON.stringify(S))}
+function pct(x){return x.total>0?x.score/x.total*100:0}
+function render(){
+var open=S.items.filter(function(x){return !x.done}),dn=S.items.filter(function(x){return x.done});
+open.sort(function(a,b){return (a.due||'9999').localeCompare(b.due||'9999')});
+var od=open.filter(function(x){return x.due&&x.due<today}),soon=open.filter(function(x){return x.due&&x.due>=today&&diff(today,x.due)<=2});
+var week=dn.filter(function(x){return x.doneAt&&diff(x.doneAt,today)<=6}).length;
+var ex=dn.filter(function(x){return x.kind==='考試'&&x.total>0}).sort(function(a,b){return a.doneAt.localeCompare(b.doneAt)});
+var m,cls='';
+if(!S.items.length){m='你還沒交代任何功課。先加一個：這週要上完哪一章、哪一天考哪一科。沒有期限的功課不算功課。'}
+else if(od.length){m='你有 '+od.length+' 項已經逾期：'+od.slice(0,3).map(function(x){return '「'+x.name+'」'}).join('、')+'。\n今天先做逾期的，新的先放一邊。'}
+else if(soon.length){m='兩天內到期：'+soon.map(function(x){return '「'+x.name+'」'}).join('、')+'。\n現在就開始，不要等到最後一晚。';cls='mid'}
+else if(open.length){m='目前沒有逾期，繼續。下一個是「'+open[0].name+'」'+(open[0].due?'，'+open[0].due+' 前交。':'，還沒設期限，補上。');cls='mid'}
+else{m='待辦清空了。不要躺著，加下一項。';cls='ok'}
+if(ex.length>=2){var a=pct(ex[ex.length-1]),b=pct(ex[ex.length-2]);m+='\n\n最近兩次考試：'+b.toFixed(0)+'% → '+a.toFixed(0)+'%。'+(a<b?'退步了，先查錯在哪個主題。':'有進步，但還沒到可以放鬆的程度。')}
+document.getElementById('msg').textContent=m;document.getElementById('msg').className='msg '+cls;
+var h='';open.forEach(function(x){var c=x.due&&x.due<today?'od':(x.due&&diff(today,x.due)<=2?'soon':'');
+h+='<div class="item"><div><b>'+esc(x.name)+'</b> <span class="dim">'+x.kind+(x.tag?' · '+esc(x.tag):'')+'</span></div><div class="'+c+'">'+(x.due?('期限 '+x.due+(x.due<today?'（逾期 '+diff(x.due,today)+' 天）':'')):'沒設期限')+'</div><button class="ok" data-d="'+x.id+'">完成</button><button class="g" data-x="'+x.id+'">刪除</button></div>'});
+document.getElementById('todo').innerHTML=h||'<div class="dim">沒有待辦</div>';
+document.getElementById('stat').innerHTML='本週完成 <b>'+week+'</b> 項　待辦 <b>'+open.length+'</b> 項　逾期 <b class="od">'+od.length+'</b> 項';
+var tot=week+open.length;document.getElementById('bar').style.width=(tot?Math.round(week/tot*100):0)+'%';
+var tags={};ex.forEach(function(x){var k=x.tag||'未分類';(tags[k]=tags[k]||[]).push(pct(x))});
+var rows='',worst=null,wv=101;Object.keys(tags).forEach(function(k){var v=tags[k],av=v.reduce(function(a,b){return a+b},0)/v.length;rows+='<tr><td>'+esc(k)+'（'+v.length+' 次）</td><td>'+av.toFixed(0)+'%</td></tr>';if(av<wv){wv=av;worst=k}});
+document.getElementById('exams').innerHTML=rows?('<table>'+rows+'</table><div style="margin-top:8px" class="'+(wv<70?'od':'dim')+'">最弱主題：'+esc(worst)+'（'+wv.toFixed(0)+'%）'+(wv<70?'，這週先補它。':'')+'</div>'):'<div class="dim">還沒有考試成績。完成考試時輸入得分。</div>';
+document.getElementById('done').innerHTML=dn.slice(-8).reverse().map(function(x){return '<div class="item dim">'+esc(x.name)+' · '+x.kind+(x.total?' · '+x.score+'/'+x.total:'')+' · '+x.doneAt+'</div>'}).join('')||'<div class="dim">尚無</div>'}
+document.getElementById('add').onclick=function(){var n=document.getElementById('ti').value.trim(),tg=document.getElementById('tg').value.trim();if(!n)return;
+if(blockSecret(n)||blockSecret(tg))return;
+S.items.push({id:Date.now(),name:n,kind:document.getElementById('ki').value,tag:tg,due:document.getElementById('du').value,done:false});
+['ti','tg','du'].forEach(function(i){document.getElementById(i).value=''});save();render()};
+document.body.addEventListener('click',function(e){var d=e.target.getAttribute('data-d'),x=e.target.getAttribute('data-x');
+if(d){var it=S.items.filter(function(i){return String(i.id)===d})[0];
+if(it.kind==='考試'){var s=prompt('得分？（例如 7）');if(s===null)return;var t=prompt('滿分？（例如 10）');if(t===null)return;if(!/^\d+(\.\d+)?$/.test(s.trim())||!/^\d+(\.\d+)?$/.test(t.trim())){alert('只能輸入數字');return}s=parseFloat(s);t=parseFloat(t);if(!(t>0)){alert('滿分要大於 0');return}it.score=s;it.total=t}
+it.done=true;it.doneAt=today;save();render()}
+if(x&&confirm('刪除這一項？')){S.items=S.items.filter(function(i){return String(i.id)!==x});save();render()}});
+document.getElementById('ex').onclick=function(){var t=JSON.stringify(S);if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){alert('已複製')},function(){prompt('手動複製',t)})}else prompt('手動複製',t)};
+document.getElementById('wipe').onclick=function(){if(confirm('清除嚴師所有資料？')){localStorage.removeItem(KEY);S=load();render()}};
+render();
+</script></body></html>

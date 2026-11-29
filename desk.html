@@ -1,0 +1,107 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>同事</title><style>*{box-sizing:border-box}body{margin:0;background:#0f1115;color:#e8eaed;font:16px/1.6 -apple-system,"PingFang TC",sans-serif;padding:16px 16px 60px}
+h1{font-size:22px;margin:4px 0 2px}.sub{color:#8b93a1;font-size:13px;margin-bottom:14px}
+.warn{background:#2a2316;border:1px solid #5a4a1c;color:#f5c04a;border-radius:10px;padding:8px 12px;font-size:13px;margin-bottom:14px}
+.card{background:#181b22;border:1px solid #262b36;border-radius:14px;padding:14px;margin-bottom:14px}
+.t{font-size:13px;color:#8b93a1;margin-bottom:8px}
+.msg{font-size:16px;line-height:1.7;border-left:4px solid #e5484d;padding-left:12px;white-space:pre-line}.msg.ok{border-color:#30a46c}.msg.mid{border-color:#f5a524}
+select{width:100%;background:#0f1115;color:#e8eaed;border:1px solid #333a48;border-radius:10px;padding:10px;font-size:16px;margin-bottom:8px}
+button{background:#2b6cff;color:#fff;border:none;border-radius:10px;padding:11px 14px;font-size:15px;margin:6px 6px 0 0}
+button.g{background:#2a2f3b}button.r{background:#a8282d}button.ok{background:#1f7a52}button.sel{background:#2b6cff}
+.item{padding:10px 0;border-bottom:1px solid #262b36}.item:last-child{border:none}
+.dim{color:#8b93a1;font-size:13px}.bar{height:10px;background:#262b36;border-radius:6px;overflow:hidden}.bar>i{display:block;height:100%;background:#2b6cff}
+.big{font-size:22px;font-weight:700}.long{color:#30a46c}.short{color:#ff6369}
+table{width:100%;border-collapse:collapse}td{padding:6px 0;border-bottom:1px solid #262b36}td:last-child{text-align:right;font-weight:600}</style></head><body>
+<h1>同事</h1><div class="sub">目標：15U → 1 億U · OKX＋幣安合約 · 條件不到就叫你別動</div><div class="warn">本頁不會、也不需要你的帳號、密碼、API 金鑰或私鑰。請不要在任何欄位貼這類內容。</div>
+<div class="card"><div class="t">幣種</div>
+<select id="sym"><option value="BTC">BTC</option><option value="ETH">ETH</option><option value="SOL">SOL</option></select>
+<button class="g" id="rf">立即更新</button><div class="dim" id="upd" style="margin-top:6px"></div><div class="dim" id="src"></div></div>
+<div class="card"><div class="t">同事說</div><div id="msg" class="msg"></div></div>
+<div class="card" id="plan" style="display:none"><div class="t">選你要下單的交易所，設定會依它的價格重算（保證金固定 15U）</div>
+<div id="ex-btns"></div><div class="big" id="dir" style="margin-top:10px"></div>
+<table id="tb"></table><div class="dim" id="pn" style="margin-top:6px"></div>
+<button class="ok" id="open">我開了</button><button class="g" id="skip">我沒開</button></div>
+<div class="card"><div class="t">進度：15U → 1 億U</div><div id="bal"></div><div class="bar" style="margin-top:6px"><i id="bar" style="width:0"></i></div>
+<div style="margin-top:8px" id="pending"></div></div>
+<div class="card"><div class="t">最近交易</div><div id="log"></div></div>
+<div class="card"><button class="g" id="ex">複製備份文字</button><button class="r" id="wipe">清除同事資料</button></div>
+<script>
+var KEY='desk_v1',MARGIN=15,RISK=0.10,STAGES=[15,50,100,300,1000,3000,10000,100000,1000000,10000000,100000000],NAMES={okx:'OKX',bin:'幣安'};
+function ymd(d){var m=d.getMonth()+1,x=d.getDate();return d.getFullYear()+'-'+(m<10?'0':'')+m+'-'+(x<10?'0':'')+x}
+var today=ymd(new Date());
+function load(){try{var s=JSON.parse(localStorage.getItem(KEY));if(s&&s.trades)return s}catch(e){}return {trades:[],pri:'okx'}}
+var S=load();function save(){localStorage.setItem(KEY,JSON.stringify(S))}
+function bal(){return 15+S.trades.reduce(function(a,t){return a+(t.pnl||0)},0)}
+function ema(a,n){var k=2/(n+1),e=a[0],r=[e],i;for(i=1;i<a.length;i++){e=a[i]*k+e*(1-k);r.push(e)}return r}
+function kdj(c){var K=50,D=50,out=[],i,j;for(i=0;i<c.length;i++){var s=Math.max(0,i-8),hi=-1e18,lo=1e18;for(j=s;j<=i;j++){hi=Math.max(hi,c[j].h);lo=Math.min(lo,c[j].l)}
+var rsv=hi===lo?50:(c[i].c-lo)/(hi-lo)*100;K=2/3*K+rsv/3;D=2/3*D+K/3;out.push({k:K,d:D,j:3*K-2*D})}return out}
+function atr(c,n){var tr=[],i;for(i=1;i<c.length;i++){tr.push(Math.max(c[i].h-c[i].l,Math.abs(c[i].h-c[i-1].c),Math.abs(c[i].l-c[i-1].c)))}
+var s=tr.slice(-n);return s.reduce(function(a,b){return a+b},0)/s.length}
+function okxC(sym,tf){return fetch('https://www.okx.com/api/v5/market/candles?instId='+sym+'-USDT-SWAP&bar='+(tf==='15m'?'15m':'1H')+'&limit=120').then(function(r){return r.json()}).then(function(j){
+if(!j.data||j.data.length<60)throw new Error('okx');
+return j.data.filter(function(x){return x[8]==='1'}).reverse().map(function(x){return {h:+x[2],l:+x[3],c:+x[4]}})})}
+function binRows(j){if(!Array.isArray(j)||j.length<60)throw new Error('bin');var now=Date.now();return j.filter(function(x){return x[6]<now}).map(function(x){return {h:+x[2],l:+x[3],c:+x[4]}})}
+function binC(sym,tf,spot){var iv=tf==='15m'?'15m':'1h',u=spot?'https://data-api.binance.vision/api/v3/klines':'https://fapi.binance.com/fapi/v1/klines';
+return fetch(u+'?symbol='+sym+'USDT&interval='+iv+'&limit=120').then(function(r){return r.json()}).then(binRows)}
+function srcOkx(sym){return Promise.all([okxC(sym,'15m'),okxC(sym,'1h')]).then(function(r){return {c15:r[0],c60:r[1],label:'OKX 合約'}}).catch(function(){return null})}
+function srcBin(sym){return Promise.all([binC(sym,'15m',false),binC(sym,'1h',false)]).then(function(r){return {c15:r[0],c60:r[1],label:'幣安 合約'}}).catch(function(){
+return Promise.all([binC(sym,'15m',true),binC(sym,'1h',true)]).then(function(r){return {c15:r[0],c60:r[1],label:'幣安 現貨（合約讀不到，備援）'}}).catch(function(){return null})})}
+function fmt(p){return p>=1000?p.toFixed(1):p>=10?p.toFixed(2):p.toFixed(4)}
+var PLAN=null,RA={},SIDE=null;
+function todayLosses(){var n=0,i,t=S.trades.filter(function(x){return x.date===today&&x.pnl!==undefined&&x.pnl!==null});
+for(i=t.length-1;i>=0;i--){if(t[i].pnl<0)n++;else break}return n}
+function setMsg(t,c){var e=document.getElementById('msg');e.textContent=t;e.className='msg '+(c||'')}
+function hasPending(){return S.trades.some(function(t){return t.opened&&(t.pnl===null||t.pnl===undefined)})}
+function analyze(d){
+var cl=d.c60.map(function(x){return x.c}),e20=ema(cl,20),e50=ema(cl,50),a=e20[e20.length-1],b=e50[e50.length-1],gap=(a-b)/b;
+var trend=gap>0.001?'up':(gap<-0.001?'down':'flat');
+var kd=kdj(d.c15),n=kd.length,k1=kd[n-1],k0=kd[n-2],price=d.c15[d.c15.length-1].c;
+var crossUp=k0.k<=k0.d&&k1.k>k1.d,crossDn=k0.k>=k0.d&&k1.k<k1.d;
+var side=null;
+if(trend==='up'&&crossUp&&k1.k<60)side='long';
+if(trend==='down'&&crossDn&&k1.k>40)side='short';
+return {trend:trend,kdj:k1,price:price,side:side,atr:atr(d.c15,14),label:d.label}}
+function build(r,side){var slPct=Math.min(0.008,Math.max(0.0025,1.2*r.atr/r.price)),sl=r.price*slPct,tp=sl*1.5;
+var lev=Math.max(3,Math.min(20,Math.floor(RISK/slPct))),pos=MARGIN*lev,long=side==='long';
+return {side:side,ex:'',entry:r.price,sl:long?r.price-sl:r.price+sl,tp:long?r.price+tp:r.price-tp,lev:lev,pos:pos,lossU:pos*slPct,gainU:pos*slPct*1.5,slPct:slPct}}
+function showPlanFor(k){var r=RA[k];if(!r||!SIDE)return;var p=build(r,SIDE);p.ex=k;PLAN=p;
+var c=document.getElementById('plan');c.style.display='block';var long=p.side==='long',d=document.getElementById('dir');d.textContent=(long?'做多 LONG':'做空 SHORT')+' · '+NAMES[k];d.className='big '+(long?'long':'short');
+var h='';Object.keys(RA).forEach(function(x){h+='<button class="'+(x===k?'sel':'g')+'" data-ex="'+x+'">'+NAMES[x]+'</button>'});document.getElementById('ex-btns').innerHTML=h;
+document.getElementById('tb').innerHTML='<tr><td>進場參考價</td><td>'+fmt(p.entry)+'</td></tr><tr><td>止損</td><td>'+fmt(p.sl)+'（'+(p.slPct*100).toFixed(2)+'%）</td></tr><tr><td>止盈</td><td>'+fmt(p.tp)+'</td></tr><tr><td>保證金</td><td>'+MARGIN+'U</td></tr><tr><td>槓桿</td><td>'+p.lev+' 倍</td></tr><tr><td>止損時約虧</td><td>'+p.lossU.toFixed(2)+'U</td></tr><tr><td>止盈時約賺</td><td>'+p.gainU.toFixed(2)+'U</td></tr>';
+document.getElementById('pn').textContent='價格資料：'+r.label+'。下單前請對照你交易所畫面的即時價，止損止盈用同樣的百分比距離。'}
+function hidePlan(){document.getElementById('plan').style.display='none';PLAN=null;SIDE=null}
+function run(){var sym=document.getElementById('sym').value;setMsg('同事在看盤……','mid');hidePlan();RA={};
+Promise.all([srcOkx(sym),srcBin(sym)]).then(function(res){
+var D={okx:res[0],bin:res[1]},line=[];
+['okx','bin'].forEach(function(k){if(D[k]){RA[k]=analyze(D[k]);line.push(NAMES[k]+' ✓ '+fmt(RA[k].price)+'（'+D[k].label+'）')}else line.push(NAMES[k]+' ✗ 讀不到')});
+var ks=Object.keys(RA),extra='';
+if(RA.okx&&RA.bin){extra='　價差 '+(Math.abs(RA.okx.price-RA.bin.price)/RA.okx.price*100).toFixed(2)+'%'}
+document.getElementById('src').textContent=line.join('　')+extra;document.getElementById('upd').textContent='更新：'+new Date().toLocaleTimeString();
+if(!ks.length){setMsg('兩邊行情都讀不到（可能是網路或對方拒絕連線）。這時不要憑感覺開單。','');return}
+var r=RA[ks[0]],st={up:'1 小時偏多',down:'1 小時偏空',flat:'1 小時沒方向'}[r.trend];
+if(bal()<MARGIN){setMsg('帳戶只剩 '+bal().toFixed(2)+'U，不夠 15U 保證金。今天不開單，先去找嚴師檢討。','');return}
+if(todayLosses()>=2){setMsg('今天已經連虧 2 單，收工。明天再說。','');return}
+if(hasPending()){setMsg('你還有一單沒記結果。先把結果補上再看下一單。','mid');return}
+var sides=ks.map(function(k){return RA[k].side});
+if(!sides[0]&&!sides[1]){setMsg(st+'，15 分鐘 KDJ（K '+r.kdj.k.toFixed(0)+' / D '+r.kdj.d.toFixed(0)+'）還沒給訊號。\n現在不用開，我盯著。','mid');return}
+if(ks.length===2&&sides[0]!==sides[1]){setMsg('兩邊訊號不一致（'+NAMES[ks[0]]+'：'+(sides[0]||'無')+'，'+NAMES[ks[1]]+'：'+(sides[1]||'無')+'）。條件沒對齊，這單先不開。','mid');return}
+SIDE=sides[0]||sides[1];
+setMsg('行情來了，'+st+'，15 分鐘 KDJ 剛交叉'+(ks.length===2?'，兩邊訊號一致':'')+'。\n先選你要下單的交易所，我依它的價格設定。止損一定要掛，不要自己改遠。','ok');
+showPlanFor(RA[S.pri]?S.pri:ks[0])})}
+function render(){var b=bal(),i,lo=STAGES[0],hi=STAGES[1];for(i=0;i<STAGES.length-1;i++){if(b>=STAGES[i]){lo=STAGES[i];hi=STAGES[i+1]}}
+var p=Math.max(0,Math.min(1,(Math.log(Math.max(b,1))-Math.log(lo))/(Math.log(hi)-Math.log(lo))));
+document.getElementById('bal').innerHTML='目前 <b>'+b.toFixed(2)+'U</b>，下一關 '+hi+'U（本關 '+Math.round(p*100)+'%）';document.getElementById('bar').style.width=Math.round(p*100)+'%';
+var pend=S.trades.filter(function(t){return t.opened&&(t.pnl===null||t.pnl===undefined)})[0],pe=document.getElementById('pending');
+pe.innerHTML=pend?('<b>未結單：</b>'+NAMES[pend.ex||'okx']+' '+(pend.side==='long'?'多':'空')+' @ '+fmt(pend.entry)+'<br><button class="ok" data-r="tp">止盈了</button><button class="r" data-r="sl">止損了</button><button class="g" data-r="x">自己平倉</button>'):'';
+document.getElementById('log').innerHTML=S.trades.slice(-8).reverse().map(function(t){return '<div class="item dim">'+t.date+' · '+NAMES[t.ex||'okx']+' · '+(t.side==='long'?'多':'空')+' '+t.lev+'x · '+(t.opened?(t.pnl===null||t.pnl===undefined?'進行中':((t.pnl>=0?'+':'')+t.pnl.toFixed(2)+'U')):'沒開')+'</div>'}).join('')||'<div class="dim">尚無</div>'}
+function record(opened){if(!PLAN)return;S.pri=PLAN.ex;S.trades.push({date:today,ex:PLAN.ex,side:PLAN.side,entry:PLAN.entry,lev:PLAN.lev,lossU:PLAN.lossU,gainU:PLAN.gainU,opened:opened,pnl:opened?null:undefined});save();hidePlan();render();if(opened)setMsg('記下了。結果出來記得回來補。','mid')}
+document.getElementById('open').onclick=function(){record(true)};document.getElementById('skip').onclick=function(){record(false)};
+document.body.addEventListener('click',function(e){var x=e.target.getAttribute('data-ex');if(x){showPlanFor(x);return}
+var r=e.target.getAttribute('data-r');if(!r)return;
+var t=S.trades.filter(function(y){return y.opened&&(y.pnl===null||y.pnl===undefined)})[0];if(!t)return;
+if(r==='tp')t.pnl=t.gainU;else if(r==='sl')t.pnl=-t.lossU;else{var v=prompt('實際賺賠幾 U？（賠用負數）');if(v===null)return;if(!/^-?\d+(\.\d+)?$/.test(v.trim())){alert('只能輸入數字');return}t.pnl=parseFloat(v)}
+save();render();run()});
+document.getElementById('rf').onclick=run;document.getElementById('sym').onchange=run;
+document.getElementById('ex').onclick=function(){var t=JSON.stringify(S);if(navigator.clipboard){navigator.clipboard.writeText(t).then(function(){alert('已複製')},function(){prompt('手動複製',t)})}else prompt('手動複製',t)};
+document.getElementById('wipe').onclick=function(){if(confirm('清除同事所有資料？')){localStorage.removeItem(KEY);S=load();render();run()}};
+render();run();setInterval(run,120000);
+</script></body></html>

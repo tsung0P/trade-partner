@@ -14,6 +14,8 @@ var TOP=[
 {k:'crypto',n:'加密貨幣',c:'#a78bfa',w:'1d',q:'(比特幣 OR 加密貨幣 OR 以太幣 OR 交易所) (暴跌 OR 暴漲 OR 駭客 OR 被盜 OR ETF OR SEC OR 破產 OR 監管 OR 清算)'+NOISE},
 {k:'mkt',n:'股市能源',c:'#34d399',w:'1d',q:'(美股 OR 熔斷 OR 崩盤 OR 原油 OR OPEC OR 黃金 OR 美元 OR 美債) (重挫 OR 飆升 OR 創高 OR 恐慌 OR 緊急 OR 大跌 OR 暴跌)'+NOISE}];
 var FT=[['all','全部'],['virus','疫情'],['cyber','資安'],['cb','央行利率'],['geo','戰爭地緣'],['crypto','加密貨幣'],['mkt','股市能源']];
+var MAJ=/被盜|遭駭|被駭|駭客|盜走|盜取|外洩|攻擊|勒索|漏洞|癱瘓|當機|hack|exploit|stolen|drain|breach|outage|ransom/i;
+function isMajor(x){return (x.k==='cyber'||x.k==='crypto')&&Date.now()-x.t<86400000&&MAJ.test(x.title)}
 var ITEMS=[],UP=0,FK='all',wrapped=0;
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
 function hm(ms){return new Date(ms).toLocaleTimeString('zh-TW',{timeZone:TZ,hourCycle:'h23',hour:'2-digit',minute:'2-digit'})}
@@ -32,12 +34,12 @@ function merge(a){var now=Date.now(),seen={},out=[];a.filter(function(x){return 
 function load(force){var c=null;try{c=JSON.parse(localStorage.getItem(CK))}catch(e){}
 if(!force&&c&&Date.now()-c.u<TTL){ITEMS=c.items;UP=c.u;return Promise.resolve()}
 return Promise.all(TOP.map(fetchTopic)).then(function(rs){var all=[].concat.apply([],rs),m=merge(all);if(m.length){ITEMS=m;UP=Date.now();try{localStorage.setItem(CK,JSON.stringify({u:UP,items:m}))}catch(e){}}else if(c){ITEMS=c.items;UP=c.u}})}
-function drawMq(){var el=$('hl-mq');if(!el)return;var top=ITEMS.slice(0,15);
+function drawMq(){var el=$('hl-mq');if(!el)return;var pin=ITEMS.filter(isMajor).slice(0,5),rest=ITEMS.filter(function(x){return pin.indexOf(x)<0}),top=pin.concat(rest).slice(0,15);
 if(!top.length){el.innerHTML='<span class="muted">暫時抓不到頭條，稍後會自動重試。</span>';return}
-var h=top.map(function(x){return '<span class="hl-i"><b>'+hm(x.t)+'</b>'+(x.k==='virus'?'🦠 ':x.k==='cyber'?'🔒 ':'')+esc(x.title)+'</span>'}).join(''),len=top.reduce(function(a,x){return a+x.title.length+8},0);
+var h=top.map(function(x){return '<span class="hl-i"><b>'+hm(x.t)+'</b>'+(pin.indexOf(x)>=0?'<span style="color:#f87171">🚨 重大資安 </span>':x.k==='virus'?'🦠 ':x.k==='cyber'?'🔒 ':'')+esc(x.title)+'</span>'}).join(''),len=top.reduce(function(a,x){return a+x.title.length+8},0);
 el.innerHTML=top.length>1?'<div class="hl-tr" style="animation-duration:'+Math.max(30,Math.round(len*0.3))+'s">'+h+h+'</div>':h;
 var up=$('hl-up');if(up)up.textContent='更新 '+hm(UP);
-card.style.borderLeft=ITEMS.some(function(x){return x.k==='virus'&&Date.now()-x.t<86400000})?'3px solid #f87171':''}
+card.style.borderLeft=(pin.length||ITEMS.some(function(x){return x.k==='virus'&&Date.now()-x.t<86400000}))?'3px solid #f87171':''}
 function drawList(){var el=$('hl-list');if(!el)return;var l=ITEMS.filter(function(x){return FK==='all'||x.k===FK});
 el.innerHTML=l.length?l.map(function(x){return '<div class="hl-r"><div class="hl-t"><b>'+hm(x.t)+'</b><small>'+dlabel(x.t)+'</small></div><div class="hl-d"><i style="background:'+x.c+'"></i></div><div class="hl-x"><a target="_blank" href="'+esc(x.link)+'">'+esc(x.title)+'</a><small><span class="hl-tag" style="background:'+x.c+'">'+x.n+'</span>'+esc(x.src)+(x.en?'（英文來源）':'')+'</small></div></div>'}).join(''):'<p class="muted">這個分類目前沒有新聞。</p>';
 var f=$('hl-f');if(f)f.innerHTML=FT.map(function(t){return '<button class="chip'+(FK===t[0]?' on':'')+'" data-f="'+t[0]+'">'+t[1]+'</button>'}).join('')+'<button class="chip" data-f="_r">重新整理</button>';

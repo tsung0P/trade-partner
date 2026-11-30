@@ -90,3 +90,4 @@ setInterval(function(){document.querySelectorAll('iframe').forEach(function(f){v
 function sync(){var b=document.getElementById('aiw');if(!b)return;var o=document.querySelector('nav button.on'),k=o?o.getAttribute('data-t'):'0';b.style.display=(k==='4'||k==='5')?'none':'flex';}
 setInterval(sync,300);
 })();
+(function(){var s=document.createElement('script');s.src='headline.js?v='+Math.floor(Date.now()/600000);document.body.appendChild(s);})();

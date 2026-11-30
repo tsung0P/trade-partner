@@ -4,6 +4,8 @@ var NOISE=' -娛樂 -八卦 -明星 -藝人 -體育 -球賽',CK='hl_cache_v1',TT
 var TOP=[
 {k:'virus',n:'疫情',c:'#f87171',w:'2d',q:'(新型病毒 OR 疫情 OR 不明肺炎 OR 傳染病 OR 世衛組織 OR 公共衛生緊急 OR 禽流感 OR 大流行 OR 封城) (爆發 OR 擴散 OR 確診 OR 緊急 OR 警報 OR 死亡)'+NOISE},
 {k:'virus',n:'疫情',c:'#f87171',w:'2d',en:1,q:'(outbreak OR "novel virus" OR pandemic OR "public health emergency" OR "mystery illness") (spread OR cases OR emergency OR lockdown OR WHO)'},
+{k:'cyber',n:'資安',c:'#22d3ee',w:'2d',q:'(大規模網路攻擊 OR 勒索軟體 OR 資料外洩 OR 零日漏洞 OR 資安事件 OR 駭客入侵 OR 全球當機 OR CrowdStrike OR "Palo Alto Networks" OR Fortinet OR Zscaler OR SentinelOne OR Okta OR 資安股) (股價 OR 財報 OR 市場 OR 銀行 OR 交易所 OR 停擺 OR 全球 OR 重大 OR 影響 OR 漏洞)'+NOISE},
+{k:'cyber',n:'資安',c:'#22d3ee',w:'2d',en:1,q:'(cyberattack OR ransomware OR "data breach" OR "zero-day" OR "global outage") (stocks OR bank OR exchange OR market OR CrowdStrike OR Microsoft OR "critical infrastructure" OR billion)'},
 {k:'cb',n:'央行利率',c:'#60a5fa',w:'1d',q:'(聯準會 OR 升息 OR 降息 OR 央行 OR 通膨 OR CPI OR 非農 OR 日銀 OR 歐洲央行 OR 鮑爾) (利率 OR 決議 OR 數據 OR 談話 OR 意外)'+NOISE},
 {k:'geo',n:'戰爭地緣',c:'#fbbf24',w:'1d',q:'(戰爭 OR 開戰 OR 空襲 OR 飛彈 OR 制裁 OR 關稅 OR 封鎖 OR 荷莫茲 OR 台海 OR 停火) (市場 OR 油價 OR 全球 OR 股市 OR 緊張)'+NOISE},
 {k:'crypto',n:'加密貨幣',c:'#a78bfa',w:'1d',q:'(比特幣 OR 加密貨幣 OR 以太幣 OR 交易所) (暴跌 OR 暴漲 OR 駭客 OR 被盜 OR ETF OR SEC OR 破產 OR 監管 OR 清算)'+NOISE},
@@ -31,10 +33,10 @@ var now=Date.now(),gate=null;
 (N.events||[]).forEach(function(x){if((x.c==='USD'||x.c==='US')&&x.t-now<=1800000&&now-x.t<=900000)gate=x});
 if(gate)return {gate:'重大數據前後暫停開單：'+hm(gate.t)+' '+gate.n+'（前 30 分鐘到後 15 分鐘不掛新單，避免被插針）'};
 if(N.failed&&!(N.items||[]).length)return {txt:'新聞暫時抓不到，這次沒有參考新聞',aL:0,aS:0,nt:'新聞抓取失敗，未參考'};
-var its=(N.items||[]).filter(function(x){return now-x.t<=21600000}),neg=0,pos=0,vir=0,hot=[];
-its.forEach(function(x){var m=x.title||'',n=NEG.test(m),p=POS.test(m);if(x.k==='virus')vir++;if(n&&!p)neg++;else if(p&&!n)pos++;if(n||p||x.k==='virus')hot.push(x)});
-var off=(neg>=3&&neg-pos>=2)||vir>=2,on=pos>=3&&pos-neg>=2,busyN=!off&&!on&&neg+pos>=4,aL=(off?0.5:0)+(busyN?0.2:0),aS=(on?0.5:0)+(busyN?0.2:0);
-var st=off?'偏避險（過去 6 小時有 '+neg+' 則利空、'+pos+' 則利多關鍵字'+(vir>=2?'，另有 '+vir+' 則疫情相關':'')+'）':on?'偏樂觀（過去 6 小時有 '+pos+' 則利多、'+neg+' 則利空關鍵字）':busyN?'消息密集、波動可能放大（利空 '+neg+'、利多 '+pos+'）':'沒有明顯影響市場的新聞（利空 '+neg+'、利多 '+pos+'）';
+var its=(N.items||[]).filter(function(x){return now-x.t<=21600000}),neg=0,pos=0,vir=0,cy=0,hot=[];
+its.forEach(function(x){var m=x.title||'',n=NEG.test(m),p=POS.test(m);if(x.k==='virus')vir++;if(x.k==='cyber')cy++;if(n&&!p)neg++;else if(p&&!n)pos++;if(n||p||x.k==='virus'||x.k==='cyber')hot.push(x)});
+var off=(neg>=3&&neg-pos>=2)||vir>=2,on=pos>=3&&pos-neg>=2,busyN=!off&&!on&&(neg+pos>=4||cy>=3),aL=(off?0.5:0)+(busyN?0.2:0),aS=(on?0.5:0)+(busyN?0.2:0);
+var st=off?'偏避險（過去 6 小時有 '+neg+' 則利空、'+pos+' 則利多關鍵字'+(vir>=2?'，另有 '+vir+' 則疫情相關':'')+'）':on?'偏樂觀（過去 6 小時有 '+pos+' 則利多、'+neg+' 則利空關鍵字）':busyN?'消息密集、波動可能放大（利空 '+neg+'、利多 '+pos+(cy?'、資安事件 '+cy+' 則':'')+'）':'沒有明顯影響市場的新聞（利空 '+neg+'、利多 '+pos+'）';
 var hl=hot.slice(0,3).map(function(x){return hm(x.t)+' '+x.title}).join('；');
 return {txt:st+(hl?'。最近的重點：'+hl:''),aL:aL,aS:aS,nt:st}}
 N.ctx=ctx;

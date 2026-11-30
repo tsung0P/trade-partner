@@ -7,11 +7,13 @@ var TZ='Asia/Taipei',NOISE=' -娛樂 -八卦 -明星 -藝人 -體育 -球賽',CK
 var TOP=[
 {k:'virus',n:'疫情',c:'#f87171',w:'2d',q:'(新型病毒 OR 疫情 OR 不明肺炎 OR 傳染病 OR 世衛組織 OR 公共衛生緊急 OR 禽流感 OR 大流行 OR 封城) (爆發 OR 擴散 OR 確診 OR 緊急 OR 警報 OR 死亡)'+NOISE},
 {k:'virus',n:'疫情',c:'#f87171',w:'2d',en:1,q:'(outbreak OR "novel virus" OR pandemic OR "public health emergency" OR "mystery illness") (spread OR cases OR emergency OR lockdown OR WHO)'},
+{k:'cyber',n:'資安',c:'#22d3ee',w:'2d',q:'(大規模網路攻擊 OR 勒索軟體 OR 資料外洩 OR 零日漏洞 OR 資安事件 OR 駭客入侵 OR 全球當機 OR CrowdStrike OR "Palo Alto Networks" OR Fortinet OR Zscaler OR SentinelOne OR Okta OR 資安股) (股價 OR 財報 OR 市場 OR 銀行 OR 交易所 OR 停擺 OR 全球 OR 重大 OR 影響 OR 漏洞)'+NOISE},
+{k:'cyber',n:'資安',c:'#22d3ee',w:'2d',en:1,q:'(cyberattack OR ransomware OR "data breach" OR "zero-day" OR "global outage") (stocks OR bank OR exchange OR market OR CrowdStrike OR Microsoft OR "critical infrastructure" OR billion)'},
 {k:'cb',n:'央行利率',c:'#60a5fa',w:'1d',q:'(聯準會 OR 升息 OR 降息 OR 央行 OR 通膨 OR CPI OR 非農 OR 日銀 OR 歐洲央行 OR 鮑爾) (利率 OR 決議 OR 數據 OR 談話 OR 意外)'+NOISE},
 {k:'geo',n:'戰爭地緣',c:'#fbbf24',w:'1d',q:'(戰爭 OR 開戰 OR 空襲 OR 飛彈 OR 制裁 OR 關稅 OR 封鎖 OR 荷莫茲 OR 台海 OR 停火) (市場 OR 油價 OR 全球 OR 股市 OR 緊張)'+NOISE},
 {k:'crypto',n:'加密貨幣',c:'#a78bfa',w:'1d',q:'(比特幣 OR 加密貨幣 OR 以太幣 OR 交易所) (暴跌 OR 暴漲 OR 駭客 OR 被盜 OR ETF OR SEC OR 破產 OR 監管 OR 清算)'+NOISE},
 {k:'mkt',n:'股市能源',c:'#34d399',w:'1d',q:'(美股 OR 熔斷 OR 崩盤 OR 原油 OR OPEC OR 黃金 OR 美元 OR 美債) (重挫 OR 飆升 OR 創高 OR 恐慌 OR 緊急 OR 大跌 OR 暴跌)'+NOISE}];
-var FT=[['all','全部'],['virus','疫情'],['cb','央行利率'],['geo','戰爭地緣'],['crypto','加密貨幣'],['mkt','股市能源']];
+var FT=[['all','全部'],['virus','疫情'],['cyber','資安'],['cb','央行利率'],['geo','戰爭地緣'],['crypto','加密貨幣'],['mkt','股市能源']];
 var ITEMS=[],UP=0,FK='all',wrapped=0;
 function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]})}
 function hm(ms){return new Date(ms).toLocaleTimeString('zh-TW',{timeZone:TZ,hourCycle:'h23',hour:'2-digit',minute:'2-digit'})}
@@ -32,7 +34,7 @@ if(!force&&c&&Date.now()-c.u<TTL){ITEMS=c.items;UP=c.u;return Promise.resolve()}
 return Promise.all(TOP.map(fetchTopic)).then(function(rs){var all=[].concat.apply([],rs),m=merge(all);if(m.length){ITEMS=m;UP=Date.now();try{localStorage.setItem(CK,JSON.stringify({u:UP,items:m}))}catch(e){}}else if(c){ITEMS=c.items;UP=c.u}})}
 function drawMq(){var el=$('hl-mq');if(!el)return;var top=ITEMS.slice(0,15);
 if(!top.length){el.innerHTML='<span class="muted">暫時抓不到頭條，稍後會自動重試。</span>';return}
-var h=top.map(function(x){return '<span class="hl-i"><b>'+hm(x.t)+'</b>'+(x.k==='virus'?'🦠 ':'')+esc(x.title)+'</span>'}).join(''),len=top.reduce(function(a,x){return a+x.title.length+8},0);
+var h=top.map(function(x){return '<span class="hl-i"><b>'+hm(x.t)+'</b>'+(x.k==='virus'?'🦠 ':x.k==='cyber'?'🔒 ':'')+esc(x.title)+'</span>'}).join(''),len=top.reduce(function(a,x){return a+x.title.length+8},0);
 el.innerHTML=top.length>1?'<div class="hl-tr" style="animation-duration:'+Math.max(30,Math.round(len*0.3))+'s">'+h+h+'</div>':h;
 var up=$('hl-up');if(up)up.textContent='更新 '+hm(UP);
 card.style.borderLeft=ITEMS.some(function(x){return x.k==='virus'&&Date.now()-x.t<86400000})?'3px solid #f87171':''}
@@ -42,11 +44,13 @@ var f=$('hl-f');if(f)f.innerHTML=FT.map(function(t){return '<button class="chip'
 var up=$('hl-up2');if(up)up.textContent=UP?'更新於 '+hm(UP)+'（台灣時間）':''}
 function ensureTab(){var isw=$('isw');if(!isw||!isw.children||!isw.children.length)return false;
 if(!$('hl-chip')){var b=document.createElement('button');b.className='chip';b.id='hl-chip';b.setAttribute('data-i','3');b.textContent='今日頭條';isw.appendChild(b)}
-if(!$('i3')){var d=document.createElement('div');d.id='i3';d.style.display='none';d.innerHTML='<div class="card"><h3>今日頭條 <span id="hl-up2" class="muted" style="font-size:11px;font-weight:400"></span></h3><div class="row" id="hl-f" style="padding:0 0 8px"></div><div id="hl-list">載入中…</div><p class="muted" style="font-size:11.5px">時間為台灣時間，列出最近 36 小時內、可能影響全球市場的新聞（疫情與公衛事件、央行利率、戰爭地緣、加密貨幣、股市能源）。來源：Google 新聞聚合，用關鍵字篩選，可能有雜訊或漏掉，請自己判斷。點標題開原文。</p></div>';$('t2').appendChild(d);
+if(!$('i3')){var d=document.createElement('div');d.id='i3';d.style.display='none';d.innerHTML='<div class="card"><h3>今日頭條 <span id="hl-up2" class="muted" style="font-size:11px;font-weight:400"></span></h3><div class="row" id="hl-f" style="padding:0 0 8px"></div><div id="hl-list">載入中…</div><p class="muted" style="font-size:11.5px">時間為台灣時間，列出最近 36 小時內、可能影響全球市場的新聞（疫情與公衛事件、資安事件與資安股、央行利率、戰爭地緣、加密貨幣、股市能源）。來源：Google 新聞聚合，用關鍵字篩選，可能有雜訊或漏掉，請自己判斷。點標題開原文。</p></div>';$('t2').appendChild(d);
 $('hl-f').addEventListener('click',function(e){var b=e.target.closest?e.target.closest('button'):null;if(!b)return;var f=b.getAttribute('data-f');if(f==='_r'){$('hl-list').innerHTML='載入中…';load(true).then(function(){drawMq();drawList()});return}FK=f;drawList()});drawList()}
 if(!wrapped&&window.infoSub){wrapped=1;var o=window.infoSub;window.infoSub=function(i){o(i);var p=$('i3');if(p)p.style.display=(+i===3)?'block':'none';if(+i===3)drawList()};
 if(localStorage.getItem('hub_info')==='3'&&$('t2').classList.contains('on'))window.infoSub(3)}
 return true}
+function addTopic(){try{if(typeof TOPICS==='undefined'||TOPICS.some(function(t){return t.n==='資安股'}))return;TOPICS.push({n:'資安股',q:'(CrowdStrike OR "Palo Alto Networks" OR Fortinet OR Zscaler OR SentinelOne OR Okta OR Cloudflare OR 資安股 OR 資安廠商) (股價 OR 財報 OR 營收 OR 併購 OR 漏洞 OR 事故 OR 財測 OR 目標價)'+NOISE});var tp=$('topics');if(tp&&tp.children.length&&typeof buildTopics==='function')buildTopics()}catch(e){}}
+addTopic();
 var tmr=setInterval(function(){if(ensureTab())clearInterval(tmr)},500);
 function refresh(force){return load(force).then(function(){drawMq();drawList()})}
 refresh(false);setInterval(function(){refresh(true)},TTL);

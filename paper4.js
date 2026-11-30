@@ -1,6 +1,6 @@
 (function(){
 if(window.__pp4)return;window.__pp4=1;
-var KEY='desk_paper_v2',OLD='desk_paper_v1',MK=0.0002,TK=0.0005,MMR=0.005,START=100,MAXDAY=10,SYMS=['BTC','ETH','SOL'];
+var KEY='desk_paper_v2',OLD='desk_paper_v1',MK=0.0002,TK=0.0005,MMR=0.005,START=100,TOPUP=100,MAXDAY=10,SYMS=['BTC','ETH','SOL'];
 var DN={short:'短線同事',long:'長線同事'},RS={TP:'止盈',SL:'止損',LIQ:'被強平',MANUAL:'手動平倉',TIME:'時間到平倉'};
 var VL={A:'A 標準止損・結構目標・逐倉',B:'B 寬止損(1.3倍)・結構目標・全倉',C:'C 標準止損・1.5R 目標・逐倉',D:'D 寬止損(1.3倍)・2R 目標・全倉'};
 var TFS=['1m','5m','15m','1h','4h','1d','1w'],TL={'1m':'1m','5m':'5m','15m':'15m','1h':'1h','4h':'4h','1d':'1d','1w':'1W'};
@@ -8,7 +8,7 @@ var SEC={'1m':60,'5m':300,'15m':900,'1h':3600,'4h':14400,'1d':86400,'1w':604800}
 var EXP={short:43200000,long:259200000},HOLD={short:259200000,long:2592000000};
 var CD={short:[1800000,10800000],long:[14400000,86400000]};
 var f=ENG.f,P=load(),AN={short:{},long:{}},cur={desk:window.MODE==='long'?'long':'short',sym:document.getElementById('sym').value,tf:window.MODE==='long'?'4h':'1h',ord:''};
-function load(){var s=null;try{s=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(s&&s.orders){if(!s.reports)s.reports=[];return s}s={orders:[],keys:{},reports:[]};
+function load(){var s=null;try{s=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(s&&s.orders){if(!s.reports)s.reports=[];if(!s.deposits)s.deposits=[];return s}s={orders:[],keys:{},reports:[],deposits:[]};
 try{var o=JSON.parse(localStorage.getItem(OLD));if(o&&o.orders)o.orders.forEach(function(x){x.desk='short';x.mode='short';s.orders.push(x)})}catch(e){}return s}
 function save(){localStorage.setItem(KEY,JSON.stringify(P))}
 function $(i){return document.getElementById(i)}
@@ -16,7 +16,12 @@ function sg(x,d){return (x>=0?'+':'')+x.toFixed(d==null?2:d)}
 function isAct(o){return o.status==='PENDING'||o.status==='OPEN'}
 function acts(d){return P.orders.filter(function(o){return isAct(o)&&(!d||o.desk===d)})}
 function active(d,s){return acts(d).filter(function(o){return o.sym===s})[0]||null}
-function wallet(d){return START+P.orders.reduce(function(a,o){return a+(o.desk===d&&o.status==='CLOSED'?o.pnl:0)},0)}
+function dep(d){return (P.deposits||[]).filter(function(x){return x.desk===d}).reduce(function(a,x){return a+x.amt},0)}
+function wallet(d){return START+dep(d)+P.orders.reduce(function(a,o){return a+(o.desk===d&&o.status==='CLOSED'?o.pnl:0)},0)}
+function locked(d){return acts(d).reduce(function(a,o){return a+o.margin},0)}
+function broke(d){return !acts(d).length&&wallet(d)<MARGIN}
+function topup(d){if(d!=='short'&&d!=='long')return null;P.deposits.push({desk:d,amt:TOPUP,ts:Date.now()});save();toast('💰 你再給了'+DN[d]+' '+TOPUP+'U','<br>目前餘額 '+wallet(d).toFixed(2)+'U，可以繼續開單');render();return wallet(d)}
+window.PPX={topup:topup,broke:broke,wallet:wallet};
 function dir(o){return o.side==='long'?1:-1}
 function pnl(o,p){return (p-o.entry)*o.qty*dir(o)}
 function sysOf(o){return o.sys||'舊版'}
@@ -42,7 +47,7 @@ var anchor=$('pcard');anchor.parentNode.insertBefore(root,anchor.nextSibling);
 function getK(sym,iv,n){return fetch('https://fapi.binance.com/fapi/v1/klines?symbol='+sym+'USDT&interval='+iv+'&limit='+n).then(function(r){return r.json()}).then(function(j){if(!Array.isArray(j)||!j.length)throw 0;return j}).catch(function(){return fetch('https://data-api.binance.vision/api/v3/klines?symbol='+sym+'USDT&interval='+iv+'&limit='+n).then(function(r){return r.json()})})}
 function cds(j){return j.map(function(x){return {time:Math.floor(x[0]/1000),t:+x[0],o:+x[1],h:+x[2],l:+x[3],c:+x[4],v:+x[5]}})}
 function liqP(o,w){var n=o.qty*o.entry,cap=(o.mm==='CROSS'?w:o.margin)-MMR*n,d=cap/o.qty;return o.side==='long'?o.entry-d:o.entry+d}
-function place(desk,sym,s){var w=wallet(desk);if(w<MARGIN||active(desk,sym)||cooling(desk))return;var key=desk+'|'+sym+'|'+s.side+'|'+s.sys+s.tf+s.kb;if(P.keys[key])return;var td=ymd(new Date());
+function place(desk,sym,s){var w=wallet(desk);if(w-locked(desk)<MARGIN||active(desk,sym)||cooling(desk))return;var key=desk+'|'+sym+'|'+s.side+'|'+s.sys+s.tf+s.kb;if(P.keys[key])return;var td=ymd(new Date());
 if(P.orders.filter(function(o){return o.desk===desk&&o.date===td}).length>=MAXDAY)return;
 P.keys[key]=1;var ks=Object.keys(P.keys);if(ks.length>300)delete P.keys[ks[0]];
 var mm=s.mm;
@@ -61,7 +66,8 @@ o.pnl=r==='LIQ'?-(o.mm==='CROSS'?wb:o.margin):g-o.fee;
 o.roe=o.pnl/o.margin*100;o.r=o.pnl/(Math.abs(o.entry-o.sl)*o.qty);o.review=review(o);
 var n=closedOf(o.desk).length;if(n>0&&n%30===0&&!P.reports.some(function(x){return x.desk===o.desk&&x.n===n})){P.reports.push(report(o.desk,n));toast('📒 '+DN[o.desk]+'完成第 '+n+' 單階段復盤','<br>已寫進日記，看看自己的最佳做法')}
 save();
-toast((o.pnl>0?'🎉 ':'⚠️ ')+DN[o.desk]+'：'+RS[r],'<br>'+o.sym+' '+sg(o.pnl)+'U（'+sg(o.roe,0)+'%），已自己復盤並寫進日記'+(o.pnl<0?'<br>🧊 虧損後會先冷靜，不追單':''),o.pnl>0?'win':'lose')}
+toast((o.pnl>0?'🎉 ':'⚠️ ')+DN[o.desk]+'：'+RS[r],'<br>'+o.sym+' '+sg(o.pnl)+'U（'+sg(o.roe,0)+'%），已自己復盤並寫進日記，餘額 '+wallet(o.desk).toFixed(2)+'U'+(o.pnl<0?'<br>🧊 虧損後會先冷靜，不追單':''),o.pnl>0?'win':'lose');
+if(broke(o.desk))toast('💸 '+DN[o.desk]+'的帳戶快沒錢了','<br>餘額只剩 '+wallet(o.desk).toFixed(2)+'U，不夠開一張 '+MARGIN+'U 的單。要不要再給 '+TOPUP+'U 由你決定，在帳戶卡片按按鈕。','lose')}
 function report(d,n){var cl=closedOf(d),w=cl.filter(function(o){return o.pnl>0}).length,p=w/n,z=1.96,den=1+z*z/n,ctr=(p+z*z/(2*n))/den,half=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/den,ar=cl.reduce(function(a,o){return a+(o.r||0)},0)/n;
 var A=armStats(d).arms,ks=Object.keys(A).filter(function(k){return A[k].n>=3}).sort(function(a,b){return A[b].sumR/A[b].n-A[a].sumR/A[a].n}),ls=[];
 ls.push('累計 '+n+' 單：勝率 '+Math.round(p*100)+'%（95% 區間約 '+Math.round((ctr-half)*100)+'–'+Math.round((ctr+half)*100)+'%），平均 '+ar.toFixed(2)+'R。');
@@ -96,6 +102,7 @@ var last=+j[j.length-1][4];o.last=last;if(isAct(o))step(o,last,last,now);
 if(o.status==='OPEN'&&now-o.filledAt>HOLD[o.desk])close(o,last,'TIME',now)});
 save();render();drawChart()})}
 function scan(desk){var need=ENG.CFG[desk].need,cd=cooling(desk);
+if(broke(desk)){SYMS.forEach(function(sym){AN[desk][sym]={note:'💸 帳戶只剩 '+wallet(desk).toFixed(2)+'U，不夠開一張 '+MARGIN+'U 的單，已停止開單。要不要再給 '+TOPUP+'U 由你決定（帳戶卡片有按鈕），不會自動補。',notes:[],cands:[],best:null}});if(desk===cur.desk)renderAn();return}
 if(cd){SYMS.forEach(function(sym){AN[desk][sym]={note:'🧊 '+cd.txt,notes:[],cands:[],best:null}});if(desk===cur.desk)renderAn();return}
 SYMS.forEach(function(sym){var ks=Object.keys(need);Promise.all(ks.map(function(k){return getK(sym,k,need[k]).then(cds)})).then(function(rs){var D={};
 ks.forEach(function(k,i){if(k==='1m')D.px=rs[i][rs[i].length-1].c;else D[k]=rs[i].slice(0,-1)});
@@ -112,9 +119,10 @@ h+='<tr><td>使用系統</td><td>'+sysOf(o)+(o.tf?'（'+o.tf+'）':'')+(o.v?'・
 if(o.entryWhy){h+='<tr><td>為什麼掛這裡</td><td>'+o.entryWhy+'</td></tr><tr><td>止損為什麼放那</td><td>'+o.slWhy+'</td></tr><tr><td>目標為什麼設那</td><td>'+o.tpWhy+'</td></tr>'}
 else if(o.why)h+='<tr><td>進場依據</td><td>'+o.why.join('、')+'</td></tr>';
 h+='</table>'+(op?'<button class=r data-a=close data-id='+o.id+'>手動平倉</button>':'<button class=g data-a=cancel data-id='+o.id+'>取消限價單</button>')+'</div>';return h}
-function live(){var d=cur.desk,l=acts(d),cd=cooling(d),sk=streak(d);var h='<div class=dim>模擬錢包 '+wallet(d).toFixed(2)+'U（起始 '+START+'U）</div>';
+function live(){var d=cur.desk,l=acts(d),cd=cooling(d),sk=streak(d);var h='<div class=dim>模擬錢包 '+wallet(d).toFixed(2)+'U（起始 '+START+'U'+(dep(d)?'，你另外追加了 '+dep(d)+'U':'')+'；占用保證金 '+locked(d).toFixed(2)+'U）</div>';
+if(broke(d))h+='<div class=dim style=color:#ff6369>💸 餘額不夠開一張 '+MARGIN+'U 的單，已停止開單。要不要再給 '+TOPUP+'U 由你決定（最上方的帳戶卡片有按鈕）。</div>';
 if(cd)h+='<div class=dim style=color:#ffb020>🧊 '+cd.txt+'</div>';else if(sk.n>=1)h+='<div class=dim style=color:#ffb020>上一單虧損：下一單只接受風報比至少 2 倍、而且是新依據的機會。</div>';
-if(!l.length)return h+'<div class=dim>目前沒有持倉。同事只用限價單，會自己判斷時機、系統與做法，用 15U 保證金、10 倍以上槓桿，不管你有沒有要做。</div>';return h+l.map(liveOne).join('')}
+if(!l.length)return h+'<div class=dim>目前沒有持倉。同事只用限價單，會自己判斷時機、系統與做法，每單保證金 '+MARGIN+'U、槓桿 10～50 倍，不管你有沒有要做。</div>';return h+l.map(liveOne).join('')}
 function tbl(m,lab){var ks=Object.keys(m);return '<table>'+ks.map(function(k){var s=m[k];return '<tr><td>'+lab(k)+'</td><td>'+s.n+' 單｜勝率 '+Math.round(s.w/s.n*100)+'%｜平均 '+(s.sumR/s.n).toFixed(2)+'R</td></tr>'}).join('')+'</table>'}
 function hist(){var d=cur.desk,all=P.orders.filter(function(o){return o.desk===d}),c=closedOf(d),w=c.filter(function(o){return o.pnl>0}).length,tot=c.reduce(function(a,o){return a+o.pnl},0),ar=c.length?c.reduce(function(a,o){return a+o.r},0)/c.length:0;
 var h='<div class=dim>'+DN[d]+'的日記｜已結 '+c.length+' 單｜勝率 '+(c.length?Math.round(w/c.length*100):0)+'%｜總損益 '+sg(tot)+'U｜平均 '+ar.toFixed(2)+'R'+(c.length<30?'｜還差 '+(30-c.length)+' 單到第一次階段復盤':'')+'</div>';
@@ -126,7 +134,7 @@ var les=c.filter(function(o){return o.lesson}).slice(-3).reverse();if(les.length
 h+='<p><b>日記（最近 20 筆）</b></p>'+all.filter(function(o){return !isAct(o)}).slice(-20).reverse().map(function(o){var t=o.date+' · '+o.sym+' · '+(o.side==='long'?'多':'空')+' '+o.lev+'x · '+sysOf(o)+(o.v?o.v:'')+' · ';
 if(o.status==='CLOSED')return '<details><summary>'+t+RS[o.reason]+' '+sg(o.pnl)+'U</summary>'+(o.review||[]).map(function(x){return '<p>'+x+'</p>'}).join('')+'</details>';
 return '<details><summary>'+t+(o.status==='EXPIRED'?'過期未成交':'已取消')+'</summary></details>'}).join('');return h}
-var DESC={short:'短線：持倉 1 小時到 3 天內，自己決定。只掛限價單、不追價；自己選學習頁的系統（SMC、斐波、支撐壓力＋K 線、型態）與做法，槓桿 10 倍以上。虧損後先冷靜，不盲目追單。',long:'長線：先看週線定牛熊，牛市只做多、熊市只做空；只掛限價單、不追價，進場點用學習頁的系統自己選，槓桿 10 倍以上。虧損後先冷靜，不盲目追單。'};
+var DESC={short:'短線：持倉 1 小時到 3 天內，自己決定。只掛限價單、不追價；自己選學習頁的系統（SMC、斐波、支撐壓力＋K 線、型態）與做法，槓桿 10～50 倍。虧損後先冷靜，不盲目追單。',long:'長線：先看週線定牛熊，牛市只做多、熊市只做空；只掛限價單、不追價，進場點用學習頁的系統自己選，槓桿 10～50 倍。虧損後先冷靜，不盲目追單。'};
 function renderAn(){var d=cur.desk,r=AN[d][cur.sym],h='<div class=dim>'+DESC[d]+'</div>';
 h+='<p><b>'+DN[d]+' · '+cur.sym+' 現況：</b>'+(r?r.note:'分析中…')+'</p>';
 if(r&&r.notes&&r.notes.length)h+='<details><summary>各系統為什麼沒開單（點開看）</summary>'+r.notes.slice(0,16).map(function(x){return '<p class=dim>'+x+'</p>'}).join('')+'</details>';

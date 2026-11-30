@@ -1,14 +1,14 @@
 <!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#111827"><title>資金分佈</title><style>*{box-sizing:border-box}body{margin:0;background:#0b1220;color:#e2e8f0;font-family:-apple-system,Helvetica,sans-serif;padding-bottom:30px}
 header{padding:calc(env(safe-area-inset-top) + 10px) 14px 8px;background:#111827;font-weight:700;display:flex;justify-content:space-between;align-items:center}header a{color:#38bdf8;font-size:13px;text-decoration:none;font-weight:400}
 .card{background:#1e293b;margin:10px;border-radius:12px;padding:12px}.card h3{margin:0 0 8px;font-size:15px;color:#93c5fd}.card p{margin:5px 0;font-size:13px;line-height:1.7}.muted{color:#64748b;font-size:12px;line-height:1.6}
-.kv{display:flex;justify-content:space-between;font-size:13px;padding:4px 0;gap:8px}.ok{color:#34d399}.bad{color:#f87171}.up{color:#f87171}.dn{color:#34d399}.warn{color:#fbbf24;font-size:12px;line-height:1.6;margin-top:8px}
+.kv{display:flex;justify-content:space-between;font-size:13px;padding:4px 0;gap:8px}.ok{color:#34d399}.bad{color:#f87171}.up{color:#34d399}.dn{color:#f87171}.warn{color:#fbbf24;font-size:12px;line-height:1.6;margin-top:8px}
 .stack{display:flex;height:14px;border-radius:7px;overflow:hidden;margin-bottom:8px}.stack span{display:block;height:100%}.dot{display:inline-block;width:10px;height:10px;border-radius:5px;margin-right:6px}
 .row{padding:8px 0;border-bottom:1px solid #263449}.row:last-child{border-bottom:0}.row .top{display:flex;justify-content:space-between;font-size:14px;margin-bottom:5px}.row small{color:#64748b;font-size:11px;margin-left:4px}.bar{height:10px;background:#0f172a;border-radius:5px;overflow:hidden}.bar span{display:block;height:100%;border-radius:5px}.row.sel{background:#0f172a}html.emb header{display:none}</style><script>if(window.self!==window.top)document.documentElement.classList.add("emb")</script></head><body><header><span>資金分佈</span><a href="hub.html">← 交易中心</a></header>
 <div class="card"><h3>資金集中在哪一類</h3><div id="cat" class="muted">載入中…</div></div>
 <div class="card"><h3>近5日資金流向</h3><div id="mv" class="muted">載入中…</div></div>
 <div class="card"><h3>各資產排行（點一下看細節）</h3><div id="rank" class="muted">載入中…</div></div>
 <div class="card" id="det"><span class="muted">點上面任一資產，這裡會顯示細節。</span></div>
-<div class="card"><h3>怎麼看</h3><p><b>佔比</b>：近20日平均每天的成交金額，在所有資產裡的比例。越高代表交易的錢越集中在那裡。<br><b>流入／流出</b>：近5日的資金流入強度，用「價格收在高點或低點 × 成交金額」估算（類似 Chaikin Money Flow）。紅＝流入，綠＝流出（台灣慣例）。</p><p class="muted">成交金額不等於持有的資金，只是這段時間有多少錢在交易。流入強度是代理指標，不是 ETF 申購贖回或法人買賣超的真實帳本。這只是描述，不是買賣建議。</p></div>
+<div class="card"><h3>怎麼看</h3><p><b>佔比</b>：近20日平均每天的成交金額，在所有資產裡的比例。越高代表交易的錢越集中在那裡。<br><b>流入／流出</b>：近5日的資金流入強度，用「價格收在高點或低點 × 成交金額」估算（類似 Chaikin Money Flow）。綠＝流入，紅＝流出（美股慣例）。</p><p class="muted">成交金額不等於持有的資金，只是這段時間有多少錢在交易。流入強度是代理指標，不是 ETF 申購贖回或法人買賣超的真實帳本。這只是描述，不是買賣建議。</p></div>
 <div class="card"><h3>資料狀態</h3><div id="st" class="muted">載入中…</div></div><script>
 try{if(parent!==window){const c=parent.document.querySelector('#fsw .chip');if(c&&c.textContent.indexOf('泡泡')>=0)c.textContent='資金分佈';}}catch(e){}
 const $=id=>document.getElementById(id);

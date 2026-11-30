@@ -14,7 +14,7 @@ nav button{flex:1;padding:8px 0 7px;background:none;border:0;color:#64748b;font-
 select{padding:7px;border-radius:8px;border:1px solid #334155;background:#1e293b;color:#e2e8f0;font-size:14px}
 iframe{border:0;width:100%;height:calc(100vh - 150px);display:block}.btn{display:inline-block;padding:9px 14px;border-radius:8px;background:#2563eb;color:#fff;border:0;text-decoration:none;font-size:14px;margin:4px 6px 4px 0}.btn.g{background:#334155}
 table.ft{width:100%;border-collapse:collapse}.ft th,.ft td{padding:8px 4px;border-bottom:1px solid #334155;font-size:13px;text-align:right}.ft th:first-child,.ft td:first-child{text-align:left}.ft th{color:#94a3b8;font-weight:400}
-.up{color:#f87171}.dn{color:#34d399}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini{background:#0f172a;border-radius:10px;overflow:hidden}.mini small{display:block;padding:6px 8px 0;color:#94a3b8;font-size:12px}
+.up{color:#34d399}.dn{color:#f87171}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.mini{background:#0f172a;border-radius:10px;overflow:hidden}.mini small{display:block;padding:6px 8px 0;color:#94a3b8;font-size:12px}
 .read p{background:#0f172a;border-radius:8px;padding:8px 10px}.mac{background:#0f172a;border-radius:10px;padding:10px;margin:8px 0}.mac .v{font-size:24px;font-weight:800}.mac svg{display:block;margin-top:6px}
 .evd{border-top:1px solid #334155;padding:10px 0}.evd:first-child{border-top:0}.evd b.d{font-size:14px}.tg{padding:1px 7px;border-radius:4px;font-size:11px;background:#334155;color:#cbd5e1;margin-left:6px}.tg.now{background:#1d4ed8;color:#fff}
 .yv{display:flex;gap:10px;text-decoration:none;color:#e2e8f0}.yv img{width:128px;height:72px;border-radius:8px;object-fit:cover;background:#0f172a;flex:0 0 auto}.yv div{font-size:13.5px;line-height:1.5}.yv small{display:block;color:#64748b;margin-top:4px}.yh{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.yh b{font-size:14px}</style></head><body><header><span id="ttl">總覽</span><small id="clock"></small></header>
@@ -26,8 +26,8 @@ table.ft{width:100%;border-collapse:collapse}.ft th,.ft td{padding:8px 4px;borde
 <section class="tab" id="t1"><div class="row" id="fsw" style="padding:8px 10px"></div><div id="fl"></div>
 <div id="fd" style="display:none">
 <div class="card"><h3>資金讀法（先看這個）</h3><p>「資金在哪」沒有單一答案，這頁分四層，可信度由高到低：<br><b>① 真實存量／槓桿</b>：穩定幣總量、比特幣合約未平倉量。<br><b>② 總體流動性</b>：美元淨流動性、日圓。<br><b>③ 價格輪動</b>：各類資產漲跌，是結果，不是資金帳本。<br><b>④ 官方流量</b>：ETF 淨流入流出，多數要付費。</p></div>
+<div class="card"><h3>① crypto 資金（真實資料）</h3><div id="flowtb" class="muted">載入中…</div><p class="muted" style="font-size:12px">綠漲紅跌（美股慣例）。最後一天含今日未收盤。黃金用幣安的 PAXG（黃金代幣）當代理。</p></div>
 <div class="card"><h3>② 總體流動性（每日自動更新）</h3><div id="macro" class="muted">載入中…</div></div>
-<div class="card"><h3>① crypto 資金（真實資料）</h3><div id="flowtb" class="muted">載入中…</div><p class="muted" style="font-size:12px">紅漲綠跌（台灣慣例）。最後一天含今日未收盤。黃金用幣安的 PAXG（黃金代幣）當代理。</p></div>
 <div class="card read"><h3>白話解讀（程式依上面數字自動產生）</h3><div id="flowread" class="muted">載入中…</div></div>
 <div class="card"><h3>穩定幣總量（近 60 天）</h3><div id="stab" class="muted">載入中…</div></div>
 <div class="card"><h3>③ 傳統資產輪動（TradingView 小圖）</h3><div class="row" id="rng" style="padding:0 0 8px"></div><div class="grid2" id="minis"></div><p class="muted" style="font-size:12px">股、債、金、原油、美元、房地產 REITs 的 ETF。切換期間就能比較誰強誰弱。</p></div>

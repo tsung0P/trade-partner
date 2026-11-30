@@ -1,27 +1,9 @@
 {
- "updated": "2026-11-30T13:24+08:00",
+ "updated": "2026-12-01T07:31+08:00",
  "ff": [
   "thisweek.json"
  ],
  "events": [
-  {
-   "t": "2026-11-29T18:15+08:00",
-   "c": "All",
-   "i": "Medium",
-   "n": "OPEC-JMMC Meetings",
-   "en": "OPEC-JMMC Meetings",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-11-29T19:15+08:00",
-   "c": "All",
-   "i": "Medium",
-   "n": "OPEC Meetings",
-   "en": "OPEC Meetings",
-   "f": "",
-   "p": ""
-  },
   {
    "t": "2026-11-30T09:05+08:00",
    "c": "JPY",
@@ -100,7 +82,7 @@
    "i": "Medium",
    "n": "ISM 製造業 PMI",
    "en": "ISM Manufacturing PMI",
-   "f": "55.2",
+   "f": "55.0",
    "p": "55.5"
   },
   {
@@ -109,7 +91,7 @@
    "i": "Medium",
    "n": "JOLTS 職位空缺",
    "en": "JOLTS Job Openings",
-   "f": "7.49M",
+   "f": "7.44M",
    "p": "7.52M"
   },
   {
@@ -136,7 +118,7 @@
    "i": "High",
    "n": "CPI 月率",
    "en": "CPI m/m",
-   "f": "-0.3%",
+   "f": "-0.2%",
    "p": "0.2%"
   },
   {
@@ -172,7 +154,7 @@
    "i": "Low",
    "n": "初請失業金人數",
    "en": "Unemployment Claims",
-   "f": "188K",
+   "f": "190K",
    "p": "189K"
   },
   {
@@ -190,7 +172,7 @@
    "i": "High",
    "n": "Employment Change",
    "en": "Employment Change",
-   "f": "20.3K",
+   "f": "19.2K",
    "p": "-4.7K"
   },
   {
@@ -217,7 +199,7 @@
    "i": "High",
    "n": "非農就業人數",
    "en": "Non-Farm Employment Change",
-   "f": "92K",
+   "f": "94K",
    "p": "165K"
   },
   {
@@ -235,7 +217,7 @@
    "i": "Medium",
    "n": "密大消費者信心初值",
    "en": "Prelim UoM Consumer Sentiment",
-   "f": "53.1",
+   "f": "53.4",
    "p": "51.0"
   },
   {
@@ -250,22 +232,22 @@
  ],
  "news": [
   {
+   "title": "美國產能過剩301報告 台灣關稅稅率15％不疊加 政院上午8：30記者會說明",
+   "src": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNNU1kNmpuZnp1d3AxaEdmcE1peGlveDVPTTd3TksyTFlQLVh3Y1lnMElWemJJMFBqdFpfQk9fUDdpdEstbE5xdXVGbFNmUDR0bE9xWmNCUzZEWWRKY1lhSXRaeWs0a1RXdDdOSmtyRHZQeGZzX0RiS0d4ejZDOUNlcG4zLWZwdkVpNkxsakZKVFhYN3JFQ0lhaDgzS1RkNzhHd3dyQ0JKVU1aQzUtZGRjOXY0dlNYR25vdjNDN2FiRWRzZVpqXzFCbGFEdGl4YVdhQ05ZdWJ6TkQyTTZjQ044TkVHNFc2WHAyOTUwcExtbXRxa0FNMjZBelFEQ1R5VGNXQkNJR1RRSE9kTTUxQ0EtUXFQQk8xNWt1dmV2VU16NVhsRUIyZjMwV2cxR2M4WVluY3J1MVJvZ3pRaTcxT28xVjZMRjA3YTVmRHhaRzdXWWpNbVRuc2J6TE94VEdHbmxkT040Q1RRcXZmUm94ZF9wS2MxZkwzWlMzNzJnaWZtdFN0RUpXUTVRcUU2bW15OUxsZm5QM2ltX010UDA1OGwtZEM1VQ?oc=5",
+   "pub": "Wed, 25 Nov 2026 22:28:02 GMT"
+  },
+  {
    "title": "美301調查出爐擬對14經濟體加關稅 台灣協議稅率至少15%",
    "src": "中央社 CNA",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jaTZUaVhqZ3NZUUdjMUJ2Qm95LXdPUVM3THNCMHVxS0FIUUNiSHp2cVZ1bFplc2gtb2ZCMTdNanA4Sm52OXA5NGtIdTFzdnBGMjNyVnF2czRzbGpPeklv?oc=5",
    "pub": "Wed, 25 Nov 2026 13:36:00 GMT"
   },
   {
-   "title": "川普關稅再出招！美擬對14貿易夥伴課新稅 台灣也在列",
+   "title": "美擬對14國課產能過剩關稅 台灣建議稅率15%不疊加",
    "src": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XMV9QMElTOUJLald6dWFTNl8tZjBYMlBWbTRiSWlvVjl3SmlJN2Z5Z3VwZl9xLUVUaXNPTTFSSkxVczZWUXI3YmRvalJtOHc?oc=5",
-   "pub": "Wed, 25 Nov 2026 13:18:54 GMT"
-  },
-  {
-   "title": "川普就是想填補關稅缺口！彭博推演「產能過剩稅」兩劇本| 全球財經| 全球",
-   "src": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBWeDlXVTZwaTNjQ0Zfeks2UzY2MFVkWExBUXlBbFJWcTI0Nm5rTm5PcTNLaGgzcGlHOUdFeVRyakJ4WEV5elJhcXdTbFUwZ2o5?oc=5",
-   "pub": "Wed, 25 Nov 2026 06:10:37 GMT"
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lODlKVC1OLTIycTBaRHhQeElzcHMzazJ0eWxPLW1wOGxrS1VuY1hTdVFZdlVBUDJRX2tkWXNFT1M0RXRiOF9UWFJmZk9WSWM?oc=5",
+   "pub": "Wed, 25 Nov 2026 22:52:23 GMT"
   },
   {
    "title": "美國提議對14國課徵產能過剩關稅 台灣上限15％ 中國恐跳升至40％",
@@ -280,10 +262,10 @@
    "pub": "Thu, 26 Nov 2026 23:20:00 GMT"
   },
   {
-   "title": "川普新關稅最快本週公布！台灣等16個經濟體入列 中國恐遭課最高稅率",
-   "src": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMitANBVV95cUxPZGhpc21uTTlfT09yb29YZUw1WkpLeUdDN0t0aW1HMklNTjlwSEdxVTNNZ1FOSW1IVE9JQ2JEV1R0ZnBDV1hjd1VxczRJbk9yeE43WHpIWDNXYnd2MkFOUVppZ3BvWUtVRGFQdGZNbkkwVTdzMzlXS0ljQm43R3hMSENKTW1oc1ItSm1Nb0JER2JqeWp5UlpidW91dGM1LXNuTzJ2VHZDaGY3c2hxWnJxd290QXp1aHROLTNiTTFnSFk1bWppOFg0cDBnNDNMMVF0ZmJCdi1PY0hHOE9IckRHYkFrcjBCaFEwbHVtTURjaFZCZGNoRFJlQ2UwOVhyYlIzTC12UnYxbFBTOXZnOGFOYjJvdE96NXhHMTJzNVc2bmVyUnlzTkQ2eUYtRmhJUEVnUHYzSlN0cVViZmQwX3ZrXzZMQkpnRmFrcnRndnNkQmVfSm4zVTBvbk1KVl9sNmFWeTJHaDBPZXJKRGhNVGt2SmZfZEtZeHlCT3plRTc1V2Vzb3B2OVJhV0pjdmp3RW5uU3NWNHNsM1lCckljWndUZEJ6MHhpSGROWm5velR4YkJJelZy?oc=5",
-   "pub": "Tue, 24 Nov 2026 21:42:04 GMT"
+   "title": "涵蓋數十國！傳美國最快本周提高關稅 知情人士：這國稅率恐高於他國",
+   "src": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4xWXgteEJhb19KY1lyTVJOYzQtS3pxWkxGS0RkRWgtM1pSNnNMdXJHSk1QeUozcXRlMVJObERXb3FjXzEtM0R5dG9lY0pVeDFp0gFWQVVfeXFMUGc4cE9qM19EV0FzLUw3eFVTcE0wbzJ1RmJsNnZfZ3htQ0pIN3JJUVZmVjh4czJrY3hYR05aaVFsR1FKMjhJVG9nVGxvbmVWUS1wanJad0E?oc=5",
+   "pub": "Tue, 24 Nov 2026 13:48:06 GMT"
   },
   {
    "title": "台美關稅談判取得階段性進展，持續為台灣產業爭取公平競爭的有利條件。",
@@ -292,34 +274,34 @@
    "pub": "Thu, 26 Nov 2026 09:33:32 GMT"
   },
   {
-   "title": "話題》美301關稅攤牌 台灣15％待遇藏隱憂 誰是贏家、誰成輸家？",
-   "src": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bmphemI2TnNlZW1fZVg1bmZPOUNnT3BCeUVhWVRmZnJWVEl5cGZicUxJVmp2d0J3SkZlWGptZExwRWZkemhlMVBoUkVXU000a1lUNmNDWDVWOXg5SGtF?oc=5",
-   "pub": "Thu, 26 Nov 2026 04:31:00 GMT"
+   "title": "【MM一週盤前】黃仁勳回歸、關稅再起、PCE 超預期，本週關注美國非農就業！",
+   "src": "MacroMicro",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcHBneHpSXzA1TU1QUUhoaU1wTzhUcFU2c2J1YjdfSGxHS2lwbkVqRUF5ejBTb0ljTVhnU1M1T3JaMDRoeFdFWWJGVXhDNnR4SFdja1JIOEtrNU4tdkV2VTNXOGtOT3VDUTlLUkx0cl9jSG9Yd1VlaXJkSno4WHRZQktUelN1TkI4SXdKLUtRS1BGdjVCMkhoZXY0QWNXUzhhTG5JaEpWY2hOSUFPUDR3YVRkZVpHblRKMWhpS3h2R3BGUmFtMGphYlFVbFZyQUdiZG5BNWxXeHl3OFh0aW5iazFXaXlSbzlFLUNLdA?oc=5",
+   "pub": "Sun, 29 Nov 2026 11:24:21 GMT"
   },
   {
-   "title": "美擬對14國課產能過剩關稅 台灣建議稅率15%不疊加",
+   "title": "美國祭「301條款」擬對台課15%關稅 經濟部長：有信心與日韓一致",
+   "src": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPVnl6c0E2NU5IZkthQlNhMkhKNWE4TXhMclJUSTNyVHVVTXo2MWV1aFUyZEppNU1qOHo1LV9VZi1CaWRjZ1IxWFA3cEVrZmhKYjN3NC1DZ2RxelpuU25nNExfcVdmZ3FLdUh1T3RJS3kxRkMxYkhfV0F3VzlaTk0zX2s0YTlGdVB2dDN0RkwyQzh6UWx1Zm8wTWJPTkUzbFliTE8tczNfSHNtWDRfZ2FIM0EwcWNydFFPcDZiT1d0ME1QeVE5WkZHSkxPSFI3RTZpWGhHbWtjckZXaXhpZk44YUJZSU5EUXVkQmJlTUlBam9Yd0YxTWk2WmNLWGNUU3ByZllQX19xSHNzVVFiRWpPQkZ0VGp4aGtlbGd6VFpkYlM4OFdGUFVGamFrMXRJSlFNc3VVLWc1THdSY3FYZWJ0VjJTc2JhZ2JGZEk2b1p2S3ZuekEwT1doSENyZURTbnQ0NnNKVm1hZzF5OUxaRl9BUUszRlYyVnp5SHdtdWo2N24xOTJuRkVRVUtlQXRfRGl5NUZPX05melRPb28?oc=5",
+   "pub": "Thu, 26 Nov 2026 02:30:16 GMT"
+  },
+  {
+   "title": "川普新一輪關稅要來了！美調查16個貿易夥伴 台灣、中國都入列",
    "src": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lODlKVC1OLTIycTBaRHhQeElzcHMzazJ0eWxPLW1wOGxrS1VuY1hTdVFZdlVBUDJRX2tkWXNFT1M0RXRiOF9UWFJmZk9WSWM?oc=5",
-   "pub": "Wed, 25 Nov 2026 22:52:23 GMT"
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vdF9PU1Nmc2NEb3lvZ05teXJqM3QyWU82MGNPYml1TXBfNXFGVGNnS1JWMExEbkN5S3d0TzJzVEhFYmZEWnpFcDJGRlFyczA?oc=5",
+   "pub": "Wed, 25 Nov 2026 01:21:26 GMT"
   },
   {
-   "title": "301關稅又來了？台經院：估稅率不超過15%不用太擔心| 產經",
+   "title": "傳美國準備調高對中國與其他國家關稅最快本週公布| 國際",
    "src": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WVVIySXMwbVZMa24xeTQ3STZMa1l6S3k2dkJwQUxkWE85MzA1alBHVk9nTjdpVzFpdC1ERENxZ2dERXFyZUU5MjNFUXRtNG1acFRzNG5wSHlvLTBMb1E?oc=5",
-   "pub": "Wed, 25 Nov 2026 05:12:00 GMT"
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GMVV2SWVBbDRjOW1wN2FRS2ZhbEI5WHRRQV9qbkNWby1EZXVKMlJLR3BlYUtFY1AtbHhpNmtrVC15RlZKNExuTk1sNWpFWFl0VUp1ZjROSUk2TThvMUpv?oc=5",
+   "pub": "Tue, 24 Nov 2026 16:19:00 GMT"
   },
   {
-   "title": "川普再嗆「台灣偷晶片」 放話2年後關稅上看200％ 台積電德州廠時間軸很微妙- 國際",
-   "src": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBtRVh1NjAtUmFseFEtcVJBRVFsUl9VYnNrMGFnOWRUX2RDY3FJbE5LbWhYY3ZKU2ctS2s1VmVtZzk0LWdUNDJLR1lGV3RaTUZMcGgyZTZiNHZhZFRYRkFv?oc=5",
-   "pub": "Wed, 25 Nov 2026 01:58:00 GMT"
-  },
-  {
-   "title": "301關稅台灣奪15%不疊加MFN「各國最低級別」！美規車零關稅何時能成？鄭麗君親揭「這時點」就落實",
-   "src": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMivwNBVV95cUxNdlNZelpkeU8xckF1aUFKczk0VlNGVmxrZEFCdUJVdTRKcDVrTnRkSVRlZkwwa3lEQ2U1dldmU0ZEM3NEYUpSNnc0XzdHS1NldmlCNUdISlRILWRxbjc4LWRiT3pFejRidVhjNWRyck5oY0t4dTJtTHcyaVU5OFBTOV9ZU2w1cGxDRFgwVm1aRHZySjBNZ3ZRYndhc3NDbzRuMTBpOUFoZzNrNUMyaHc4Si1PejY1R3p3aDJCRGh2SjRNUUlfN25oUGpFRzFVLVAtOHZ6Sjkzbzc4SC1ySHZuaXMtOFdjZDBaS3BseS15NVFCb3ZpNVVrb3c0RUVBRVpObnpaVFZ2NngxVlNNbU1Na0lBMEtJcXhjMXpJRkxKNl80c0NKSEJ2aWlac2RyX2VXVllRSi1kSWdRODZpN3dVTjBTVHpJOEM3a2tRaXlEbjk3aUp1M1pKUW5UMUJ1VXQ3OVpiV25FZl9sME12X0ZvYm9fSEs1QkhfaC1ybno0Um1YUnlPeVZ2V3BMOWZaODFhMHRRZ2d3bUQ5OWtzWkhtUFhadmpOSEhtYkQtVzlfZWNUQU5JclpjaUlXQ1NyUHc?oc=5",
-   "pub": "Fri, 27 Nov 2026 06:04:36 GMT"
+   "title": "301 關稅效應 工具機、自行車等傳產接單面臨考驗",
+   "src": "經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwOUV1U2ZxSHdDaXFRZjZ6cXJ3aHo4SGNTUHBUZnRYdHdEVUF6WU93NkRWc0YtcXJybnVEck5kcHRzREt2Snlod2VubDJTZmFKRkR4SFh6eFI4Z9IBX0FVX3lxTFBCQ1llX3F4d2FuRmVDOE5ia0Jad010Q0hENTVZalhPZjM4dW1xRVgzTF8tZEl2eEVIMjMxN3ppS19TMUVoelJBNjdMMDVWbWtHdV9ESUkydnFUMjV5bWFz?oc=5",
+   "pub": "Thu, 26 Nov 2026 19:45:27 GMT"
   }
  ]
 }

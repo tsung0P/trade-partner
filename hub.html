@@ -164,21 +164,14 @@ let rt=0;function renderLiq(force){if(!force&&Date.now()-rt<800)return;rt=Date.n
 $('liqfeed').innerHTML=liq.list.map(x=>'<div><span class="'+(x.long?'L':'S')+'">'+x.s.replace('USDT','')+' '+(x.long?'多單爆':'空單爆')+'</span><span>'+x.p+'｜'+fm(x.usd)+'U</span></div>').join('');
 const sym=$('lsym').value,b=liq.bins[sym];if(b){const rows=Object.entries(b).sort((a,c)=>(c[1].l+c[1].s)-(a[1].l+a[1].s)).slice(0,8).sort((a,c)=>c[0]-a[0]);const mx=Math.max(...rows.map(r=>r[1].l+r[1].s));$('liqhist').innerHTML='<div class="muted" style="font-size:12px;margin-bottom:6px">'+sym+'（跟上方選單同步），紅＝多單被清算，綠＝空單被清算</div>'+rows.map(([p,v])=>'<div style="display:flex;align-items:center;gap:6px;font-size:12px;margin:3px 0"><span style="width:70px">'+(+p).toFixed(2)+'</span><div style="flex:1;display:flex;height:10px"><i style="width:'+v.l/mx*100+'%;background:#f87171"></i><i style="width:'+v.s/mx*100+'%;background:#34d399"></i></div><span style="width:56px;text-align:right">'+fm(v.l+v.s)+'</span></div>').join('');}}
 show(+(localStorage.getItem('hub_tab2')||0));
-</script><script src="events.js?v=3"></script>
+</script><script src="events.js?v=4"></script>
 <script>
 (function(){
-var IC='<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4"/><circle cx="12" cy="3.5" r="1"/><circle cx="9" cy="14" r="1.2" fill="currentColor"/><circle cx="15" cy="14" r="1.2" fill="currentColor"/></svg>';
-var d=document.createElement('div');d.id='aiw';
-d.style.cssText='position:fixed;right:2px;bottom:calc(env(safe-area-inset-bottom) + 66px);z-index:20;display:flex;flex-direction:column;align-items:flex-end;gap:8px';
-var it='display:block;color:#fff;text-decoration:none;border-radius:10px;padding:11px 16px;font-size:14px;font-weight:700;min-width:120px';
-d.innerHTML='<div id="aim" style="display:none;background:#111827;border:1px solid #334155;border-radius:12px;padding:6px;box-shadow:0 6px 18px rgba(0,0,0,.6)"><div style="color:#94a3b8;font-size:11px;padding:2px 4px 6px">選擇 AI 助理</div>'
-+'<a href="coach.html" style="'+it+';background:#1d4ed8;margin-bottom:6px">Coach</a>'
-+'<a href="desk.html" style="'+it+';background:#166534">Partner</a></div>'
-+'<button id="aib" aria-label="AI 助理" style="width:26px;height:26px;padding:0;border-radius:50%;border:1px solid #334155;background:rgba(30,41,59,.6);color:#38bdf8;font-size:11px;opacity:.75;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent">'+IC+'</button>';
-document.body.appendChild(d);
-var m=d.querySelector('#aim'),bt=d.querySelector('#aib');
-bt.onclick=function(e){e.stopPropagation();var o=m.style.display=='none';m.style.display=o?'block':'none';bt.innerHTML=o?'✕':IC;};
-document.addEventListener('click',function(e){if(!d.contains(e.target)){m.style.display='none';bt.innerHTML=IC;}});
+var IC='<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4"/><circle cx="12" cy="3.5" r="1"/><circle cx="9" cy="14" r="1.2" fill="currentColor"/><circle cx="15" cy="14" r="1.2" fill="currentColor"/></svg>';
+var d=document.createElement('a');d.id='aiw';d.href='ai.html';d.setAttribute('aria-label','AI 助理');
+d.style.cssText='position:fixed;right:4px;bottom:calc(env(safe-area-inset-bottom) + 66px);z-index:20;width:40px;height:40px;border-radius:50%;border:1px solid #334155;background:rgba(30,41,59,.85);color:#38bdf8;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 12px rgba(0,0,0,.5);-webkit-tap-highlight-color:transparent';
+d.innerHTML=IC;document.body.appendChild(d);
 })();
 </script>
+<script>var APPV='4';fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(v=>{v=v.trim();if(v&&v!==APPV&&sessionStorage.getItem('rv')!==v){sessionStorage.setItem('rv',v);location.replace('hub.html?v='+v);}}).catch(()=>{});</script>
 </body></html>

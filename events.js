@@ -87,6 +87,6 @@ setTimeout(function(){try{var s=doc.getElementById('sym');if(s)s.dispatchEvent(n
 setInterval(function(){document.querySelectorAll('iframe').forEach(function(f){var s=f.getAttribute('src')||'';if(!/systems\.html/.test(s))return;try{var w=f.contentWindow,d=f.contentDocument;if(d&&d.readyState==='complete'&&w&&typeof w.draw==='function'&&typeof w.eval==='function'&&!w.__pt)patchSys(w,d);}catch(e){}});},1000);
 })();
 (function(){
-function sync(){var a=document.querySelector('a[href="coach.html"]'),b=a?a.parentNode:null;if(!b)return;var o=document.querySelector('nav button.on'),k=o?o.getAttribute('data-t'):'0';b.style.display=(k==='4'||k==='5')?'none':'flex';}
+function sync(){var b=document.getElementById('aiw');if(!b)return;var o=document.querySelector('nav button.on'),k=o?o.getAttribute('data-t'):'0';b.style.display=(k==='4'||k==='5')?'none':'flex';}
 setInterval(sync,300);
 })();

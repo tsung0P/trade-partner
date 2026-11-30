@@ -9,7 +9,7 @@ def get(u, timeout=30):
     return urllib.request.urlopen(req, timeout=timeout).read().decode('utf-8', 'replace')
 
 
-def yahoo(sym, rng='6mo'):
+def yahoo(sym, rng='6mo', need_vol=True):
     u = 'https://query1.finance.yahoo.com/v8/finance/chart/' + urllib.parse.quote(sym) + '?range=' + rng + '&interval=1d'
     j = json.loads(get(u))
     r = j['chart']['result'][0]
@@ -17,13 +17,13 @@ def yahoo(sym, rng='6mo'):
     o = {'t': [], 'h': [], 'l': [], 'c': [], 'v': [], 'src': 'Yahoo'}
     for i, t in enumerate(r['timestamp']):
         h, l, c, v = q['high'][i], q['low'][i], q['close'][i], q['volume'][i]
-        if h is None or l is None or c is None or v is None or v <= 0:
+        if h is None or l is None or c is None or (need_vol and (v is None or v <= 0)):
             continue
         o['t'].append(t * 1000)
         o['h'].append(h)
         o['l'].append(l)
         o['c'].append(c)
-        o['v'].append(v)
+        o['v'].append(v or 0)
     if len(o['t']) < 45:
         raise ValueError('too few bars for ' + sym)
     return o
@@ -68,7 +68,7 @@ def liquidity():
 
 
 def jpy():
-    o = yahoo('JPY=X', '1y')
+    o = yahoo('JPY=X', '1y', need_vol=False)
     t = [dt.datetime.utcfromtimestamp(x / 1000).strftime('%Y-%m-%d') for x in o['t']]
     return {'c': o['c'], 't': t, 'src': 'Yahoo'}
 

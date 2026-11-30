@@ -1,0 +1,325 @@
+{
+ "updated": "2026-11-30T08:20+08:00",
+ "ff": [
+  "thisweek.json"
+ ],
+ "events": [
+  {
+   "t": "2026-11-29T18:15+08:00",
+   "c": "All",
+   "i": "Medium",
+   "n": "OPEC-JMMC Meetings",
+   "en": "OPEC-JMMC Meetings",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-11-29T19:15+08:00",
+   "c": "All",
+   "i": "Medium",
+   "n": "OPEC Meetings",
+   "en": "OPEC Meetings",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-11-30T09:05+08:00",
+   "c": "JPY",
+   "i": "High",
+   "n": "BOJ Gov Ueda 講話",
+   "en": "BOJ Gov Ueda Speaks",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-11-30T15:29+08:00",
+   "c": "EUR",
+   "i": "Medium",
+   "n": "German Prelim CPI m/m",
+   "en": "German Prelim CPI m/m",
+   "f": "-0.3%",
+   "p": "-0.2%"
+  },
+  {
+   "t": "2026-11-30T21:30+08:00",
+   "c": "CAD",
+   "i": "High",
+   "n": "GDP m/m",
+   "en": "GDP m/m",
+   "f": "-0.1%",
+   "p": "0.0%"
+  },
+  {
+   "t": "2026-11-30T22:30+08:00",
+   "c": "EUR",
+   "i": "Medium",
+   "n": "ECB President Lagarde 講話",
+   "en": "ECB President Lagarde Speaks",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-01T00:30+08:00",
+   "c": "EUR",
+   "i": "Medium",
+   "n": "ECB President Lagarde 講話",
+   "en": "ECB President Lagarde Speaks",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-01T16:15+08:00",
+   "c": "AUD",
+   "i": "High",
+   "n": "RBA Gov Bullock 講話",
+   "en": "RBA Gov Bullock Speaks",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-01T18:00+08:00",
+   "c": "EUR",
+   "i": "Medium",
+   "n": "Core CPI 年率初值",
+   "en": "Core CPI Flash Estimate y/y",
+   "f": "2.6%",
+   "p": "2.5%"
+  },
+  {
+   "t": "2026-12-01T18:00+08:00",
+   "c": "EUR",
+   "i": "Medium",
+   "n": "CPI 年率初值",
+   "en": "CPI Flash Estimate y/y",
+   "f": "3.8%",
+   "p": "4.0%"
+  },
+  {
+   "t": "2026-12-01T23:00+08:00",
+   "c": "USD",
+   "i": "Medium",
+   "n": "ISM 製造業 PMI",
+   "en": "ISM Manufacturing PMI",
+   "f": "55.2",
+   "p": "55.5"
+  },
+  {
+   "t": "2026-12-01T23:00+08:00",
+   "c": "USD",
+   "i": "Medium",
+   "n": "JOLTS 職位空缺",
+   "en": "JOLTS Job Openings",
+   "f": "7.49M",
+   "p": "7.52M"
+  },
+  {
+   "t": "2026-12-01T23:00+08:00",
+   "c": "USD",
+   "i": "Low",
+   "n": "FOMC 委員 Bowman 講話",
+   "en": "FOMC Member Bowman Speaks",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-02T08:30+08:00",
+   "c": "AUD",
+   "i": "High",
+   "n": "GDP q/q",
+   "en": "GDP q/q",
+   "f": "0.5%",
+   "p": "0.4%"
+  },
+  {
+   "t": "2026-12-02T15:30+08:00",
+   "c": "CHF",
+   "i": "High",
+   "n": "CPI 月率",
+   "en": "CPI m/m",
+   "f": "-0.3%",
+   "p": "0.2%"
+  },
+  {
+   "t": "2026-12-02T16:40+08:00",
+   "c": "EUR",
+   "i": "Medium",
+   "n": "ECB President Lagarde 講話",
+   "en": "ECB President Lagarde Speaks",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-02T23:30+08:00",
+   "c": "USD",
+   "i": "Low",
+   "n": "EIA 原油庫存",
+   "en": "Crude Oil Inventories",
+   "f": "",
+   "p": "1.1M"
+  },
+  {
+   "t": "2026-12-03T17:00+08:00",
+   "c": "EUR",
+   "i": "Medium",
+   "n": "ECB President Lagarde 講話",
+   "en": "ECB President Lagarde Speaks",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-03T21:30+08:00",
+   "c": "USD",
+   "i": "Low",
+   "n": "初請失業金人數",
+   "en": "Unemployment Claims",
+   "f": "188K",
+   "p": "189K"
+  },
+  {
+   "t": "2026-12-03T23:00+08:00",
+   "c": "USD",
+   "i": "Medium",
+   "n": "ISM 服務業 PMI",
+   "en": "ISM Services PMI",
+   "f": "54.6",
+   "p": "54.5"
+  },
+  {
+   "t": "2026-12-04T21:30+08:00",
+   "c": "CAD",
+   "i": "High",
+   "n": "Employment Change",
+   "en": "Employment Change",
+   "f": "20.3K",
+   "p": "-4.7K"
+  },
+  {
+   "t": "2026-12-04T21:30+08:00",
+   "c": "CAD",
+   "i": "High",
+   "n": "失業率",
+   "en": "Unemployment Rate",
+   "f": "6.7%",
+   "p": "6.7%"
+  },
+  {
+   "t": "2026-12-04T21:30+08:00",
+   "c": "USD",
+   "i": "High",
+   "n": "平均時薪月率",
+   "en": "Average Hourly Earnings m/m",
+   "f": "0.3%",
+   "p": "0.4%"
+  },
+  {
+   "t": "2026-12-04T21:30+08:00",
+   "c": "USD",
+   "i": "High",
+   "n": "非農就業人數",
+   "en": "Non-Farm Employment Change",
+   "f": "92K",
+   "p": "165K"
+  },
+  {
+   "t": "2026-12-04T21:30+08:00",
+   "c": "USD",
+   "i": "High",
+   "n": "失業率",
+   "en": "Unemployment Rate",
+   "f": "4.1%",
+   "p": "4.1%"
+  },
+  {
+   "t": "2026-12-04T23:00+08:00",
+   "c": "USD",
+   "i": "Medium",
+   "n": "密大消費者信心初值",
+   "en": "Prelim UoM Consumer Sentiment",
+   "f": "53.1",
+   "p": "51.0"
+  },
+  {
+   "t": "2026-12-04T23:00+08:00",
+   "c": "USD",
+   "i": "Medium",
+   "n": "Prelim UoM Inflation Expectations",
+   "en": "Prelim UoM Inflation Expectations",
+   "f": "",
+   "p": "4.3%"
+  }
+ ],
+ "news": [
+  {
+   "title": "川普政府再出手！美國301關稅出爐，台灣「15%不疊加」列最低級別、半導體享232配額內0%，14國稅率總整理｜股市話題",
+   "src": "永豐金證券",
+   "link": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxPMzlZSU0wR2YtOEQzUFFaWGFIZWJ5Xy1qTEQ2YlpvMmVfTllnZFNvX2hyWm9jOUNkNzQ4b3lDZXN1dW91T2NFSVZpUDktZHZ4UmVHV1ZWaFFsYVBfdzBCSGV5RUNBVVBCUzhBWldaU0lKbDNFYkk2SlhrWVRyY0h3eFVKWldOOWN1ZnVFWThzV2hKVDRBdDJvb3hwczFOcDJkcUNGc0hLNkw1MVN6UF90MmlQM29KM09RbFlQWXJrcWlyUkFJd3U1M29lX0JhUmZZVE1kT0pxbHU1TkxCYUZKWW9IOGs2YnFQc19vTFFDanVTaFBya21DX1A5MFlLcWt6NW53U3ktaWt5WHBRMUJPZWM0MDdTQV9CQUFUOUUwXzY1VDNQWURlSVFNMzhhZklwb3VjenNyZzVGMWd4amV5MUxHTUs4UHN0cTFzY0VsN1VXb3kybVZvMkN2aTAwY2xnVVdrS1dCR25NeXhqRHlTM08weW1iYTluMW1mbDR4bzVJdDJHUmJVRHhaZE52N2Y2MVh5VHpnTmFpMmRGSm5NZ0tlcXNiVXhQeFB2Q0dkRFBRS3A1VXRUSkQ0cG9ISGY4UEM0NWs5SUt4TkQyMS1UbUNZLUlhUG9zczM2R3JncmhCdXowaVFVc2ZWYjdnZkx1dXF2VUtTbzVoWDRCOURocWo3RHVGWXdmU25oYTF4alZYS1NyWlI5djJXd3h5RmxHRG1VSWsxRl9aVDl6NkdLNGxKbHRjQkVvdV96UWUwTjdJYzBOYTI0UXpQdFVFTmo5TUlMY0lJd0Y4LVlQNFZsRkNpWDlMTmFqSXprUGwzTHpxamtfZ1A0?oc=5",
+   "pub": "Thu, 26 Nov 2026 02:34:01 GMT"
+  },
+  {
+   "title": "美國產能過剩301報告 台灣關稅稅率15％不疊加 政院上午8：30記者會說明",
+   "src": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMiowNBVV95cUxNNU1kNmpuZnp1d3AxaEdmcE1peGlveDVPTTd3TksyTFlQLVh3Y1lnMElWemJJMFBqdFpfQk9fUDdpdEstbE5xdXVGbFNmUDR0bE9xWmNCUzZEWWRKY1lhSXRaeWs0a1RXdDdOSmtyRHZQeGZzX0RiS0d4ejZDOUNlcG4zLWZwdkVpNkxsakZKVFhYN3JFQ0lhaDgzS1RkNzhHd3dyQ0JKVU1aQzUtZGRjOXY0dlNYR25vdjNDN2FiRWRzZVpqXzFCbGFEdGl4YVdhQ05ZdWJ6TkQyTTZjQ044TkVHNFc2WHAyOTUwcExtbXRxa0FNMjZBelFEQ1R5VGNXQkNJR1RRSE9kTTUxQ0EtUXFQQk8xNWt1dmV2VU16NVhsRUIyZjMwV2cxR2M4WVluY3J1MVJvZ3pRaTcxT28xVjZMRjA3YTVmRHhaRzdXWWpNbVRuc2J6TE94VEdHbmxkT040Q1RRcXZmUm94ZF9wS2MxZkwzWlMzNzJnaWZtdFN0RUpXUTVRcUU2bW15OUxsZm5QM2ltX010UDA1OGwtZEM1VQ?oc=5",
+   "pub": "Wed, 25 Nov 2026 22:28:02 GMT"
+  },
+  {
+   "title": "美301調查出爐擬對14經濟體加關稅 台灣協議稅率至少15%",
+   "src": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jaTZUaVhqZ3NZUUdjMUJ2Qm95LXdPUVM3THNCMHVxS0FIUUNiSHp2cVZ1bFplc2gtb2ZCMTdNanA4Sm52OXA5NGtIdTFzdnBGMjNyVnF2czRzbGpPeklv?oc=5",
+   "pub": "Wed, 25 Nov 2026 13:36:00 GMT"
+  },
+  {
+   "title": "川普關稅再出招！美擬對14貿易夥伴課新稅 台灣也在列",
+   "src": "鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9XMV9QMElTOUJLald6dWFTNl8tZjBYMlBWbTRiSWlvVjl3SmlJN2Z5Z3VwZl9xLUVUaXNPTTFSSkxVczZWUXI3YmRvalJtOHc?oc=5",
+   "pub": "Wed, 25 Nov 2026 13:18:54 GMT"
+  },
+  {
+   "title": "美國提議對14國課徵產能過剩關稅 台灣上限15％ 中國恐跳升至40％",
+   "src": "自由財經",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPU1ZyaEJCYjJxVkVhOHFuTzdRVElwSWQ0NXB0UFNsbzhWT1ZYc1AtMG5kUHh5aHNmS1pIalJvSkxTazFPMXl3VGNUbmdKLTdQUWxsdlFRU3J3QXF1Q0Nj0gFkQVVfeXFMTnhENms3V1lscWh0MURiWU0tSUtubHBGV3ZzcFBuRzZQU1A0VWt0MkdpVzN5RC1OQURpd1lvX2twbUFPaUVERDZyMUxXcGlCbGFOMkVOMGlyQmdpXzZqa0tTVTlWQg?oc=5",
+   "pub": "Wed, 25 Nov 2026 15:51:52 GMT"
+  },
+  {
+   "title": "風評：川普新關稅台灣增加50%，值得高興嗎？ | 主筆室 | 評論",
+   "src": "Storm.mg",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81LUx2NjlvX0VUUkdRbmVuVUlYMzJvWEVLZHUxVk5aYlpZcTdQUVBKUnhOUGpPUFo0QTdJWVNtR2dac25jMmduWjB2Q29CUQ?oc=5",
+   "pub": "Thu, 26 Nov 2026 23:20:00 GMT"
+  },
+  {
+   "title": "台美關稅談判取得階段性進展，持續為台灣產業爭取公平競爭的有利條件。",
+   "src": "民主進步黨",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aX1ZJS0RLUEJxaWdGX19vRGh3Z1E4ekhUWnI4dHBiT3BhR2lTOFFoSXdIRzZhZlNwejJHU2l4eXByNXNhdVAzdlVCQ1l6Q3J1TkhrNm1MNVZoZw?oc=5",
+   "pub": "Thu, 26 Nov 2026 09:33:32 GMT"
+  },
+  {
+   "title": "話題》美301關稅攤牌 台灣15％待遇藏隱憂 誰是贏家、誰成輸家？",
+   "src": "工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0bmphemI2TnNlZW1fZVg1bmZPOUNnT3BCeUVhWVRmZnJWVEl5cGZicUxJVmp2d0J3SkZlWGptZExwRWZkemhlMVBoUkVXU000a1lUNmNDWDVWOXg5SGtF?oc=5",
+   "pub": "Thu, 26 Nov 2026 04:31:00 GMT"
+  },
+  {
+   "title": "301 關稅效應 工具機、自行車等傳產接單面臨考驗",
+   "src": "經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwOUV1U2ZxSHdDaXFRZjZ6cXJ3aHo4SGNTUHBUZnRYdHdEVUF6WU93NkRWc0YtcXJybnVEck5kcHRzREt2Snlod2VubDJTZmFKRkR4SFh6eFI4Z9IBX0FVX3lxTFBCQ1llX3F4d2FuRmVDOE5ia0Jad010Q0hENTVZalhPZjM4dW1xRVgzTF8tZEl2eEVIMjMxN3ppS19TMUVoelJBNjdMMDVWbWtHdV9ESUkydnFUMjV5bWFz?oc=5",
+   "pub": "Thu, 26 Nov 2026 19:45:27 GMT"
+  },
+  {
+   "title": "美國祭「301條款」擬對台課15%關稅 經濟部長：有信心與日韓一致",
+   "src": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPVnl6c0E2NU5IZkthQlNhMkhKNWE4TXhMclJUSTNyVHVVTXo2MWV1aFUyZEppNU1qOHo1LV9VZi1CaWRjZ1IxWFA3cEVrZmhKYjN3NC1DZ2RxelpuU25nNExfcVdmZ3FLdUh1T3RJS3kxRkMxYkhfV0F3VzlaTk0zX2s0YTlGdVB2dDN0RkwyQzh6UWx1Zm8wTWJPTkUzbFliTE8tczNfSHNtWDRfZ2FIM0EwcWNydFFPcDZiT1d0ME1QeVE5WkZHSkxPSFI3RTZpWGhHbWtjckZXaXhpZk44YUJZSU5EUXVkQmJlTUlBam9Yd0YxTWk2WmNLWGNUU3ByZllQX19xSHNzVVFiRWpPQkZ0VGp4aGtlbGd6VFpkYlM4OFdGUFVGamFrMXRJSlFNc3VVLWc1THdSY3FYZWJ0VjJTc2JhZ2JGZEk2b1p2S3ZuekEwT1doSENyZURTbnQ0NnNKVm1hZzF5OUxaRl9BUUszRlYyVnp5SHdtdWo2N24xOTJuRkVRVUtlQXRfRGl5NUZPX05melRPb28?oc=5",
+   "pub": "Thu, 26 Nov 2026 02:30:16 GMT"
+  },
+  {
+   "title": "美擬對14國課產能過剩關稅 台灣建議稅率15%不疊加",
+   "src": "鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lODlKVC1OLTIycTBaRHhQeElzcHMzazJ0eWxPLW1wOGxrS1VuY1hTdVFZdlVBUDJRX2tkWXNFT1M0RXRiOF9UWFJmZk9WSWM?oc=5",
+   "pub": "Wed, 25 Nov 2026 22:52:23 GMT"
+  },
+  {
+   "title": "川普新關稅政策 5大重點一次看",
+   "src": "自由財經",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RTmNJb2pyQjdjd2dNemw0QlpKYVVSY2Y0VjBrZl9TdVZnZ3pjWHVLd09wOUd4Q05hVFhoNWpOQm9LRm1EU2I5cGxZQ2tiX1FPc1VpSWlZQzZLODU4MkhZ0gFkQVVfeXFMT1FNUEpPaVJjNGFDRGFaNk1NYjRKNGxaNjR3ZnRJaVRkOFNUMXlrT05jTTZSQjVQZUUzZDhwR2ZEMnUyeW03cmd1NmRBQnI1NnFibDhQWkpUQTAwdlByU2Z1Y0luVQ?oc=5",
+   "pub": "Fri, 27 Nov 2026 02:32:42 GMT"
+  }
+ ]
+}

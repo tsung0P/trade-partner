@@ -2,7 +2,7 @@
 .tab{display:none;padding:0 0 76px;min-height:100%}.tab.on{display:block}
 header{position:sticky;top:0;z-index:5;padding:calc(env(safe-area-inset-top) + 10px) 14px 8px;background:#111827;font-weight:700;display:flex;justify-content:space-between}header small{color:#64748b;font-weight:400}
 nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#111827;border-top:1px solid #1e293b;padding-bottom:env(safe-area-inset-bottom);z-index:9}
-nav button{flex:1;padding:12px 0 10px;background:none;border:0;color:#64748b;font-size:12.5px}nav button.on{color:#38bdf8;font-weight:700}
+nav button{flex:1;padding:8px 0 7px;background:none;border:0;color:#64748b;font-size:11.5px;display:flex;flex-direction:column;align-items:center;gap:3px;position:relative;-webkit-tap-highlight-color:transparent}nav button svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}nav button.on{color:#38bdf8;font-weight:700}nav button.on:before{content:'';position:absolute;top:0;left:30%;right:30%;height:2px;border-radius:0 0 2px 2px;background:#38bdf8}body{font-variant-numeric:tabular-nums}
 .card{background:#1e293b;margin:10px;border-radius:12px;padding:12px}.card h3{margin:0 0 8px;font-size:15px;color:#93c5fd}.card h4{margin:12px 0 4px;font-size:14px;color:#fbbf24}.card p{margin:4px 0;font-size:13px;line-height:1.7}
 .tvbox{margin:10px;border-radius:12px;overflow:hidden;background:#0f172a;min-height:80px}
 .row{display:flex;gap:6px;flex-wrap:wrap;padding:0 10px}.chip{padding:7px 12px;border-radius:16px;border:1px solid #334155;background:#1e293b;color:#94a3b8;font-size:13px}.chip.on{background:#1d4ed8;color:#fff;border-color:#1d4ed8}
@@ -45,7 +45,7 @@ table.ft{width:100%;border-collapse:collapse}.ft th,.ft td{padding:8px 4px;borde
 <div class="card"><h3>crypto 熱力圖</h3><div id="heat" style="margin:-8px"></div></div></section>
 <section class="tab" id="t4"><div class="row" id="lsw" style="padding:8px 10px"></div><div id="lf"></div></section>
 <section class="tab" id="t5"></section>
-<nav id="nav"><button data-t="0" class="on">總覽</button><button data-t="1">資金</button><button data-t="2">資訊</button><button data-t="3">清算</button><button data-t="4">學習</button><button data-t="5">日記</button></nav><script>
+<nav id="nav"><button data-t="0" class="on"><svg viewBox="0 0 24 24"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>總覽</button><button data-t="1"><svg viewBox="0 0 24 24"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg>資金</button><button data-t="2"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9h10M7 13h10M7 17h6"/></svg>資訊</button><button data-t="3"><svg viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>清算</button><button data-t="4"><svg viewBox="0 0 24 24"><path d="M2 6l10-3 10 3-10 3z"/><path d="M6 8v5c0 2 3 3.5 6 3.5s6-1.5 6-3.5V8"/></svg>學習</button><button data-t="5"><svg viewBox="0 0 24 24"><path d="M6 3h11a2 2 0 012 2v16H6a2 2 0 01-2-2V5a2 2 0 012-2z"/><path d="M8 8h7M8 12h7M8 16h4"/></svg>日記</button></nav><script>
 const $=id=>document.getElementById(id);const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
 const TITLES=['總覽','資金流動','資訊','清算','學習','交易日記'];const mounted={};
 function tv(el,name,cfg){el.innerHTML='';const w=document.createElement('div');w.className='tradingview-widget-container';const i=document.createElement('div');i.className='tradingview-widget-container__widget';w.appendChild(i);const s=document.createElement('script');s.src='https://s3.tradingview.com/external-embedding/embed-widget-'+name+'.js';s.async=true;s.text=JSON.stringify(cfg);w.appendChild(s);el.appendChild(w);}
@@ -167,12 +167,11 @@ show(+(localStorage.getItem('hub_tab2')||0));
 </script><script src="events.js"></script>
 <script>
 (function(){
-var d=document.createElement('div');
-d.style.cssText='margin:12px;padding:12px;background:#181b22;border:1px solid #262b36;border-radius:14px;color:#e8eaed;font:15px -apple-system,sans-serif';
-d.innerHTML='<div style="font-size:13px;color:#8b93a1;margin-bottom:8px">Ai助理</div>'
-+'<a href="coach.html" style="display:inline-block;background:#2b6cff;color:#fff;text-decoration:none;border-radius:10px;padding:10px 16px;margin:0 8px 6px 0">Coach</a>'
-+'<a href="desk.html" style="display:inline-block;background:#1f7a52;color:#fff;text-decoration:none;border-radius:10px;padding:10px 16px;margin:0 8px 6px 0">Partner</a>';
-document.body.insertBefore(d,document.body.firstChild);
+var h=document.querySelector('header');if(!h)return;var d=document.createElement('span');
+d.style.cssText='display:flex;gap:6px;margin-left:auto;margin-right:10px;align-items:center';
+d.innerHTML='<a href="coach.html" style="background:#1d4ed8;color:#fff;text-decoration:none;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:600">Coach</a>'
++'<a href="desk.html" style="background:#166534;color:#fff;text-decoration:none;border-radius:999px;padding:4px 11px;font-size:12px;font-weight:600">Partner</a>';
+var sm=h.querySelector('small');h.insertBefore(d,sm||null);h.style.alignItems='center';
 })();
 </script>
 </body></html>

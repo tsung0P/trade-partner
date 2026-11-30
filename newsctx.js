@@ -1,6 +1,6 @@
 (function(W){
 if(W.NEWSX)return;
-var NOISE=' -娛樂 -八卦 -明星 -藝人 -體育 -球賽',CK='hl_cache_v1',TTL=600000,KEEP=36*3600000,LS=W.localStorage;
+var NOISE=' -娛樂 -八卦 -明星 -藝人 -體育 -球賽',CK='hl_cache_v1',TTL=600000,KEEP=36*3600000,LS=W.localStorage,DAYMAX=3;
 var TOP=[
 {k:'virus',n:'疫情',c:'#f87171',w:'2d',q:'(新型病毒 OR 疫情 OR 不明肺炎 OR 傳染病 OR 世衛組織 OR 公共衛生緊急 OR 禽流感 OR 大流行 OR 封城) (爆發 OR 擴散 OR 確診 OR 緊急 OR 警報 OR 死亡)'+NOISE},
 {k:'virus',n:'疫情',c:'#f87171',w:'2d',en:1,q:'(outbreak OR "novel virus" OR pandemic OR "public health emergency" OR "mystery illness") (spread OR cases OR emergency OR lockdown OR WHO)'},
@@ -25,6 +25,7 @@ Promise.all([loadNews().then(function(x){N.failed=false;return x}).catch(functio
 N.touch=function(){if(!busy&&Date.now()-lastT>TTL)refresh()};
 W.NEWSX=N;refresh();
 function hm(ms){return new Date(ms).toLocaleTimeString('zh-TW',{timeZone:'Asia/Taipei',hourCycle:'h23',hour:'2-digit',minute:'2-digit'})}
+function todayCount(desk){try{var P=JSON.parse(LS.getItem('desk_paper_v2')),td=typeof W.ymd==='function'?W.ymd(new Date()):null;if(!td||!P)return 0;return (P.orders||[]).filter(function(o){return o.desk===desk&&o.date===td}).length}catch(e){return 0}}
 function ctx(){N.touch();if(!N.loaded)return {wait:1};
 var now=Date.now(),gate=null;
 (N.events||[]).forEach(function(x){if((x.c==='USD'||x.c==='US')&&x.t-now<=1800000&&now-x.t<=900000)gate=x});
@@ -38,7 +39,9 @@ var hl=hot.slice(0,3).map(function(x){return hm(x.t)+' '+x.title}).join('；');
 return {txt:st+(hl?'。最近的重點：'+hl:''),aL:aL,aS:aS,nt:st}}
 N.ctx=ctx;
 if(W.ENG&&!W.ENG.__nw){W.ENG.__nw=1;var orig=W.ENG.evalDesk,F=W.ENG.f;
-W.ENG.evalDesk=function(desk,D,stats){var nc=ctx();
+W.ENG.evalDesk=function(desk,D,stats){var cnt=todayCount(desk);
+if(cnt>=DAYMAX)return {note:'今天已經掛了 '+cnt+' 張單（每位同事每天上限 '+DAYMAX+' 張），明天再找機會',notes:[],cands:[],best:null};
+var nc=ctx();
 if(nc.wait)return {note:'新聞背景還在載入，先不開單（避免沒看新聞就掛單）',notes:[],cands:[],best:null};
 if(nc.gate)return {note:'⏸ '+nc.gate,notes:[],cands:[],best:null};
 var base=(stats&&stats.minRR)||1.4,r=orig(desk,D,stats);
@@ -46,6 +49,6 @@ if(!r||!r.cands||(!r.cands.length&&!(r.notes&&r.notes.length)))return r;
 var keep=[];r.cands.forEach(function(s){var add=s.side==='long'?nc.aL:nc.aS;if(s.rr>=base+add-1e-9){s.ew=(s.ew||'')+' 新聞背景：'+nc.txt+(add>0?'；新聞偏向和這一單相反，或消息密集波動偏大，所以風報比門檻再加 '+add+'（至少 '+(base+add).toFixed(1)+'）。':'；沒有因為新聞放寬任何條件。');keep.push(s)}});
 if(keep.length<r.cands.length)r.notes.push('新聞背景（'+nc.nt+'）讓風報比門檻提高，有 '+(r.cands.length-keep.length)+' 個選項因此被拿掉');
 r.cands=keep;r.best=keep[0]||null;
-r.note=r.best?'有機會：'+r.best.sys+'（'+r.best.tf+'，方案 '+r.best.v+'，'+r.best.lev+' 倍）限價掛在 '+F(r.best.entry)+'；'+r.best.why.join('；')+(keep.length>1?'；另有 '+(keep.length-1)+' 個選項，依自己的歷史成績選了這個':'')+'｜新聞：'+nc.nt:'目前沒有符合的機會（只掛限價單，不市價追）｜新聞：'+nc.nt;
+r.note=r.best?'有機會：'+r.best.sys+'（'+r.best.tf+'，方案 '+r.best.v+'，'+r.best.lev+' 倍）限價掛在 '+F(r.best.entry)+'；'+r.best.why.join('；')+(keep.length>1?'；另有 '+(keep.length-1)+' 個選項，依自己的歷史成績選了這個':'')+'｜新聞：'+nc.nt+'｜今天已掛 '+cnt+'／'+DAYMAX+' 張':'目前沒有符合的機會（只掛限價單，不市價追）｜新聞：'+nc.nt+'｜今天已掛 '+cnt+'／'+DAYMAX+' 張';
 return r}}
 })(window);

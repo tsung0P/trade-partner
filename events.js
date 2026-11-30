@@ -46,7 +46,7 @@ function calc(c){var cl=c.map(function(x){return x.c;}),e12=ema(cl,12),e26=ema(c
 for(i=0;i<c.length;i++){var lo=1e18,hi=-1e18;for(j=Math.max(0,i-8);j<=i;j++){if(c[j].l<lo)lo=c[j].l;if(c[j].h>hi)hi=c[j].h;}var rsv=hi==lo?50:(c[i].c-lo)/(hi-lo)*100;K=2/3*K+rsv/3;D=2/3*D+K/3;kd.push([K,D,3*K-2*D]);}
 return{dif:dif,dea:dea,kd:kd};}
 function patchSys(win,doc){
-if(win.__pt)return;win.__pt=1;
+if(win.__pt)return;win.__pt=1;try{win.eval('upRed=false');win.redraw();}catch(e){}
 var of=win.fetch.bind(win),lv=doc.getElementById('live'),bg=doc.createElement('span');
 bg.style.cssText='font-size:11px;color:#94a3b8;border:1px solid #334155;border-radius:5px;padding:1px 6px;margin-left:6px';bg.textContent='永續合約';
 if(lv&&lv.parentNode)lv.parentNode.insertBefore(bg,lv);

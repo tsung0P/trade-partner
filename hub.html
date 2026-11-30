@@ -167,17 +167,18 @@ show(+(localStorage.getItem('hub_tab2')||0));
 </script><script src="events.js"></script>
 <script>
 (function(){
+var IC='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 4v4"/><circle cx="12" cy="3.5" r="1"/><circle cx="9" cy="14" r="1.2" fill="currentColor"/><circle cx="15" cy="14" r="1.2" fill="currentColor"/></svg>';
 var d=document.createElement('div');
 d.style.cssText='position:fixed;right:2px;bottom:calc(env(safe-area-inset-bottom) + 66px);z-index:20;display:flex;flex-direction:column;align-items:flex-end;gap:8px';
 var it='display:block;color:#fff;text-decoration:none;border-radius:10px;padding:11px 16px;font-size:14px;font-weight:700;min-width:120px';
-d.innerHTML='<div id="aim" style="display:none;background:#111827;border:1px solid #334155;border-radius:12px;padding:6px;box-shadow:0 6px 18px rgba(0,0,0,.6)">'
+d.innerHTML='<div id="aim" style="display:none;background:#111827;border:1px solid #334155;border-radius:12px;padding:6px;box-shadow:0 6px 18px rgba(0,0,0,.6)"><div style="color:#94a3b8;font-size:11px;padding:2px 4px 6px">選擇 AI 助理</div>'
 +'<a href="coach.html" style="'+it+';background:#1d4ed8;margin-bottom:6px">Coach</a>'
 +'<a href="desk.html" style="'+it+';background:#166534">Partner</a></div>'
-+'<button id="aib" aria-label="AI 助理" style="width:30px;height:30px;padding:0;border-radius:50%;border:1px solid #334155;background:rgba(30,41,59,.6);color:#38bdf8;font-size:11px;opacity:.75;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.5);-webkit-tap-highlight-color:transparent">AI</button>';
++'<button id="aib" aria-label="AI 助理" style="width:30px;height:30px;padding:0;border-radius:50%;border:1px solid #334155;background:rgba(30,41,59,.6);color:#38bdf8;font-size:11px;opacity:.75;font-weight:800;box-shadow:0 4px 12px rgba(0,0,0,.5);display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent">'+IC+'</button>';
 document.body.appendChild(d);
 var m=d.querySelector('#aim'),bt=d.querySelector('#aib');
-bt.onclick=function(e){e.stopPropagation();var o=m.style.display=='none';m.style.display=o?'block':'none';bt.textContent=o?'✕':'AI';};
-document.addEventListener('click',function(e){if(!d.contains(e.target)){m.style.display='none';bt.textContent='AI';}});
+bt.onclick=function(e){e.stopPropagation();var o=m.style.display=='none';m.style.display=o?'block':'none';bt.innerHTML=o?'✕':IC;};
+document.addEventListener('click',function(e){if(!d.contains(e.target)){m.style.display='none';bt.innerHTML=IC;}});
 })();
 </script>
 </body></html>

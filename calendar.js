@@ -30,7 +30,7 @@ if(ks.length)h+='<p><b>各月總結（紀錄都保留，不會刪）</b></p><tab
 h+='<p class=dim>日期以單子結束的日子計算。紀錄存在這支手機的瀏覽器裡，建議把 app 加到主畫面，並偶爾按下面按鈕匯出備份。</p><button class=g data-export=1>匯出全部紀錄（JSON）</button>';
 $('cal-bd').innerHTML=h;$('cal-t').textContent=DN[desk]+'的盈虧月曆'}
 function $(i){return document.getElementById(i)}
-card.addEventListener('click',function(e){var t=e.target,n=t.getAttribute('data-nav'),d=t.getAttribute('data-d'),o=t.parentNode&&t.parentNode.getAttribute&&t.parentNode.getAttribute('data-off'),ex=t.getAttribute('data-export');
+card.addEventListener('click',function(e){var c=e.target.closest?e.target.closest('[data-nav],[data-d],[data-off],[data-export]'):e.target;if(!c||!c.getAttribute)return;var n=c.getAttribute('data-nav'),d=c.getAttribute('data-d'),o=c.getAttribute('data-off'),ex=c.getAttribute('data-export');
 if(n!=null){off=n==='0'?0:off+(+n);sel=null}
 else if(d){sel=sel===d?null:d}
 else if(o!=null){off=+o;sel=null}

@@ -17,7 +17,7 @@ table{width:100%;border-collapse:collapse}td{padding:6px 0;border-bottom:1px sol
 #chat{max-height:300px;overflow-y:auto;margin-bottom:8px}.m{padding:8px 10px;border-radius:10px;margin:6px 0;font-size:15px;white-space:pre-line}.m.u{background:#243b6b;margin-left:30px}.m.p{background:#202530;margin-right:30px}
 .row{display:flex;gap:8px}.row input{margin:0}.row button{margin:0;white-space:nowrap}
 </style></head><body>
-<h1>同事</h1><div class="sub">15U → 1 億U（A9）· 行情來了叫你開單，條件不到就叫你別動</div>
+<h1>同事</h1><div class="sub">行情來了叫你開單，條件不到就叫你別動</div>
 <div class="warn">本頁不需要、也不要貼你的帳號、密碼、API 金鑰、私鑰或助記詞。同事只讀公開行情，不能替你下單；下面的對話框是「規則式回答」，不是真正的 AI。</div>
 <div class="tabs"><button id="tS" class="on">短線同事</button><button id="tL">長線同事</button></div>
 <div class="card"><select id="sym"><option value="BTC">BTC</option><option value="ETH">ETH</option><option value="SOL">SOL</option></select>
@@ -29,8 +29,7 @@ table{width:100%;border-collapse:collapse}td{padding:6px 0;border-bottom:1px sol
 <div id="ex-btns"></div><div class="big" id="dir" style="margin-top:10px"></div>
 <table id="tb"></table><div class="dim" id="pn" style="margin-top:6px"></div>
 <button class="ok" id="open">我開了</button><button class="g" id="skip">我沒開</button></div>
-<div class="card"><div class="t">進度：15U → 1 億U</div><div id="bal"></div><div class="bar" style="margin-top:6px"><i id="bar" style="width:0"></i></div>
-<div style="margin-top:8px" id="pending"></div></div>
+<div class="card" id="pcard" style="display:none"><div id="pending"></div></div>
 <div class="card"><div class="t">最近交易</div><div id="log"></div></div>
 <div class="card"><button class="g" id="ex">複製備份文字</button><button class="r" id="wipe">清除同事資料</button></div>
 <div class="card"><div class="t">和同事對話（會依畫面上最新行情回答）</div><div id="chat"></div>
@@ -113,11 +112,9 @@ SIDE=sides[0]||sides[1];CTX.side=SIDE;
 setMsg(name+'：行情來了，大方向'+st+'，KDJ 剛交叉'+(ks.length===2?'，兩邊一致':'')+'。\n依下面設定開，止損一定要掛，不要自己改遠。'+(r.surge&&((r.surgeDir==='up')===(SIDE==='long'))?'\n注意：剛急速'+(r.surgeDir==='up'?'上漲':'下跌')+'，這單等於追在急行情後面，風險較高。':''),'ok');
 var cur=PLAN&&RA[PLAN.ex]?PLAN.ex:(RA[S.pri]?S.pri:ks[0]);showPlanFor(cur);CTX.plan=PLAN}).catch(function(){BUSY=false})}
 function tick(){var e=document.getElementById('upd');if(!LASTOK){e.textContent='載入中…';return}var s=Math.round((Date.now()-LASTOK)/1000);e.textContent='最後更新 '+s+' 秒前'+(s>40?'（資料可能已過期！）':'');e.style.color=s>40?'#ff6369':'#8b93a1'}
-function render(){var b=bal(),i,lo=STAGES[0],hi=STAGES[1];for(i=0;i<STAGES.length-1;i++){if(b>=STAGES[i]){lo=STAGES[i];hi=STAGES[i+1]}}
-var p=Math.max(0,Math.min(1,(Math.log(Math.max(b,1))-Math.log(lo))/(Math.log(hi)-Math.log(lo))));
-document.getElementById('bal').innerHTML='目前 <b>'+b.toFixed(2)+'U</b>，下一關 '+hi+'U（本關 '+Math.round(p*100)+'%）';document.getElementById('bar').style.width=Math.round(p*100)+'%';
-var pend=S.trades.filter(function(t){return t.opened&&(t.pnl===null||t.pnl===undefined)})[0],pe=document.getElementById('pending');
+function render(){var pend=S.trades.filter(function(t){return t.opened&&(t.pnl===null||t.pnl===undefined)})[0],pe=document.getElementById('pending');
 pe.innerHTML=pend?('<b>未結單：</b>'+(pend.mode==='long'?'長線 ':'短線 ')+NAMES[pend.ex||'okx']+' '+(pend.side==='long'?'多':'空')+' @ '+fmt(pend.entry)+'<br><button class="ok" data-r="tp">止盈了</button><button class="r" data-r="sl">止損了</button><button class="g" data-r="x">自己平倉</button>'):'';
+document.getElementById('pcard').style.display=pend?'block':'none';
 document.getElementById('log').innerHTML=S.trades.slice(-8).reverse().map(function(t){return '<div class="item dim">'+t.date+' · '+(t.mode==='long'?'長線':'短線')+' · '+NAMES[t.ex||'okx']+' · '+(t.side==='long'?'多':'空')+' '+t.lev+'x · '+(t.opened?(t.pnl===null||t.pnl===undefined?'進行中':((t.pnl>=0?'+':'')+t.pnl.toFixed(2)+'U')):'沒開')+'</div>'}).join('')||'<div class="dim">尚無</div>'}
 function record(opened){if(!PLAN)return;S.pri=PLAN.ex;S.trades.push({date:today,mode:PLAN.mode,ex:PLAN.ex,side:PLAN.side,entry:PLAN.entry,lev:PLAN.lev,lossU:PLAN.lossU,gainU:PLAN.gainU,opened:opened,pnl:opened?null:undefined});save();hidePlan();render();if(opened)setMsg('記下了。結果出來記得回來補。','mid')}
 function setMode(m){MODE=m;S.mode=m;save();document.getElementById('tS').className=m==='short'?'on':'';document.getElementById('tL').className=m==='long'?'on':'';document.getElementById('mode').textContent=CFG[m].n+'｜'+CFG[m].desc;hidePlan();LASTOK=0;setMsg('換人上班中，讀行情……','mid');BUSY=false;run()}
@@ -142,9 +139,9 @@ if(has(/爆|暴|急|瘋|拉|砸|崩/)){return head+(c.surge?(c.surgeDir==='up'?'
 if(has(/止損|止盈|槓桿|保證金|進場|多單|空單|設定|點位/)){if(!c.plan)return head+'現在沒有單。原因：'+(c.why||'條件還沒到')+'。';var p=c.plan;return head+(p.side==='long'?'做多':'做空')+'：進場約 '+fmt(p.entry)+'，止損 '+fmt(p.sl)+'，止盈 '+fmt(p.tp)+'，保證金 '+MARGIN+'U，槓桿 '+p.lev+' 倍。止損約虧 '+p.lossU.toFixed(2)+'U，止盈約賺 '+p.gainU.toFixed(2)+'U。'}
 if(has(/能開|可以開|要開|開單|開嗎|有訊號|該不該|現在/)){return head+(c.plan?'有訊號：'+(c.plan.side==='long'?'做多':'做空')+'，細節看上面的卡片。':'現在不開。原因：'+(c.why||'條件還沒到')+'。')}
 if(has(/為什麼|原因|怎麼看|依據|理由/)){return head+'判斷方式：'+c.desc+'。\n方向：'+c.trend+'；KDJ K '+c.kdj.k.toFixed(0)+' / D '+c.kdj.d.toFixed(0)+'。\n'+(c.plan?'方向和 KDJ 交叉一致，所以出單。':'原因：'+(c.why||'條件還沒到')+'。')}
-if(has(/帳戶|餘額|賺|賠|虧|進度|目標|A9/)){return '目前帳戶 '+bal().toFixed(2)+'U（以你記的結果算）。目標是 15U → 1 億U，現在在這條路上的第一步，一單一單來。'}
+if(has(/帳戶|餘額|賺|賠|虧/)){return '目前帳戶 '+bal().toFixed(2)+'U（以你記的結果算）。一單一單來。'}
 if(has(/價格|多少|行情|漲|跌/)){return head+'大方向：'+c.trend+'。'}
-return head+'我是規則式同事，不是真正的 AI，只能回答：現在能不能開、止損止盈槓桿、為什麼、有沒有急漲急跌、帳戶進度。也可以說「換長線」「換短線」。'}
+return head+'我是規則式同事，不是真正的 AI，只能回答：現在能不能開、止損止盈槓桿、為什麼、有沒有急漲急跌、帳戶餘額。也可以說「換長線」「換短線」。'}
 function ask(){var i=document.getElementById('ci'),q=i.value.trim();if(!q)return;if(bad(q)){i.value='';say('這看起來像密碼、金鑰或私鑰。我不需要也不要收，已經清掉了，請不要貼這類內容。','p');return}
 i.value='';say(q,'u');say(reply(q),'p')}
 document.getElementById('cs').onclick=ask;document.getElementById('ci').onkeydown=function(e){if(e.key==='Enter')ask()};

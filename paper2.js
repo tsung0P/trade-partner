@@ -5,7 +5,7 @@ var DN={short:'短線同事',long:'長線同事'},RS={TP:'止盈',SL:'止損',LI
 var TFS=['1m','5m','15m','1h','4h','1d','1w'],TL={'1m':'1m','5m':'5m','15m':'15m','1h':'1h','4h':'4h','1d':'1d','1w':'1W'};
 var SEC={'1m':60,'5m':300,'15m':900,'1h':3600,'4h':14400,'1d':86400,'1w':604800};
 var EXP={short:43200000,long:259200000},HOLD={short:259200000,long:2592000000};
-var f=SMC.f,P=load(),AN={short:{},long:{}},cur={desk:'short',sym:'BTC',tf:'1h'};
+var f=SMC.f,P=load(),AN={short:{},long:{}},cur={desk:window.MODE==='long'?'long':'short',sym:document.getElementById('sym').value,tf:window.MODE==='long'?'4h':'1h'};
 function load(){var s=null;try{s=JSON.parse(localStorage.getItem(KEY))}catch(e){}if(s&&s.orders)return s;s={orders:[],keys:{}};
 try{var o=JSON.parse(localStorage.getItem(OLD));if(o&&o.orders)o.orders.forEach(function(x){x.desk='short';x.mode='short';s.orders.push(x)})}catch(e){}return s}
 function save(){localStorage.setItem(KEY,JSON.stringify(P))}
@@ -18,11 +18,11 @@ function wallet(d){return START+P.orders.reduce(function(a,o){return a+(o.desk==
 function dir(o){return o.side==='long'?1:-1}
 function pnl(o,p){return (p-o.entry)*o.qty*dir(o)}
 function fm(m){return m<60?m+' 分鐘':m<2880?(m/60).toFixed(1)+' 小時':(m/1440).toFixed(1)+' 天'}
-var st=document.createElement('style');st.textContent='#pp-t{position:fixed;top:calc(env(safe-area-inset-top) + 8px);left:12px;right:12px;z-index:99999;pointer-events:none}.pp-m{pointer-events:auto;margin-bottom:8px;padding:12px 14px;border-radius:14px;background:#1f2a44;color:#fff;box-shadow:0 6px 20px #0008;border-left:4px solid #4da3ff;font-size:14px;line-height:1.5;transform:translateY(-130%);transition:transform .3s}.pp-m.show{transform:none}.pp-m.win{border-color:#30a46c}.pp-m.lose{border-color:#ff6369}.pp-m b{display:block}#pchart{height:340px}details{padding:6px 0;border-bottom:1px solid #262b36}summary{font-size:13px;color:#8b93a1}details p{font-size:13px;margin:4px 0}.ptf button{padding:6px 10px;margin:2px;font-size:13px;background:#2a2f3b}.ptf button.on{background:#2b6cff}.ord{border-top:1px solid #262b36;padding-top:8px;margin-top:8px}';document.head.appendChild(st);
+var st=document.createElement('style');st.textContent='#pp-t{position:fixed;top:calc(env(safe-area-inset-top) + 8px);left:12px;right:12px;z-index:99999;pointer-events:none}.pp-m{pointer-events:auto;margin-bottom:8px;padding:12px 14px;border-radius:14px;background:#1f2a44;color:#fff;box-shadow:0 6px 20px #0008;border-left:4px solid #4da3ff;font-size:14px;line-height:1.5;transform:translateY(-130%);transition:transform .3s}.pp-m.show{transform:none}.pp-m.win{border-color:#30a46c}.pp-m.lose{border-color:#ff6369}.pp-m b{display:block}#pchart,#pchart2{height:300px}details{padding:6px 0;border-bottom:1px solid #262b36}summary{font-size:13px;color:#8b93a1}details p{font-size:13px;margin:4px 0}.ptf button{padding:6px 10px;margin:2px;font-size:13px;background:#2a2f3b}.ptf button.on{background:#2b6cff}.ord{border-top:1px solid #262b36;padding-top:8px;margin-top:8px}';document.head.appendChild(st);
 var tb=document.createElement('div');tb.id='pp-t';document.body.appendChild(tb);
 function toast(t,b,c){var e=document.createElement('div');e.className='pp-m '+(c||'');e.innerHTML='<b>'+t+'</b>'+b;var x=0;function cl(){e.classList.remove('show');setTimeout(function(){e.remove()},300)}e.onclick=cl;e.ontouchstart=function(v){x=v.touches[0].clientX};e.ontouchend=function(v){if(Math.abs(v.changedTouches[0].clientX-x)>60)cl()};tb.appendChild(e);requestAnimationFrame(function(){e.classList.add('show')});setTimeout(cl,7000)}
 var root=document.createElement('div');
-root.innerHTML='<div class=card><div class=tabs><button id=dS class=on>短線同事</button><button id=dL>長線同事</button></div><div class=dim id=dd-desc></div><div id=pp-live></div></div><div class=card><div class=t id=pct>走勢</div><div style=display:flex;gap:6px;align-items:center><select id=pp-sym style=width:90px;margin:0><option>BTC</option><option>ETH</option><option>SOL</option></select><div class=ptf id=pp-tf></div></div><div id=pchart></div><div class=dim>圖上：綠/紅方塊＝OB，藍/橘方塊＝FVG，金色＝斐波與 OTE，灰虛線＝壓力支撐，實線＝BOS/CHoCH，HH/HL/LH/LL＝高低點。</div></div><div class=card><div class=t>同事的分析</div><div id=pp-an></div></div><div class=card><div class=t>戰績與復盤（各自統計）</div><div id=pp-hist></div></div>';
+root.innerHTML='<div class=card><div class=t id=pdesc>模擬倉位</div><div class=dim id=dd-desc></div><div id=pp-live></div></div><div class=card><div class=t id=pct>模擬單</div><div class=ptf id=pp-tf></div><div id=pchart></div><div class=dim>只顯示進場價、止盈、止損、強平價與目前盈虧。</div></div><div class=card><div class=t id=pct2>分析圖</div><div id=pchart2></div><div class=dim>綠/紅方塊＝OB，藍/橘方塊＝FVG，金色＝斐波與 OTE，灰虛線＝壓力支撐，實線＝BOS/CHoCH，HH/HL/LH/LL＝高低點，箭頭＝K 線型態。</div></div><div class=card><div class=t>同事的分析</div><div id=pp-an></div></div><div class=card><div class=t>戰績與復盤（各自統計）</div><div id=pp-hist></div></div>';
 var anchor=$('pcard');anchor.parentNode.insertBefore(root,anchor.nextSibling);
 function getK(sym,iv,n){return fetch('https://fapi.binance.com/fapi/v1/klines?symbol='+sym+'USDT&interval='+iv+'&limit='+n).then(function(r){return r.json()}).then(function(j){if(!Array.isArray(j)||!j.length)throw 0;return j}).catch(function(){return fetch('https://data-api.binance.vision/api/v3/klines?symbol='+sym+'USDT&interval='+iv+'&limit='+n).then(function(r){return r.json()})})}
 function cds(j){return j.map(function(x){return {time:Math.floor(x[0]/1000),t:+x[0],o:+x[1],h:+x[2],l:+x[3],c:+x[4]}})}
@@ -91,31 +91,44 @@ var DESC={short:'短線：看 4h／1h 結構，找 OB、FVG、壓力支撐、K �
 function renderAn(){var d=cur.desk,r=AN[d][cur.sym],h='<div class=dim>'+DESC[d]+'</div>';
 h+='<p><b>'+DN[d]+' · '+cur.sym+' 現況：</b>'+(r?r.note:'分析中…')+'</p>';
 var A=curA;if(A)h+='<div class=dim>以下是圖上目前週期（'+TL[cur.tf]+'）的程式判斷：</div>'+SMC.explain(A,TL[cur.tf]).map(function(x){return '<p>'+x+'</p>'}).join('');$('pp-an').innerHTML=h}
-function render(){$('dd-desc').textContent=DESC[cur.desk];$('pp-live').innerHTML=live();$('pp-hist').innerHTML=hist();$('dS').className=cur.desk==='short'?'on':'';$('dL').className=cur.desk==='long'?'on':'';
+function render(){$('pdesc').textContent=DN[cur.desk]+'的模擬倉位（上方切換短線／長線同事）';$('dd-desc').textContent=DESC[cur.desk];$('pp-live').innerHTML=live();$('pp-hist').innerHTML=hist();
 $('pp-tf').innerHTML=TFS.map(function(t){return '<button data-tf='+t+(t===cur.tf?' class=on':'')+'>'+TL[t]+'</button>'}).join('');renderAn()}
 root.addEventListener('click',function(e){var a=e.target.getAttribute('data-a'),id=e.target.getAttribute('data-id'),tf=e.target.getAttribute('data-tf');
 if(tf){cur.tf=tf;render();drawChart();return}
 if(a){var o=P.orders.filter(function(x){return x.id===id})[0];if(!o)return;if(a==='cancel'&&o.status==='PENDING'){o.status='CANCELED';save()}if(a==='close'&&o.status==='OPEN')close(o,o.last||o.entry,'MANUAL',Date.now());render();drawChart()}});
-$('dS').onclick=function(){cur.desk='short';cur.tf='1h';render();drawChart()};$('dL').onclick=function(){cur.desk='long';cur.tf='4h';render();drawChart()};
-$('pp-sym').onchange=function(){cur.sym=this.value;render();drawChart()};
-var CH=null,CS=null,PR=null,LN=[],CK='',curA=null;
+function sync(){var d=window.MODE==='long'?'long':'short',s=$('sym').value,ch=false;if(cur.desk!==d){cur.desk=d;cur.tf=d==='long'?'4h':'1h';ch=true}if(cur.sym!==s){cur.sym=s;ch=true}if(ch){render();drawChart()}}
+var CH=null,CS=null,CH2=null,CS2=null,PR=null,LN=[],CK='',curA=null;
+function mkc(el){var c=LightweightCharts.createChart(el,{width:el.clientWidth,height:300,layout:{background:{color:'#181b22'},textColor:'#cbd5e1'},grid:{vertLines:{color:'#262b36'},horzLines:{color:'#262b36'}},timeScale:{timeVisible:true}});return [c,c.addCandlestickSeries({upColor:'#30a46c',downColor:'#ff6369',borderVisible:false,wickUpColor:'#30a46c',wickDownColor:'#ff6369'})]}
 function drawChart(){if(document.hidden||!window.LightweightCharts)return;var d=cur.desk,sym=cur.sym,tf=cur.tf;
 getK(sym,tf,300).then(function(j){var cs=cds(j),k=cs.map(function(x){return {time:x.time,open:x.o,high:x.h,low:x.l,close:x.c}});
-if(!CH){CH=LightweightCharts.createChart($('pchart'),{width:$('pchart').clientWidth,height:340,layout:{background:{color:'#181b22'},textColor:'#cbd5e1'},grid:{vertLines:{color:'#262b36'},horzLines:{color:'#262b36'}},timeScale:{timeVisible:true}});CS=CH.addCandlestickSeries({upColor:'#30a46c',downColor:'#ff6369',borderVisible:false,wickUpColor:'#30a46c',wickDownColor:'#ff6369'});
-if(CS.attachPrimitive){PR=new SMC.Prim();CS.attachPrimitive(PR)}}
-var key=sym+tf;if(key!==CK){CS.setData(k);CH.timeScale().fitContent();CK=key}else{k.slice(-2).forEach(function(x){CS.update(x)})}
+if(!CH){var a1=mkc($('pchart')),a2=mkc($('pchart2'));CH=a1[0];CS=a1[1];CH2=a2[0];CS2=a2[1];if(CS2.attachPrimitive){PR=new SMC.Prim();CS2.attachPrimitive(PR)}}
+var key=sym+tf;if(key!==CK){CS.setData(k);CS2.setData(k);CH.timeScale().fitContent();CH2.timeScale().fitContent();CK=key}else{k.slice(-2).forEach(function(x){CS.update(x);CS2.update(x)})}
 var A=SMC.analyze(cs.slice(0,-1),tf==='1w'||tf==='1d'?2:3);curA=A;var ov=SMC.overlay(A);if(PR)PR.set(ov.items);
+CS2.setMarkers(ov.markers.slice().sort(function(x,y){return x.time-y.time}));
 LN.forEach(function(l){CS.removePriceLine(l)});LN=[];
 function ln(p,c,t){LN.push(CS.createPriceLine({price:p,color:c,lineWidth:1,lineStyle:2,axisLabelVisible:true,title:t}))}
 var a=active(d,sym);
 if(a){var op=a.status==='OPEN',tU=pnl(a,a.tp),sU=pnl(a,a.sl);ln(a.entry,'#4da3ff',(op?'進場 ':'限價 ')+f(a.entry));
 if(op){var u=pnl(a,a.last||a.entry);ln(a.last,u>=0?'#30a46c':'#ff6369','現在 '+sg(u)+'U ('+sg(u/a.margin*100,1)+'%)')}
 ln(a.tp,'#30a46c','止盈 '+sg(tU)+'U ('+sg(tU/a.margin*100,0)+'%)');ln(a.sl,'#ff6369','止損 '+sg(sU)+'U ('+sg(sU/a.margin*100,0)+'%)');ln(a.liq,'#ffb020','強平(估) '+f(a.liq))}
-var sec=SEC[tf],mk=ov.markers.slice(),t0=k[0].time;function sn(m){return Math.floor(m/1000/sec)*sec}
+var sec=SEC[tf],mk=[],t0=k[0].time;function sn(m){return Math.floor(m/1000/sec)*sec}
 P.orders.forEach(function(o){if(o.desk!==d||o.sym!==sym||!o.filledAt)return;var L=o.side==='long';if(sn(o.filledAt)>=t0)mk.push({time:sn(o.filledAt),position:L?'belowBar':'aboveBar',color:'#4da3ff',shape:L?'arrowUp':'arrowDown',text:'進場'});
 if(o.status==='CLOSED'&&sn(o.closedAt)>=t0)mk.push({time:sn(o.closedAt),position:L?'aboveBar':'belowBar',color:o.pnl>0?'#30a46c':'#ff6369',shape:'circle',text:RS[o.reason]+' '+sg(o.pnl,1)+'U'})});
-mk.sort(function(x,y){return x.time-y.time});CS.setMarkers(mk);$('pct').textContent=DN[d]+' · '+sym+' · '+TL[tf]+(PR?'':'（此版本圖表不支援方塊，僅顯示線）');renderAn()}).catch(function(){})}
-window.addEventListener('resize',function(){if(CH)CH.applyOptions({width:$('pchart').clientWidth})});
-render();setInterval(update,10000);setTimeout(update,1500);
+mk.sort(function(x,y){return x.time-y.time});CS.setMarkers(mk);$('pct').textContent=DN[d]+' · '+sym+' · '+TL[tf]+' · 模擬單';$('pct2').textContent=sym+' · '+TL[tf]+' · 分析圖'+(PR?'':'（此版本圖表不支援方塊，僅顯示線）');renderAn()}).catch(function(){})}
+window.addEventListener('resize',function(){if(CH){CH.applyOptions({width:$('pchart').clientWidth});CH2.applyOptions({width:$('pchart2').clientWidth})}});
+function mo(t){return t.mode||'short'}
+function pendOf(){return S.trades.filter(function(t){return mo(t)===MODE&&t.opened&&(t.pnl===null||t.pnl===undefined)})[0]}
+window.bal=function(){return 15+S.trades.filter(function(t){return mo(t)===MODE}).reduce(function(a,t){return a+(t.pnl||0)},0)};
+window.todayLosses=function(){var n=0,i,t=S.trades.filter(function(x){return mo(x)===MODE&&x.date===today&&x.pnl!==undefined&&x.pnl!==null});for(i=t.length-1;i>=0;i--){if(t[i].pnl<0)n++;else break}return n};
+window.hasPending=function(){return !!pendOf()};
+window.render=function(){var pend=pendOf(),pe=document.getElementById('pending');
+pe.innerHTML=pend?('<b>未結單：</b>'+(MODE==='long'?'長線 ':'短線 ')+NAMES[pend.ex||'okx']+' '+(pend.side==='long'?'多':'空')+' @ '+fmt(pend.entry)+'<br><button class=ok data-r=tp>止盈了</button><button class=r data-r=sl>止損了</button><button class=g data-r=x>自己平倉</button>'):'';
+document.getElementById('pcard').style.display=pend?'block':'none';
+document.getElementById('log').innerHTML=S.trades.filter(function(t){return mo(t)===MODE}).slice(-8).reverse().map(function(t){return '<div class="item dim">'+t.date+' · '+(MODE==='long'?'長線':'短線')+' · '+NAMES[t.ex||'okx']+' · '+(t.side==='long'?'多':'空')+' '+t.lev+'x · '+(t.opened?(t.pnl===null||t.pnl===undefined?'進行中':((t.pnl>=0?'+':'')+t.pnl.toFixed(2)+'U')):'沒開')+'</div>'}).join('')||'<div class=dim>尚無</div>'};
+document.addEventListener('click',function(e){var r=e.target.getAttribute&&e.target.getAttribute('data-r');if(!r)return;e.stopPropagation();var t=pendOf();if(!t)return;
+if(r==='tp')t.pnl=t.gainU;else if(r==='sl')t.pnl=-t.lossU;else{var v=prompt('實際賺赔幾 U？（赔用負數）');if(v===null)return;var n=parseFloat(v);if(isNaN(n)){alert('只能輸入數字');return}t.pnl=n}
+localStorage.setItem('desk_v1',JSON.stringify(S));window.render();window.run()},true);
+window.render();window.run();
+render();setInterval(sync,400);setInterval(update,10000);setTimeout(update,1500);
 setTimeout(function(){scan('short');scan('long')},2500);setInterval(function(){scan('short');scan('long')},60000);
 })();

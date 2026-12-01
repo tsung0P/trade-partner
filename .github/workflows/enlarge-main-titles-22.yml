@@ -1,0 +1,35 @@
+name: Enlarge main page titles to 22px
+on:
+  push:
+    paths:
+      - '.github/workflows/enlarge-main-titles-22.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - shell: python
+        run: |
+          from pathlib import Path
+          import re
+          p=Path('hub.html')
+          text=p.read_text()
+          old='body>header>#ttl{font-size:18px}'
+          assert text.count(old)==1
+          text=text.replace(old,'body>header>#ttl{font-size:22px}',1)
+          m=re.search(r"var APPV='([^']+)'",text)
+          assert m
+          version=str(max(int(m.group(1)),int(Path('version.txt').read_text().strip()))+1)
+          text=text[:m.start(1)]+version+text[m.end(1):]
+          p.write_text(text)
+          Path('version.txt').write_text(version+'\n')
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hub.html version.txt
+          git commit -m "Enlarge six main page top titles from 18px to 22px"
+          git push origin HEAD:main

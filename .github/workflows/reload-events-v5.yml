@@ -16,19 +16,60 @@ jobs:
       - shell: python
         run: |
           from pathlib import Path
+          from html.parser import HTMLParser
+          from urllib.parse import urlsplit
+          import re
           import subprocess
           p = Path('hub.html')
           assert subprocess.check_output(['git', 'hash-object', 'hub.html'], text=True).strip() == '26ec9b920163a31cd3ea3b2cd4b408ca9e2eb8d5', 'hub.html changed; stop for review'
           text = p.read_text()
-          old = 'src="events.js?v=4"'
-          assert text.count(old) == 1, 'Expected one events.js v4 reference'
+          lines = text.splitlines(keepends=True)
+          class Scripts(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.matches = []
+                  self.sources = []
+              def handle_starttag(self, tag, attrs):
+                  if tag.lower() != 'script':
+                      return
+                  values = [v for k, v in attrs if k.lower() == 'src']
+                  self.sources.extend(values)
+                  for src in values:
+                      if not src:
+                          continue
+                      u = urlsplit(src)
+                      if u.scheme or u.netloc or u.path not in ('events.js', './events.js'):
+                          continue
+                      assert len(values) == 1, 'Duplicate src attributes; stop for review'
+                      line, col = self.getpos()
+                      offset = sum(map(len, lines[:line - 1])) + col
+                      raw = self.get_starttag_text()
+                      pattern = r'''(?<![\w:-])src\s*=\s*(?:"([^"]*)"|'([^']*)'|([^\s>]+))'''
+                      found = list(re.finditer(pattern, raw, re.I))
+                      assert len(found) == 1, 'Cannot safely locate script src value'
+                      m = found[0]
+                      group = next(i for i in (1, 2, 3) if m.group(i) is not None)
+                      self.matches.append((offset + m.start(group), offset + m.end(group), src))
+          parser = Scripts()
+          parser.feed(text)
+          parser.close()
+          print('Script sources:', repr(parser.sources), flush=True)
+          print('Local events.js matches:', repr(parser.matches), flush=True)
+          assert len(parser.matches) == 1, 'Expected exactly one local events.js script; see sources above'
           assert text.count("var APPV='29'") == 1, 'Unexpected app version'
           assert Path('version.txt').read_text().strip() == '29', 'Unexpected version.txt'
-          text = text.replace(old, 'src="events.js?v=5"', 1)
-          text = text.replace("var APPV='29'", "var APPV='30'", 1)
-          p.write_text(text)
+          start, end, old = parser.matches[0]
+          updated = text[:start] + 'events.js?v=5' + text[end:]
+          updated = updated.replace("var APPV='29'", "var APPV='30'", 1)
+          verify = Scripts()
+          verify.feed(updated)
+          verify.close()
+          assert len(verify.matches) == 1 and verify.matches[0][2] == 'events.js?v=5', 'Replacement verification failed'
+          print('Updating events source:', old, '-> events.js?v=5; app version 29 -> 30', flush=True)
+          p.write_text(updated)
           Path('version.txt').write_text('30\n')
       - run: |
+          git diff --check
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add hub.html version.txt

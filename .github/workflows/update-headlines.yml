@@ -8,6 +8,9 @@ on:
       - 'install_news_fix.py'
       - 'install_company_news.py'
       - 'company-news.js'
+      - 'install_event_news.py'
+      - 'update_event_news.py'
+      - 'event-news.js'
   schedule:
     - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
@@ -39,16 +42,20 @@ jobs:
         run: python install_news_fix.py
       - name: Add five company news categories
         run: python install_company_news.py
+      - name: Repair original event news loader
+        run: python install_event_news.py
       - name: Fetch Google RSS directly
         run: python update_headlines.py
+      - name: Fetch original event news topics directly
+        run: python update_event_news.py
       - name: Commit news and release changes
         run: |
           git diff --check
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add headline.js events.js hub.html version.txt headlines-data.json update_headlines.py install_news_fix.py
+          git add headline.js events.js hub.html version.txt headlines-data.json update_headlines.py install_news_fix.py event-news-data.json
           if ! git diff --cached --quiet; then
-            git commit -m "Update RSS headlines and company news release"
+            git commit -m "Update direct RSS headlines and event news"
             git push origin HEAD:main
           fi
       - uses: actions/configure-pages@v5

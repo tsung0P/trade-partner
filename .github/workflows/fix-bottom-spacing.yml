@@ -1,0 +1,37 @@
+name: Fix bottom navigation spacing
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-bottom-spacing.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - shell: python
+        run: |
+          from pathlib import Path
+          import re
+          p=Path('hub.html')
+          text=p.read_text()
+          replacement='<style id="viewport-bottom-anchor">html{background:#111827}body{padding-bottom:0!important;background:#111827}body>.tab{background:#0b1220}body>nav#nav{position:relative!important;top:auto!important;bottom:auto!important;left:auto!important;right:auto!important;order:3;flex:0 0 auto;width:100%;margin:0!important;padding-bottom:env(safe-area-inset-bottom,0px)!important;background:#111827;transform:none!important;z-index:100}body>#aiw{bottom:calc(var(--main-nav-height,56px) + 10px)!important}</style>'
+          text,n=re.subn(r'<style id="viewport-bottom-anchor">.*?</style>',lambda m:replacement,text,count=1,flags=re.S)
+          assert n==1
+          text,n=re.subn(r'<style id="navigation-half-height-shift">.*?</style>','',text,count=1,flags=re.S)
+          assert n==1
+          m=re.search(r"var APPV='(\d+)'",text)
+          assert m
+          version=str(max(int(m.group(1)),int(Path('version.txt').read_text().strip()))+1)
+          text=text[:m.start(1)]+version+text[m.end(1):]
+          p.write_text(text)
+          Path('version.txt').write_text(version+'\n')
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hub.html version.txt
+          git commit -m "Remove redundant bottom reservation and navigation shift; unify safe area background"
+          git push origin HEAD:main

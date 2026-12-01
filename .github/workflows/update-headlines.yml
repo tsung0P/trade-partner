@@ -6,6 +6,8 @@ on:
       - '.github/workflows/update-headlines.yml'
       - 'update_headlines.py'
       - 'install_news_fix.py'
+      - 'install_company_news.py'
+      - 'company-news.js'
   schedule:
     - cron: '7,22,37,52 * * * *'
   workflow_dispatch:
@@ -35,6 +37,8 @@ jobs:
           node-version: '22'
       - name: Install guarded news repair
         run: python install_news_fix.py
+      - name: Add five company news categories
+        run: python install_company_news.py
       - name: Fetch Google RSS directly
         run: python update_headlines.py
       - name: Commit news and release changes
@@ -42,9 +46,9 @@ jobs:
           git diff --check
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add headline.js events.js hub.html version.txt headlines-data.json
+          git add headline.js events.js hub.html version.txt headlines-data.json update_headlines.py install_news_fix.py
           if ! git diff --cached --quiet; then
-            git commit -m "Update direct RSS headlines and news repair release"
+            git commit -m "Update RSS headlines and company news release"
             git push origin HEAD:main
           fi
       - uses: actions/configure-pages@v5

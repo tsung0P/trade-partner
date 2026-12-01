@@ -6,7 +6,7 @@ VERSION = '<script>var APPV=\'31\';document.documentElement.dataset.appVersion=A
 def main():
     p = Path('headline.js')
     text = p.read_text()
-    if "CK='hl_cache_news31'" in text:
+    if "CK='hl_cache_news31'" in text or "CK='hl_cache_news32'" in text:
         return
     sha = subprocess.check_output(['git','hash-object','headline.js'],text=True).strip()
     assert sha == 'ad0a18a06585bd468c45cebf9ca8fb9572315aec', 'Headline changed; review before patching'

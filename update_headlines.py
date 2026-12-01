@@ -30,7 +30,7 @@ def main():
     assert expr, 'Cannot find headline topics'
     code = 'const vm=require("vm");console.log(JSON.stringify(vm.runInNewContext('+json.dumps(expr.group(1))+',{NOISE:" -娛樂 -八卦 -明星 -藝人 -體育 -球賽"},{timeout:1000})));'
     topics = json.loads(subprocess.check_output(['node', '-e', code], text=True))
-    assert len(topics) == 8, 'Unexpected topic count'
+    assert len(topics) == 13, 'Unexpected topic count'
     path = Path('headlines-data.json')
     try:
         old = json.loads(path.read_text()).get('topics', [])

@@ -1,0 +1,35 @@
+name: Shift navigation down half its height
+on:
+  push:
+    paths:
+      - '.github/workflows/shift-navigation-half.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - shell: python
+        run: |
+          from pathlib import Path
+          import re
+          p=Path('hub.html')
+          text=p.read_text()
+          assert 'id="navigation-half-height-shift"' not in text
+          assert text.count('</head>')==1
+          text=text.replace('</head>','<style id="navigation-half-height-shift">body>nav#nav{transform:translateY(50%)!important}</style></head>',1)
+          m=re.search(r"var APPV='([^']+)'",text)
+          assert m
+          version=str(max(int(m.group(1)),int(Path('version.txt').read_text().strip()))+1)
+          text=text[:m.start(1)]+version+text[m.end(1):]
+          p.write_text(text)
+          Path('version.txt').write_text(version+'\n')
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hub.html version.txt
+          git commit -m "Shift entire main navigation down by 50 percent of its height"
+          git push origin HEAD:main

@@ -1,0 +1,48 @@
+name: Fix rotation charts and news layout
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-rotation-news.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - shell: python
+        run: |
+          from pathlib import Path
+          import re
+          p=Path('hub.html')
+          text=p.read_text()
+          lines=text.splitlines()
+          matches=[i for i,l in enumerate(lines) if l.startswith('function mountMinis(r){')]
+          assert len(matches)==1
+          i=matches[0]
+          assert lines[i].endswith('}')
+          lines[i]="function mountMinis(r){$('minis').innerHTML=MINI.map((m,i)=>'<div class=\"mini\"><small>'+m[1]+'</small><div id=\"mn'+i+'\" style=\"height:220px;min-height:220px\"></div></div>').join('');MINI.forEach((m,i)=>tv($('mn'+i),'mini-symbol-overview',{symbol:m[0],width:'100%',height:220,locale:'zh_TW',dateRange:r,colorTheme:'dark',isTransparent:true,autosize:false,largeChartUrl:''}));}"
+          text='\n'.join(lines)+'\n'
+          old="function tv(el,name,cfg){el.innerHTML='';"
+          assert text.count(old)==1
+          text=text.replace(old,"function tv(el,name,cfg){if(el.id==='tl'){const h=Number(cfg.height)||600;el.style.height=h+'px';el.style.minHeight=h+'px';el.style.overflow='hidden';}el.innerHTML='';",1)
+          old="w.className='tradingview-widget-container';"
+          assert text.count(old)==1
+          text=text.replace(old,old+"if(el.id==='tl'||/^mn[0-9]+$/.test(el.id)){w.style.height=(Number(cfg.height)||600)+'px';w.style.width='100%';}",1)
+          css='<style id="rotation-news-sizing">#minis .mini{min-width:0}#minis iframe{height:220px!important;min-height:220px!important}#tl{overflow-anchor:none}#tl iframe{height:100%!important}#i1{overflow-anchor:none}</style>'
+          assert 'id="rotation-news-sizing"' not in text
+          text=text.replace('</head>',css+'</head>',1)
+          m=re.search(r"var APPV='(\d+)'",text)
+          assert m
+          version=str(max(int(m.group(1)),int(Path('version.txt').read_text().strip()))+1)
+          text=text[:m.start(1)]+version+text[m.end(1):]
+          p.write_text(text)
+          Path('version.txt').write_text(version+'\n')
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hub.html version.txt
+          git commit -m "Fix rotation mini charts and reserve news widget height during category changes"
+          git push origin HEAD:main

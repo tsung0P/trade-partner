@@ -1,0 +1,49 @@
+name: Patch fixed navigation
+on:
+  push:
+    paths:
+      - '.github/workflows/patch-fixed-navigation.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Apply layout only
+        shell: python
+        run: |
+          from pathlib import Path
+          import re
+          hub_css = '''html{height:100%;overflow:hidden}body{height:100vh;height:100dvh;overflow:hidden;display:flex;flex-direction:column;padding-bottom:env(safe-area-inset-bottom);box-sizing:border-box}body>header{position:relative;top:auto;flex:0 0 auto;order:0}body>nav#nav{position:relative;top:auto;bottom:auto;left:auto;right:auto;order:1;flex:0 0 auto;padding-bottom:0;border-top:0;border-bottom:1px solid #334155;background:#111827;z-index:10}body>nav#nav button.on:before{top:auto;bottom:0}body>.tab{order:2;flex:1 1 0;min-height:0;padding:0;overflow:auto;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch}body>#t1.on,body>#t2.on,body>#t4.on{display:flex;flex-direction:column;overflow:hidden}#fsw,#isw,#lsw{flex:0 0 auto;flex-wrap:nowrap;overflow-x:auto;background:#0b1220;padding:8px 10px!important;z-index:6}#fsw>.chip,#isw>.chip,#lsw>.chip{flex:0 0 auto;white-space:nowrap}#fl,#fd,#lf,#i0,#i1,#i2{flex:1 1 0;min-height:0;overflow:auto;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch}#lf,#fl{overflow:hidden}#lf>iframe,#fl>iframe,#t5>iframe{height:100%!important;width:100%;min-height:0;display:block}#t5{overflow:hidden}body>#aiw{bottom:calc(env(safe-area-inset-bottom) + 12px)!important}'''
+          exam_css = '''html.embedded-exam header{padding:10px 14px 8px!important}header{position:sticky;top:0;z-index:12}#tabs{position:sticky;top:var(--exam-header-height,40px);z-index:11;background:#0b1220;margin-top:0;margin-bottom:0}html.embedded-exam,html.embedded-exam body{padding-top:0!important;margin-top:0!important}'''
+          exam_js = '''<script>(function(){if(window.self!==window.top)document.documentElement.classList.add('embedded-exam');function measure(){var h=document.querySelector('body>header');if(h)document.documentElement.style.setProperty('--exam-header-height',h.getBoundingClientRect().height+'px');}function init(){measure();var h=document.querySelector('body>header');if(h&&window.ResizeObserver)new ResizeObserver(measure).observe(h);window.addEventListener('resize',measure);}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();})();</script>'''
+          diary_css = '''html.emb,html.emb body{height:100%;min-height:0;overflow:hidden}html.emb body{display:flex;flex-direction:column;padding:0!important}html.emb body>section.on{flex:1 1 0;min-height:0;overflow:auto;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch}html.emb body>nav{position:relative!important;bottom:auto!important;left:auto;right:auto;flex:0 0 auto;padding-bottom:0!important;z-index:12}'''
+          patches = {'hub.html':hub_css,'exam.html':exam_css,'prep.html':exam_css,'app.html':diary_css}
+          updated = {}
+          for name, css in patches.items():
+              text = Path(name).read_text()
+              assert text.count('</head>') == 1, name
+              assert 'id="fixed-navigation-layout"' not in text, name
+              injection = '<style id="fixed-navigation-layout">'+css+'</style>'
+              if name in ['exam.html','prep.html']:
+                  assert 'id="tabs"' in text and '<header>' in text, name
+                  injection += exam_js
+              updated[name] = text.replace('</head>',injection+'</head>',1)
+          text = updated['hub.html']
+          match = re.search(r"var APPV='([^']+)'",text)
+          assert match
+          version = str(max(int(match.group(1)),int(Path('version.txt').read_text().strip()))+1)
+          updated['hub.html'] = text[:match.start(1)]+version+text[match.end(1):]
+          for name,text in updated.items():
+              Path(name).write_text(text)
+          Path('version.txt').write_text(version+'\n')
+      - name: Commit layout patch
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hub.html exam.html prep.html app.html version.txt
+          git commit -m "Fix top navigation, exam spacing and sticky tabs, diary bottom navigation"
+          git push origin HEAD:main

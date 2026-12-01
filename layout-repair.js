@@ -3,7 +3,7 @@
 var page=location.pathname.split('/').pop();
 function start(){
 if(page==='hub.html'){
-var style=document.createElement('style');style.textContent='#t2>div:not(#isw){flex:1 1 0;min-height:0;overflow-y:auto;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch}body>nav#nav{height:32px!important;min-height:32px!important;max-height:32px!important;flex:0 0 32px!important;padding:0!important;margin:0!important}body>nav#nav>button{height:31px!important;min-height:0!important;padding:1px 0!important;gap:0!important;line-height:12px!important;justify-content:center!important}body>nav#nav>button svg{width:16px!important;height:16px!important;flex:0 0 16px!important}';document.head.appendChild(style);return;
+var style=document.createElement('style');style.textContent='#t2>div:not(#isw){flex:1 1 0;min-height:0;overflow-y:auto;overscroll-behavior-y:contain;-webkit-overflow-scrolling:touch}';document.head.appendChild(style);return;
 }
 if(window.self===window.top)return;
 var config={'exam.html':['header','#tabs'],'prep.html':['header','#tabs'],'course.html':['header','#mods'],'systems.html':['#top','#tfs']};

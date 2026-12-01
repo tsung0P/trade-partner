@@ -1,0 +1,42 @@
+name: Lower main navigation
+on:
+  push:
+    paths:
+      - '.github/workflows/lower-main-navigation.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Reduce bottom spacing by up to twelve pixels
+        shell: python
+        run: |
+          from pathlib import Path
+          import re
+          p=Path('hub.html')
+          text=p.read_text()
+          m=re.search(r'(<style id="viewport-bottom-anchor">)(.*?)(</style>)',text,re.S)
+          assert m
+          css=m.group(2)
+          old='padding-bottom:env(safe-area-inset-bottom)!important;'
+          new='padding-bottom:max(0px,calc(env(safe-area-inset-bottom) - 12px))!important;'
+          assert css.count(old)==1
+          css=css.replace(old,new,1)
+          text=text[:m.start(2)]+css+text[m.end(2):]
+          v=re.search(r"var APPV='([^']+)'",text)
+          assert v
+          version=str(max(int(v.group(1)),int(Path('version.txt').read_text().strip()))+1)
+          text=text[:v.start(1)]+version+text[v.end(1):]
+          p.write_text(text)
+          Path('version.txt').write_text(version+'\n')
+      - name: Commit spacing adjustment
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hub.html version.txt
+          git commit -m "Reduce main navigation bottom safe inset by up to 12px"
+          git push origin HEAD:main

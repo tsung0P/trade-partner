@@ -1,0 +1,43 @@
+name: Clean course link and enlarge main titles
+on:
+  push:
+    paths:
+      - '.github/workflows/course-title-cleanup.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - shell: python
+        run: |
+          from pathlib import Path
+          import re
+          c=Path('course.html')
+          course=c.read_text()
+          link='<a href="systems.html">圖表分析 →</a>'
+          assert course.count(link)==1
+          course=course.replace(link,'',1)
+          p=Path('hub.html')
+          text=p.read_text()
+          assert 'id="main-title-size"' not in text
+          text=text.replace('</head>','<style id="main-title-size">body>header>#ttl{font-size:18px}</style></head>',1)
+          old="s[0]+'?v=10'"
+          assert text.count(old)==1
+          text=text.replace(old,"s[0]+'?v='+APPV",1)
+          m=re.search(r"var APPV='([^']+)'",text)
+          assert m
+          version=str(max(int(m.group(1)),int(Path('version.txt').read_text().strip()))+1)
+          text=text[:m.start(1)]+version+text[m.end(1):]
+          c.write_text(course)
+          p.write_text(text)
+          Path('version.txt').write_text(version+'\n')
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add course.html hub.html version.txt
+          git commit -m "Remove duplicate course chart link and enlarge main page titles"
+          git push origin HEAD:main

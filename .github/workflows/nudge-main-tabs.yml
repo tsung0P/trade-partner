@@ -1,0 +1,38 @@
+name: Nudge main tabs down
+on:
+  push:
+    paths:
+      - '.github/workflows/nudge-main-tabs.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Move button contents down four pixels
+        shell: python
+        run: |
+          from pathlib import Path
+          import re
+          p=Path('hub.html')
+          text=p.read_text()
+          old='nav button{flex:1;padding:8px 0 7px;'
+          new='nav button{flex:1;padding:12px 0 3px;'
+          assert text.count(old)==1
+          text=text.replace(old,new,1)
+          m=re.search(r"var APPV='([^']+)'",text)
+          assert m
+          version=str(max(int(m.group(1)),int(Path('version.txt').read_text().strip()))+1)
+          text=text[:m.start(1)]+version+text[m.end(1):]
+          p.write_text(text)
+          Path('version.txt').write_text(version+'\n')
+      - name: Commit adjustment
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hub.html version.txt
+          git commit -m "Nudge main tab icons and labels down 4px without changing bar height"
+          git push origin HEAD:main

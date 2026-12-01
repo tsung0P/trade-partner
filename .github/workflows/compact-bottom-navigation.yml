@@ -1,0 +1,36 @@
+name: Compact bottom navigation to 36px
+on:
+  push:
+    paths:
+      - '.github/workflows/compact-bottom-navigation.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - shell: python
+        run: |
+          from pathlib import Path
+          import re
+          p=Path('hub.html')
+          text=p.read_text()
+          assert 'id="compact-bottom-navigation"' not in text
+          css='<style id="compact-bottom-navigation">body>nav#nav{height:36px!important;min-height:36px!important;max-height:36px!important;flex:0 0 36px!important;padding:0!important;margin:0!important;box-sizing:border-box!important}body>nav#nav>button{height:35px!important;min-height:0!important;padding:2px 0!important;gap:0!important;line-height:12px!important;justify-content:center!important;box-sizing:border-box!important}body>nav#nav>button svg{width:18px!important;height:18px!important;flex:0 0 18px!important}</style>'
+          assert text.count('</head>')==1
+          text=text.replace('</head>',css+'</head>',1)
+          m=re.search(r"var APPV='(\d+)'",text)
+          assert m
+          version=str(max(int(m.group(1)),int(Path('version.txt').read_text().strip()))+1)
+          text=text[:m.start(1)]+version+text[m.end(1):]
+          p.write_text(text)
+          Path('version.txt').write_text(version+'\n')
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hub.html version.txt
+          git commit -m "Set bottom navigation total height to 36px with compact icons and spacing"
+          git push origin HEAD:main

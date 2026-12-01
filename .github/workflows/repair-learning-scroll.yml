@@ -1,0 +1,48 @@
+name: Repair learning scroll
+on:
+  push:
+    paths:
+      - '.github/workflows/repair-learning-scroll.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Install layout repair and update version
+        shell: python
+        run: |
+          from pathlib import Path
+          import re
+          hub=Path('hub.html').read_text()
+          m=re.search(r"var APPV='([^']+)'",hub)
+          assert m
+          version=str(max(int(m.group(1)),int(Path('version.txt').read_text().strip()))+1)
+          files=['hub.html','course.html','systems.html','exam.html','prep.html']
+          updates={}
+          for name in files:
+              text=Path(name).read_text()
+              assert text.count('</head>')==1,name
+              assert 'id="learning-scroll-repair"' not in text,name
+              text=text.replace('</head>','<script id="learning-scroll-repair" defer src="layout-repair.js?v='+version+'"></script></head>',1)
+              updates[name]=text
+          text=updates['hub.html']
+          m=re.search(r"var APPV='([^']+)'",text)
+          text=text[:m.start(1)]+version+text[m.end(1):]
+          old='f.src=s[0];'
+          assert text.count(old)==1
+          text=text.replace(old,"f.src=s[0]+'?v="+version+"';",1)
+          updates['hub.html']=text
+          for name,text in updates.items():
+              Path(name).write_text(text)
+          Path('version.txt').write_text(version+'\n')
+      - name: Commit scroll repair
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hub.html course.html systems.html exam.html prep.html version.txt
+          git commit -m "Repair headline scrolling and pin learning headers and categories"
+          git push origin HEAD:main

@@ -141,10 +141,8 @@ const TOPICS=[
 function buildTopics(){$('topics').innerHTML=TOPICS.map((t,i)=>'<button class="chip'+(i?'':' on')+'" data-i="'+i+'">'+t.n+'</button>').join('');}
 $('topics').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#topics .chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');loadNews(TOPICS[+b.dataset.i]);});
 function fallbackLink(t){return '<a class="btn" target="_blank" href="https://news.google.com/search?q='+encodeURIComponent(t.q)+'&hl=zh-TW">直接開 Google 新聞：'+esc(t.n)+'</a>';}
-async function loadNews(t){$('news').innerHTML='載入中…';const rss='https://news.google.com/rss/search?q='+encodeURIComponent(t.q+(t.q.indexOf('when:')<0?' when:3d':''))+'&hl=zh-TW&gl=TW&ceid=TW:zh-Hant';
-try{const r=await fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(rss));const d=await r.json();if(d.status!=='ok'||!d.items.length)throw 0;
-$('news').innerHTML=d.items.slice(0,20).map(i=>{const tt=i.title.split(' - '),src=tt.length>1?tt.pop():'';const ms=Date.parse(String(i.pubDate).replace(' ','T')+'Z');return '<a target="_blank" href="'+esc(i.link)+'">'+esc(tt.join(' - '))+'<small>'+esc(src)+'　'+(isNaN(ms)?'':ago(ms))+'</small></a>';}).join('');}
-catch(e){$('news').innerHTML='這個主題最近沒有結果，或新聞服務暫時抓不到。<br>'+fallbackLink(t);}}
+function loadNews(t){window.__pendingEventTopic=t;document.getElementById('news').textContent='事件新聞載入中…';}
+
 const MK=[['crypto','crypto'],['stock','股票'],['forex','外匯'],['index','指數'],['futures','期貨']];
 function buildMk(){$('mk').innerHTML=MK.map((m,i)=>'<button class="chip'+(i?'':' on')+'" data-m="'+m[0]+'">'+m[1]+'</button>').join('');}
 function tlMount(m){tv($('tl'),'timeline',{feedMode:'market',market:m,colorTheme:'dark',isTransparent:true,displayMode:'regular',width:'100%',height:520,locale:'zh_TW'});}
@@ -173,7 +171,7 @@ d.style.cssText='position:fixed;right:4px;bottom:calc(env(safe-area-inset-bottom
 d.innerHTML=IC;document.body.appendChild(d);
 })();
 </script>
-<script>var APPV='32';document.documentElement.dataset.appVersion=APPV;fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('版本檔 HTTP '+r.status);return r.text()}).then(function(v){v=v.trim();if(!/^\d+$/.test(v))throw new Error('版本檔格式錯誤');if(Number(v)<=Number(APPV))return;var key='update_retry_'+APPV+'_'+v,n=Number(sessionStorage.getItem(key)||0);if(n>=2)throw new Error('版本更新後仍載入舊頁面，請關閉此頁後重開');sessionStorage.setItem(key,String(n+1));location.replace('hub.html?v='+encodeURIComponent(v)+'&reload='+Date.now())}).catch(function(e){var box=document.createElement('div');box.setAttribute('role','status');box.style.cssText='color:#fbbf24;padding:8px;font-size:12px';box.textContent='版本 '+APPV+'：'+e.message;var host=document.getElementById('t0');if(host)host.insertBefore(box,host.firstChild)});</script>
+<script>var APPV='33';document.documentElement.dataset.appVersion=APPV;fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw new Error('版本檔 HTTP '+r.status);return r.text()}).then(function(v){v=v.trim();if(!/^\d+$/.test(v))throw new Error('版本檔格式錯誤');if(Number(v)<=Number(APPV))return;var key='update_retry_'+APPV+'_'+v,n=Number(sessionStorage.getItem(key)||0);if(n>=2)throw new Error('版本更新後仍載入舊頁面，請關閉此頁後重開');sessionStorage.setItem(key,String(n+1));location.replace('hub.html?v='+encodeURIComponent(v)+'&reload='+Date.now())}).catch(function(e){var box=document.createElement('div');box.setAttribute('role','status');box.style.cssText='color:#fbbf24;padding:8px;font-size:12px';box.textContent='版本 '+APPV+'：'+e.message;var host=document.getElementById('t0');if(host)host.insertBefore(box,host.firstChild)});</script>
 <script id="news-scroll-guard">
 (function(){
 var panel=document.getElementById('i1'),tabs=document.getElementById('mk'),widget=document.getElementById('tl');
@@ -194,4 +192,4 @@ document.addEventListener('keydown',function(e){if(['ArrowDown','ArrowUp','PageD
 document.addEventListener('pointerdown',function(e){if(!tabs.contains(e.target))stop();},true);
 document.addEventListener('click',function(e){if(e.target.closest('#nav,#isw'))stop();},true);
 })();
-</script><script src="company-news.js?v=32"></script></body></html>
+</script><script src="event-news.js?v=33"></script></body></html>

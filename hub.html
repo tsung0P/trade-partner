@@ -173,5 +173,25 @@ d.style.cssText='position:fixed;right:4px;bottom:calc(env(safe-area-inset-bottom
 d.innerHTML=IC;document.body.appendChild(d);
 })();
 </script>
-<script>var APPV='23';fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(v=>{v=v.trim();if(v&&v!==APPV&&sessionStorage.getItem('rv')!==v){sessionStorage.setItem('rv',v);location.replace('hub.html?v='+v);}}).catch(()=>{});</script>
-</body></html>
+<script>var APPV='24';fetch('version.txt?'+Date.now(),{cache:'no-store'}).then(r=>r.text()).then(v=>{v=v.trim();if(v&&v!==APPV&&sessionStorage.getItem('rv')!==v){sessionStorage.setItem('rv',v);location.replace('hub.html?v='+v);}}).catch(()=>{});</script>
+<script id="news-scroll-guard">
+(function(){
+var panel=document.getElementById('i1'),tabs=document.getElementById('mk'),widget=document.getElementById('tl');
+if(!panel||!tabs||!widget)return;
+var active=false,top=0,timer=0,frame=0;
+function restore(){if(active&&Math.abs(panel.scrollTop-top)>1)panel.scrollTop=top;}
+function stop(){active=false;clearTimeout(timer);cancelAnimationFrame(frame);}
+function begin(){stop();top=panel.scrollTop;active=true;timer=setTimeout(stop,2500);}
+tabs.addEventListener('pointerdown',function(e){if(e.target.closest('button'))begin();},true);
+tabs.addEventListener('mousedown',function(e){if(e.target.closest('button')){if(!active)begin();e.preventDefault();}},true);
+tabs.addEventListener('click',function(e){if(!e.target.closest('button'))return;if(!active)begin();e.preventDefault();frame=requestAnimationFrame(function(){restore();frame=requestAnimationFrame(restore);});},true);
+panel.addEventListener('scroll',restore,{passive:true});
+new MutationObserver(function(){if(active){restore();cancelAnimationFrame(frame);frame=requestAnimationFrame(restore);}}).observe(widget,{childList:true,subtree:true});
+widget.addEventListener('load',restore,true);
+document.addEventListener('touchmove',stop,{passive:true,capture:true});
+document.addEventListener('wheel',stop,{passive:true,capture:true});
+document.addEventListener('keydown',function(e){if(['ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' '].indexOf(e.key)>=0)stop();},true);
+document.addEventListener('pointerdown',function(e){if(!tabs.contains(e.target))stop();},true);
+document.addEventListener('click',function(e){if(e.target.closest('#nav,#isw'))stop();},true);
+})();
+</script></body></html>

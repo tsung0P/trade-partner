@@ -1,0 +1,36 @@
+name: Reload events script v5
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/reload-events-v5.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - shell: python
+        run: |
+          from pathlib import Path
+          import subprocess
+          p = Path('hub.html')
+          assert subprocess.check_output(['git', 'hash-object', 'hub.html'], text=True).strip() == '26ec9b920163a31cd3ea3b2cd4b408ca9e2eb8d5', 'hub.html changed; stop for review'
+          text = p.read_text()
+          old = 'src="events.js?v=4"'
+          assert text.count(old) == 1, 'Expected one events.js v4 reference'
+          assert text.count("var APPV='29'") == 1, 'Unexpected app version'
+          assert Path('version.txt').read_text().strip() == '29', 'Unexpected version.txt'
+          text = text.replace(old, 'src="events.js?v=5"', 1)
+          text = text.replace("var APPV='29'", "var APPV='30'", 1)
+          p.write_text(text)
+          Path('version.txt').write_text('30\n')
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hub.html version.txt
+          git commit -m "Bump events script to v5 and app version to 30"
+          git push origin HEAD:main

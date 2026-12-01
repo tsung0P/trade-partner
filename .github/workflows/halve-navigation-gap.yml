@@ -1,0 +1,36 @@
+name: Halve remaining navigation gap
+on:
+  push:
+    paths:
+      - '.github/workflows/halve-navigation-gap.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - shell: python
+        run: |
+          from pathlib import Path
+          import re
+          p=Path('hub.html')
+          text=p.read_text()
+          old='padding-bottom:max(0px,calc(env(safe-area-inset-bottom) - 24px))!important;'
+          new='padding-bottom:max(0px,calc((env(safe-area-inset-bottom) - 24px) / 2))!important;'
+          assert text.count(old)==1
+          text=text.replace(old,new,1)
+          m=re.search(r"var APPV='([^']+)'",text)
+          assert m
+          version=str(max(int(m.group(1)),int(Path('version.txt').read_text().strip()))+1)
+          text=text[:m.start(1)]+version+text[m.end(1):]
+          p.write_text(text)
+          Path('version.txt').write_text(version+'\n')
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hub.html version.txt
+          git commit -m "Halve remaining main navigation bottom gap"
+          git push origin HEAD:main

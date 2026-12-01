@@ -1,0 +1,35 @@
+name: Adjust navigation shift to 5 percent
+on:
+  push:
+    paths:
+      - '.github/workflows/shift-navigation-5.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - shell: python
+        run: |
+          from pathlib import Path
+          import re
+          p=Path('hub.html')
+          text=p.read_text()
+          old='transform:translateY(15%)!important'
+          assert text.count(old)==1
+          text=text.replace(old,'transform:translateY(5%)!important',1)
+          m=re.search(r"var APPV='([^']+)'",text)
+          assert m
+          version=str(max(int(m.group(1)),int(Path('version.txt').read_text().strip()))+1)
+          text=text[:m.start(1)]+version+text[m.end(1):]
+          p.write_text(text)
+          Path('version.txt').write_text(version+'\n')
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hub.html version.txt
+          git commit -m "Move main navigation up from 15 to 5 percent downward shift"
+          git push origin HEAD:main

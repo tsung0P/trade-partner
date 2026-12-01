@@ -1,0 +1,56 @@
+name: Preserve news category scroll position
+on:
+  push:
+    paths:
+      - '.github/workflows/fix-news-scroll-guard.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - shell: python
+        run: |
+          from pathlib import Path
+          import re
+          p=Path('hub.html')
+          text=p.read_text()
+          assert 'id="news-scroll-guard"' not in text
+          script='''<script id="news-scroll-guard">
+          (function(){
+          var panel=document.getElementById('i1'),tabs=document.getElementById('mk'),widget=document.getElementById('tl');
+          if(!panel||!tabs||!widget)return;
+          var active=false,top=0,timer=0,frame=0;
+          function restore(){if(active&&Math.abs(panel.scrollTop-top)>1)panel.scrollTop=top;}
+          function stop(){active=false;clearTimeout(timer);cancelAnimationFrame(frame);}
+          function begin(){stop();top=panel.scrollTop;active=true;timer=setTimeout(stop,2500);}
+          tabs.addEventListener('pointerdown',function(e){if(e.target.closest('button'))begin();},true);
+          tabs.addEventListener('mousedown',function(e){if(e.target.closest('button')){if(!active)begin();e.preventDefault();}},true);
+          tabs.addEventListener('click',function(e){if(!e.target.closest('button'))return;if(!active)begin();e.preventDefault();frame=requestAnimationFrame(function(){restore();frame=requestAnimationFrame(restore);});},true);
+          panel.addEventListener('scroll',restore,{passive:true});
+          new MutationObserver(function(){if(active){restore();cancelAnimationFrame(frame);frame=requestAnimationFrame(restore);}}).observe(widget,{childList:true,subtree:true});
+          widget.addEventListener('load',restore,true);
+          document.addEventListener('touchmove',stop,{passive:true,capture:true});
+          document.addEventListener('wheel',stop,{passive:true,capture:true});
+          document.addEventListener('keydown',function(e){if(['ArrowDown','ArrowUp','PageDown','PageUp','Home','End',' '].indexOf(e.key)>=0)stop();},true);
+          document.addEventListener('pointerdown',function(e){if(!tabs.contains(e.target))stop();},true);
+          document.addEventListener('click',function(e){if(e.target.closest('#nav,#isw'))stop();},true);
+          })();
+          </script>'''
+          assert text.count('</body>')==1
+          text=text.replace('</body>',script+'</body>',1)
+          m=re.search(r"var APPV='(\d+)'",text)
+          assert m
+          version=str(max(int(m.group(1)),int(Path('version.txt').read_text().strip()))+1)
+          text=text[:m.start(1)]+version+text[m.end(1):]
+          p.write_text(text)
+          Path('version.txt').write_text(version+'\n')
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hub.html version.txt
+          git commit -m "Preserve news scroll position during category widget reload"
+          git push origin HEAD:main

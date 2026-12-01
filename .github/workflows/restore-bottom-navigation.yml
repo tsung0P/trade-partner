@@ -1,0 +1,47 @@
+name: Restore bottom navigation
+on:
+  push:
+    paths:
+      - '.github/workflows/restore-bottom-navigation.yml'
+permissions:
+  contents: write
+jobs:
+  patch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Restore bottom navigation only
+        shell: python
+        run: |
+          from pathlib import Path
+          import re
+          p = Path('hub.html')
+          text = p.read_text()
+          pattern = r'(<style id="fixed-navigation-layout">)(.*?)(</style>)'
+          m = re.search(pattern,text,re.S)
+          assert m
+          css = m.group(2)
+          changes = {
+            'right:auto;order:1;flex:0 0 auto;padding-bottom:0;border-top:0;border-bottom:1px solid #334155;':'right:auto;order:3;flex:0 0 auto;padding-bottom:0;border-top:1px solid #334155;border-bottom:0;',
+            'body>nav#nav button.on:before{top:auto;bottom:0}':'body>nav#nav button.on:before{top:0;bottom:auto}',
+            'body>#aiw{bottom:calc(env(safe-area-inset-bottom) + 12px)!important}':'body>#aiw{bottom:calc(env(safe-area-inset-bottom) + 66px)!important}'
+          }
+          for old,new in changes.items():
+              assert css.count(old)==1,old
+              css=css.replace(old,new,1)
+          text=text[:m.start(2)]+css+text[m.end(2):]
+          v=re.search(r"var APPV='([^']+)'",text)
+          assert v
+          version=str(max(int(v.group(1)),int(Path('version.txt').read_text().strip()))+1)
+          text=text[:v.start(1)]+version+text[v.end(1):]
+          p.write_text(text)
+          Path('version.txt').write_text(version+'\n')
+      - name: Commit bottom navigation fix
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add hub.html version.txt
+          git commit -m "Restore six main tabs to fixed bottom layout"
+          git push origin HEAD:main

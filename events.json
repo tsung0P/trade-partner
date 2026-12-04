@@ -1,63 +1,9 @@
 {
- "updated": "2026-12-03T08:26+08:00",
+ "updated": "2026-12-04T08:16+08:00",
  "ff": [
   "thisweek.json"
  ],
  "events": [
-  {
-   "t": "2026-12-01T23:00+08:00",
-   "c": "USD",
-   "i": "Medium",
-   "n": "ISM 製造業 PMI",
-   "en": "ISM Manufacturing PMI",
-   "f": "55.0",
-   "p": "55.5"
-  },
-  {
-   "t": "2026-12-01T23:00+08:00",
-   "c": "USD",
-   "i": "Medium",
-   "n": "JOLTS 職位空缺",
-   "en": "JOLTS Job Openings",
-   "f": "7.44M",
-   "p": "7.52M"
-  },
-  {
-   "t": "2026-12-01T23:00+08:00",
-   "c": "USD",
-   "i": "Low",
-   "n": "FOMC 委員 Bowman 講話",
-   "en": "FOMC Member Bowman Speaks",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-02T08:30+08:00",
-   "c": "AUD",
-   "i": "High",
-   "n": "GDP q/q",
-   "en": "GDP q/q",
-   "f": "0.5%",
-   "p": "0.4%"
-  },
-  {
-   "t": "2026-12-02T15:30+08:00",
-   "c": "CHF",
-   "i": "High",
-   "n": "CPI 月率",
-   "en": "CPI m/m",
-   "f": "-0.2%",
-   "p": "0.2%"
-  },
-  {
-   "t": "2026-12-02T16:40+08:00",
-   "c": "EUR",
-   "i": "Medium",
-   "n": "ECB President Lagarde 講話",
-   "en": "ECB President Lagarde Speaks",
-   "f": "",
-   "p": ""
-  },
   {
    "t": "2026-12-02T23:30+08:00",
    "c": "USD",
@@ -166,28 +112,10 @@
    "pub": "Mon, 30 Nov 2026 08:00:00 GMT"
   },
   {
-   "title": "川普擬向14貿易夥伴開徵新關稅 台灣面臨15%稅率衝擊",
+   "title": "川普關稅引共和黨內反彈！擬對台灣等14經濟體加徵關稅 國會醞釀反制",
    "src": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNY0I2MkE1SVhYNlZ1N2trZmc5UUFVQjFIQXZISzVjWXZpeHF6c3dObDl1N0dRdGZ4ZVFMeFNpNktKYUlKaS1QZlFUMjlGanlVNlcyNDE4X2Fpd0xlSE5nWWQ3b3RNWWR5NnVTWjcyTjBDbWxpaTdIbUpic3JwZWdVNVd5VVJEdFBTbHJEUzJzNXJKenB0LUMxalRlMnFUSnN6bHp0OFBzM2tHdTQyYWN3Vjd1Z21PWXNqVHhkZ3JyRENucWZiRk5fbjJqdGMxdWROUUVWenlaV3JPT0lVclZKS2UxWFZuUl9qLXV6OFZNamExVy04U0NPVWV0TUNsMHhiRkx0R09Ec1hxazhKNGpnRjhjaWVPVWtHSjBJNEwwMGZCMWE5VEdlZ1VxMURueDNXRlNqZ2lIWC1CMjE1dW1pUE5hR2dSMkZZcnRORTFRNURrZzVDTkt2NVBVTEV3dFk?oc=5",
-   "pub": "Sat, 28 Nov 2026 16:56:24 GMT"
-  },
-  {
-   "title": "美國301關稅提案出爐，台灣15%與25%差在哪？",
-   "src": "口袋證券",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QeGR1N3R2SjhfTzdOT2ZORXJ6Sm5ZZzVnSFFwLTJfUE0wZFp5amdUYnF3R0NiMkUwcFpwQ0wwQWNreEhLamg2cWQ5YWtyRGxZbkRCMEktMUJkZEhUa19zSUdBdU43dw?oc=5",
-   "pub": "Thu, 26 Nov 2026 02:11:12 GMT"
-  },
-  {
-   "title": "風評：川普新關稅台灣增加50%，值得高興嗎？ | 主筆室 | 評論",
-   "src": "風傳媒",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE81LUx2NjlvX0VUUkdRbmVuVUlYMzJvWEVLZHUxVk5aYlpZcTdQUVBKUnhOUGpPUFo0QTdJWVNtR2dac25jMmduWjB2Q29CUQ?oc=5",
-   "pub": "Thu, 26 Nov 2026 23:20:00 GMT"
-  },
-  {
-   "title": "台美關稅談判取得階段性進展，持續為台灣產業爭取公平競爭的有利條件。",
-   "src": "民主進步黨",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aX1ZJS0RLUEJxaWdGX19vRGh3Z1E4ekhUWnI4dHBiT3BhR2lTOFFoSXdIRzZhZlNwejJHU2l4eXByNXNhdVAzdlVCQ1l6Q3J1TkhrNm1MNVZoZw?oc=5",
-   "pub": "Thu, 26 Nov 2026 09:33:32 GMT"
+   "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxPR0t2b0huMWpUMW0zMzM3ZDloSURDZGdZbjBVS0U3VnhVMkdydnZEaW4wMUxQU1R6UWpNdGRFczRONXFLNGJNemUwVEpxX3FlTnlpVkZqWWlHM3ZfUXFQcFZFU0FRWEZEZWVTcnN0ZnM1anhVbnBpREtaT284UHZaUUM3a3hLZF9yTWdZRkJuckl1NDhWTURPU1E3bU1mV2FoMzVsNEJTeklhUFRWRzQ4a01hcFBYRFlmRU1yYlhxek5yRklHaTBoT1RjdGVRSWNIZ1BXM05aMVJYWlQtY1BhcE41Y1UzNXN1MWRuYjB4Y2dXMFVqTmNxWU1NRFdweFhBRjUxNFpZb3MxSjYyTHJ3eVptR2doX1dZa0pWN2ZBckx0cXhEa3RlamkwZ0ZMRmlESUxfTFpfbTNiRFpzc3kyaVRMM1JvNHBWUFBRenQ1UXM1T3BfNUU0VFk0aDNyTW9uMlY5OG5xTV9qQ2pkdVdsa0I2d3Q0UHNQNnoxNmFoaW02UlM1ZVJ4ME1YdWtMTnB1akJZTU8xZGxfYlhzdk10R3RZTGZlUXd2T19waGUwNWxxdnlKMGNYTlp2REI?oc=5",
+   "pub": "Fri, 27 Nov 2026 14:20:00 GMT"
   },
   {
    "title": "【MM一週盤前】黃仁勳回歸、關稅再起、PCE 超預期，本週關注美國非農就業！",
@@ -196,10 +124,10 @@
    "pub": "Sun, 29 Nov 2026 11:24:21 GMT"
   },
   {
-   "title": "川普新關稅政策 5大重點一次看",
-   "src": "自由財經",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RTmNJb2pyQjdjd2dNemw0QlpKYVVSY2Y0VjBrZl9TdVZnZ3pjWHVLd09wOUd4Q05hVFhoNWpOQm9LRm1EU2I5cGxZQ2tiX1FPc1VpSWlZQzZLODU4MkhZ0gFkQVVfeXFMT1FNUEpPaVJjNGFDRGFaNk1NYjRKNGxaNjR3ZnRJaVRkOFNUMXlrT05jTTZSQjVQZUUzZDhwR2ZEMnUyeW03cmd1NmRBQnI1NnFibDhQWkpUQTAwdlByU2Z1Y0luVQ?oc=5",
-   "pub": "Fri, 27 Nov 2026 02:32:42 GMT"
+   "title": "川普關稅戰恐難退場！ING示警美國貿易保護主義難逆轉",
+   "src": "鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hS1d0ZE1YSnMxMmp2andhUHcxa0tfWF9KcHIzNi13cmV5M2tMR2FkaF9zQm1ySUk4cGhCLWlXRGN5UkVOOG1JLVo3U2RHU00?oc=5",
+   "pub": "Sun, 29 Nov 2026 08:10:02 GMT"
   },
   {
    "title": "黃仁勳將出席國會聽證會川普持續力挺稱「他是個天才」｜20261130 公視午間新聞｜ 公視新聞PNN",
@@ -208,16 +136,16 @@
    "pub": "Mon, 30 Nov 2026 06:07:00 GMT"
   },
   {
-   "title": "川普新關稅暗藏伏筆！鞏固課稅法源、預留加稅空間",
-   "src": "經濟日報",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1LcjczMm9kX1J1aVlxU2wwSmxMZndSVnF5czBXOF9UYXJVa0ZfNTdDb3AzZkdjRk5KUFZTY3dnX25VLWRkcC04MlduZ1NoeTEyRWtYNE9zS2IwUdIBX0FVX3lxTE81WC1wSUJ4RTZOZWJjMzRHWTBNZ2Rub2g3R0NUNG54ZFpwWEpyaE12cERpa0tza2tQTGlFSTU1Y1UxaWl1eFBsU2w3TXFNVERmeV9BeVJldnRnYUlLZGxj?oc=5",
-   "pub": "Thu, 26 Nov 2026 00:33:25 GMT"
+   "title": "川普新關稅政策 5大重點一次看",
+   "src": "自由財經",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RTmNJb2pyQjdjd2dNemw0QlpKYVVSY2Y0VjBrZl9TdVZnZ3pjWHVLd09wOUd4Q05hVFhoNWpOQm9LRm1EU2I5cGxZQ2tiX1FPc1VpSWlZQzZLODU4MkhZ0gFkQVVfeXFMT1FNUEpPaVJjNGFDRGFaNk1NYjRKNGxaNjR3ZnRJaVRkOFNUMXlrT05jTTZSQjVQZUUzZDhwR2ZEMnUyeW03cmd1NmRBQnI1NnFibDhQWkpUQTAwdlByU2Z1Y0luVQ?oc=5",
+   "pub": "Fri, 27 Nov 2026 02:32:42 GMT"
   },
   {
-   "title": "美國301產能過剩調查出爐：台灣關稅上限15%，不疊加最惠國稅率",
-   "src": "遠見雜誌",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBpMUFDMEE1QkF2SmVaT0tTZndENjFETTJEOFpidVhJcDFYcmtJMHU3QWVLcjVkRWlzUi1OaE9qYXVQRFB6TlZiS0F2SWVMUQ?oc=5",
-   "pub": "Thu, 26 Nov 2026 04:33:28 GMT"
+   "title": "全球股市為何無視301關稅 川普關稅將「雷聲大、雨點小」？",
+   "src": "工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zbEpYYmZJVmdIVi1QdTdyMktqTHZ0OGt4VjdwUUNhMHJYc3ZsMHRWVWpRY1FzcmFOV3ctRlBCUGxuV0ctMkxzV1lBbVJJd09NcFhoZ3JpTkRLVUc1TFM4?oc=5",
+   "pub": "Thu, 03 Dec 2026 01:21:00 GMT"
   },
   {
    "title": "路透：川普新關稅施壓各國劍指北京圖重塑全球貿易秩序| 國際",
@@ -226,10 +154,28 @@
    "pub": "Fri, 27 Nov 2026 12:15:00 GMT"
   },
   {
-   "title": "美國關稅貿易再起！301 條款與 232 條款是什麼？對股市的影響？台灣關稅稅率出爐！",
-   "src": "StockFeel 股感",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQM2RYUFRnV25WbGxMMFVTSHF5S2ExVmtyQjNwU01OMzJYTXFQUER1ZTJNZVl5U2tOSG1MLURNRUhpZ1JUZW1MUFpsams2eHFUdlFtRG15RzEzMzlXVlNkTnVjUWVJejNTYjNuY19mcFBOMkVKUVRRb1NyS1Y2WXVaa1duTHYyQXViTGNZZWs5T1FMVVhxZlB0SnJEMlk3eFYzenc1WGtaOUdUdzhIVlNGOV9FdnFlRDZKWnpRR0ZKdkhvSXVPUmI0?oc=5",
-   "pub": "Thu, 26 Nov 2026 08:00:00 GMT"
+   "title": "川普擬向14貿易夥伴開徵新關稅 台灣面臨15%稅率衝擊",
+   "src": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNY0I2MkE1SVhYNlZ1N2trZmc5UUFVQjFIQXZISzVjWXZpeHF6c3dObDl1N0dRdGZ4ZVFMeFNpNktKYUlKaS1QZlFUMjlGanlVNlcyNDE4X2Fpd0xlSE5nWWQ3b3RNWWR5NnVTWjcyTjBDbWxpaTdIbUpic3JwZWdVNVd5VVJEdFBTbHJEUzJzNXJKenB0LUMxalRlMnFUSnN6bHp0OFBzM2tHdTQyYWN3Vjd1Z21PWXNqVHhkZ3JyRENucWZiRk5fbjJqdGMxdWROUUVWenlaV3JPT0lVclZKS2UxWFZuUl9qLXV6OFZNamExVy04U0NPVWV0TUNsMHhiRkx0R09Ec1hxazhKNGpnRjhjaWVPVWtHSjBJNEwwMGZCMWE5VEdlZ1VxMURueDNXRlNqZ2lIWC1CMjE1dW1pUE5hR2dSMkZZcnRORTFRNURrZzVDTkt2NVBVTEV3dFk?oc=5",
+   "pub": "Sat, 28 Nov 2026 16:56:24 GMT"
+  },
+  {
+   "title": "矽谷人形機器人峰會美國製造崛起、中企受衝擊浮現| 科技",
+   "src": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBONHFFN2xjanI2cE53OVktU3dMRXpuc081cTdwNllaZTNQcUktRXNxNW9UTmlnSHRWajFiRWFDUnFqbHM0NVA2WVA4bW9mRkhfREFRNTVoNm1Vd2M3Ync?oc=5",
+   "pub": "Thu, 03 Dec 2026 06:22:00 GMT"
+  },
+  {
+   "title": "川普「產能過剩關稅」恐再遇法律戰！曾扳倒對等關稅的律師事務所準備出手",
+   "src": "鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xN2NmS3JpVVhnem5Cb2cwM3d2UTlwb0NSenRCRk9CYVVQYzdZSjJNR1BlT2RwMVpSSEJNUVpIMGVETGZQYnZIdUJfVQ?oc=5",
+   "pub": "Tue, 01 Dec 2026 00:50:23 GMT"
+  },
+  {
+   "title": "黃仁勳將出席國會聽證會 川普持續力挺稱「他是個天才」",
+   "src": "公視新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fQnhBRWQ2YVhDb2V0NHh1OC1HbG9nbkJQUWsyeDBaaXpXTFByMUpDMTRhMDBPWDlyT09GNFNONnVZZERZTzFabnZRRTFJODA?oc=5",
+   "pub": "Mon, 30 Nov 2026 04:34:40 GMT"
   }
  ]
 }

@@ -1,27 +1,9 @@
 {
- "updated": "2026-12-04T08:16+08:00",
+ "updated": "2026-12-05T07:26+08:00",
  "ff": [
   "thisweek.json"
  ],
  "events": [
-  {
-   "t": "2026-12-02T23:30+08:00",
-   "c": "USD",
-   "i": "Low",
-   "n": "EIA 原油庫存",
-   "en": "Crude Oil Inventories",
-   "f": "1.0M",
-   "p": "1.1M"
-  },
-  {
-   "t": "2026-12-03T17:00+08:00",
-   "c": "EUR",
-   "i": "Medium",
-   "n": "ECB President Lagarde 講話",
-   "en": "ECB President Lagarde Speaks",
-   "f": "",
-   "p": ""
-  },
   {
    "t": "2026-12-03T21:30+08:00",
    "c": "USD",
@@ -106,58 +88,52 @@
  ],
  "news": [
   {
-   "title": "川普政府再出手！美國301關稅出爐，台灣列最低級別、半導體享232配額內0%，14國稅率與台廠曝險總整理｜股市話題",
-   "src": "永豐金證券",
-   "link": "https://news.google.com/rss/articles/CBMi7gNBVV95cUxOZ29XUVJhalJkODdKbU4ta0FBLXg0NUU2SWZrOThpVlRTS2NPUzNWMmxwRzd4OEkwZzE4X2IwVnZkVWpkX282UXcwYW03MkpLd1lSVTNWZllXdXZuQlVXQlNMWm5fcmp3TE1GSWNZU0xjVldsUDkycTlOMEtFV1liZXVPaEhsYThkay1lOVRfc0E0RzNoUzJ3WXRUdGF6QUhoUEsxd1NaRFNKOHdVNGc0R3Z3RDJDdVlqa3NOMGdQaDhGNmRrZGJfQzN4QVd3RWRUZGwxem1SUE1kSk40ODRPUWJLV3hHMHh2YkZvR1ZoRGlyZkxlTDJTZ3E2SmxhcVBrcXZCcjJVazdDbS1idldRNjdQbHhNZDdJaTVNTHlxVWR0SGx4VHNZMlF0YjJzQzk1d1FTaTlZZklSQ2JJWHFPMmwyc1p0cjd3dGpnMzZaVHZLd0c1MGM4dzlIam1Gb2NLNUFCaU1XYTZMNC0zLUFhNDc4dG5SSU41U2lDQXBCbVZ5N2lvZllSSmwwdEtOOVlfNG5CemJGcDhPT2Z5TnVxR1ZzR09RM1hlbUk2cjdyMHFCbmp4dzlFQmxNaVREWE1KT3VQSTNubnZsMTNXd05nR1N6Qzd6cTJPQ3UzNVZnWEtVRVQ0SEdFUVBOeHlKdw?oc=5",
-   "pub": "Mon, 30 Nov 2026 08:00:00 GMT"
-  },
-  {
-   "title": "川普關稅引共和黨內反彈！擬對台灣等14經濟體加徵關稅 國會醞釀反制",
-   "src": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMivANBVV95cUxPR0t2b0huMWpUMW0zMzM3ZDloSURDZGdZbjBVS0U3VnhVMkdydnZEaW4wMUxQU1R6UWpNdGRFczRONXFLNGJNemUwVEpxX3FlTnlpVkZqWWlHM3ZfUXFQcFZFU0FRWEZEZWVTcnN0ZnM1anhVbnBpREtaT284UHZaUUM3a3hLZF9yTWdZRkJuckl1NDhWTURPU1E3bU1mV2FoMzVsNEJTeklhUFRWRzQ4a01hcFBYRFlmRU1yYlhxek5yRklHaTBoT1RjdGVRSWNIZ1BXM05aMVJYWlQtY1BhcE41Y1UzNXN1MWRuYjB4Y2dXMFVqTmNxWU1NRFdweFhBRjUxNFpZb3MxSjYyTHJ3eVptR2doX1dZa0pWN2ZBckx0cXhEa3RlamkwZ0ZMRmlESUxfTFpfbTNiRFpzc3kyaVRMM1JvNHBWUFBRenQ1UXM1T3BfNUU0VFk0aDNyTW9uMlY5OG5xTV9qQ2pkdVdsa0I2d3Q0UHNQNnoxNmFoaW02UlM1ZVJ4ME1YdWtMTnB1akJZTU8xZGxfYlhzdk10R3RZTGZlUXd2T19waGUwNWxxdnlKMGNYTlp2REI?oc=5",
-   "pub": "Fri, 27 Nov 2026 14:20:00 GMT"
-  },
-  {
-   "title": "【MM一週盤前】黃仁勳回歸、關稅再起、PCE 超預期，本週關注美國非農就業！",
-   "src": "MacroMicro",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPcHBneHpSXzA1TU1QUUhoaU1wTzhUcFU2c2J1YjdfSGxHS2lwbkVqRUF5ejBTb0ljTVhnU1M1T3JaMDRoeFdFWWJGVXhDNnR4SFdja1JIOEtrNU4tdkV2VTNXOGtOT3VDUTlLUkx0cl9jSG9Yd1VlaXJkSno4WHRZQktUelN1TkI4SXdKLUtRS1BGdjVCMkhoZXY0QWNXUzhhTG5JaEpWY2hOSUFPUDR3YVRkZVpHblRKMWhpS3h2R3BGUmFtMGphYlFVbFZyQUdiZG5BNWxXeHl3OFh0aW5iazFXaXlSbzlFLUNLdA?oc=5",
-   "pub": "Sun, 29 Nov 2026 11:24:21 GMT"
-  },
-  {
-   "title": "川普關稅戰恐難退場！ING示警美國貿易保護主義難逆轉",
-   "src": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9hS1d0ZE1YSnMxMmp2andhUHcxa0tfWF9KcHIzNi13cmV5M2tMR2FkaF9zQm1ySUk4cGhCLWlXRGN5UkVOOG1JLVo3U2RHU00?oc=5",
-   "pub": "Sun, 29 Nov 2026 08:10:02 GMT"
-  },
-  {
-   "title": "黃仁勳將出席國會聽證會川普持續力挺稱「他是個天才」｜20261130 公視午間新聞｜ 公視新聞PNN",
-   "src": "公視新聞",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE54Zjg0R2xYOHd0dkdZSVUtNTZTZm0wV1d3b3pRemUwa2dlS0JHUGZjYnBUaEluVUZRcUxKSGE2ZnJPNlkwd1U2N1VfYw?oc=5",
-   "pub": "Mon, 30 Nov 2026 06:07:00 GMT"
-  },
-  {
-   "title": "川普新關稅政策 5大重點一次看",
-   "src": "自由財經",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RTmNJb2pyQjdjd2dNemw0QlpKYVVSY2Y0VjBrZl9TdVZnZ3pjWHVLd09wOUd4Q05hVFhoNWpOQm9LRm1EU2I5cGxZQ2tiX1FPc1VpSWlZQzZLODU4MkhZ0gFkQVVfeXFMT1FNUEpPaVJjNGFDRGFaNk1NYjRKNGxaNjR3ZnRJaVRkOFNUMXlrT05jTTZSQjVQZUUzZDhwR2ZEMnUyeW03cmd1NmRBQnI1NnFibDhQWkpUQTAwdlByU2Z1Y0luVQ?oc=5",
-   "pub": "Fri, 27 Nov 2026 02:32:42 GMT"
-  },
-  {
-   "title": "全球股市為何無視301關稅 川普關稅將「雷聲大、雨點小」？",
-   "src": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zbEpYYmZJVmdIVi1QdTdyMktqTHZ0OGt4VjdwUUNhMHJYc3ZsMHRWVWpRY1FzcmFOV3ctRlBCUGxuV0ctMkxzV1lBbVJJd09NcFhoZ3JpTkRLVUc1TFM4?oc=5",
-   "pub": "Thu, 03 Dec 2026 01:21:00 GMT"
-  },
-  {
-   "title": "路透：川普新關稅施壓各國劍指北京圖重塑全球貿易秩序| 國際",
+   "title": "黃仁勳赴美參院聽證會稱輝達晶片隨組裝電腦遭走私| 國際",
    "src": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkODVYcndoVHdlanlPT2JQSkJzMkJ3cUlhNUEtVmp1bFl4VEJ0c0Zhc3Viblo1YmdvT04yQUd0dHVUOThsdzFVdlI3NjRWc2JVdDc5bDBOYmNLcjNVS3Y0?oc=5",
-   "pub": "Fri, 27 Nov 2026 12:15:00 GMT"
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zUGJDcWtGbmFIRzhCOUVpZlNPcDlmZlBZZ1NXN0FZRzV0VGRHRUN3TWZUWkF2YUtnb3FhTU9SQTVYZXN5bFBRMFRxZm1zbmowcl9lWGc2M2FBYXBlQ2tR?oc=5",
+   "pub": "Thu, 03 Dec 2026 15:58:00 GMT"
   },
   {
-   "title": "川普擬向14貿易夥伴開徵新關稅 台灣面臨15%稅率衝擊",
-   "src": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNY0I2MkE1SVhYNlZ1N2trZmc5UUFVQjFIQXZISzVjWXZpeHF6c3dObDl1N0dRdGZ4ZVFMeFNpNktKYUlKaS1QZlFUMjlGanlVNlcyNDE4X2Fpd0xlSE5nWWQ3b3RNWWR5NnVTWjcyTjBDbWxpaTdIbUpic3JwZWdVNVd5VVJEdFBTbHJEUzJzNXJKenB0LUMxalRlMnFUSnN6bHp0OFBzM2tHdTQyYWN3Vjd1Z21PWXNqVHhkZ3JyRENucWZiRk5fbjJqdGMxdWROUUVWenlaV3JPT0lVclZKS2UxWFZuUl9qLXV6OFZNamExVy04U0NPVWV0TUNsMHhiRkx0R09Ec1hxazhKNGpnRjhjaWVPVWtHSjBJNEwwMGZCMWE5VEdlZ1VxMURueDNXRlNqZ2lIWC1CMjE1dW1pUE5hR2dSMkZZcnRORTFRNURrZzVDTkt2NVBVTEV3dFk?oc=5",
-   "pub": "Sat, 28 Nov 2026 16:56:24 GMT"
+   "title": "川普喊話國會快結束聽證會 力挺黃仁勳：沒看到犯罪證據",
+   "src": "鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vX2M2cENKaEhvUm1fSVRPV3h2TFFKVzRXUk04NUpVM21HWTBGZGR5MHJWemw3QXJHVk5RYVRrc0VTSjNIY3ZYbmUtc3kyV3phQVlGR2ZBd2RPSnM?oc=5",
+   "pub": "Fri, 04 Dec 2026 14:41:00 GMT"
+  },
+  {
+   "title": "黃仁勳赴美國會聽證會 坦言相信輝達晶片遭走私運中",
+   "src": "公視新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YQk9saVlzZDhKT215WTFGV3pYemVkVl9ubkcyUXhWUjk5bVZTalJvTHFYNFNjQUxRVGJ4bkFBUVRVX2sxZUJ1TENUdDlLR3M?oc=5",
+   "pub": "Fri, 04 Dec 2026 06:36:22 GMT"
+  },
+  {
+   "title": "美國國會議員如何拷問黃仁勳？",
+   "src": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUcjF6eS1lMG94am1aY0FWR1N2b0EyY3JUQkdtLVBUc3VyVU5lTDZ3NjhnSWZkbHlRd2VCLVJlQmhFaEQwMVZwRE1JX1R4VG54Y3RheU1QU1BUR0YzVVlQbFJvT1VGVzTSAWxBVV95cUxNZ2NaTFR2OWV0WVFPSUJsNmp3TktsVEVFMTVYRmMybU41VWN2V0xvZThJc2xfLUFMbUQ5MWFYTzRVS2sxTHNjSVo0YUNNS1NEZm1xa1FYb1E2WUR2dnRfU0R2VEt4WUxwUkNyUUQ?oc=5",
+   "pub": "Fri, 04 Dec 2026 11:33:31 GMT"
+  },
+  {
+   "title": "黃仁勳赴聽證會輝達走跌！道瓊跌100點 費半大漲3.9%重返萬點",
+   "src": "三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xOEdPSFJpeS14c1Z5NVBZY1VTY19DUFRBQlVJSjJfbEJVeEZ4MHNyWFhOX3FRX1VuWWpWX1d5YTNPczJKbjdhUGdvNA?oc=5",
+   "pub": "Thu, 03 Dec 2026 22:03:05 GMT"
+  },
+  {
+   "title": "曾否認輝達晶片轉運中國 黃仁勳赴公開聽證會前改口「要查清楚」",
+   "src": "鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FQlQ1ZUdOZWpTWWtxbFJHMFFFLTVMbHQxOFN6SzBRQVZ3dndwXzBIRUwxbERKUzZEaU9YRmJZMnAtTkRReV91ODF3RDd4RVE?oc=5",
+   "pub": "Thu, 03 Dec 2026 14:33:24 GMT"
+  },
+  {
+   "title": "「利潤不能凌駕愛國心」：黃仁勳出席參議院聽證會，為何仍未取得美國兩黨信任？",
+   "src": "轉角國際udn Global",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WRU85WXk5Vmg0b1lHOV85MUY4dGdacWVPRjgtUXl0Nk5SaVNmRU5XZ2F3MFNjN1h3SnFXdThNUExIWGJ5OElMdFN1SVdjVUFTYlVVQTlycm5uQjJ0eDZqMkVuWlhJZ9IBa0FVX3lxTE9tVmdtWm50WFQxSWF4WXNyZk8yLVF6LVQ2SFBrdE5Xa3dISFZ3ZlEzOEprRkd0YkFRV2dod2NFZ3dDZ0tDQXRFSEMtUkxRQS1Qd0pNNS1rVDZVTlJhc2o4QWdyZFFyMFYwV2dR?oc=5",
+   "pub": "Fri, 04 Dec 2026 05:07:12 GMT"
+  },
+  {
+   "title": "黃仁勳赴聽證會輝達走跌！道瓊跌100點 費半大漲3.9%重返萬點",
+   "src": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOdURyaWZoQ1loZTFFQjZiLUQ0bVkxZTBVYllIY0dENGJ1UVVueC1vdXpfSHBGblliVm16T0tuZmJzUTQ5aWdCVEUtampWdndheHVIVEpOR2JFb1VvRno5WVFqaUR2Ml9fRHRaNEg3TEJ3U2N0M3JxOElFWU0zS0Y0czRYV2dqMlY2Mkt3dHpTRld6RldzbWRaZWw0UUlFaWpCb2RCZmlCZXNQanBCdFQ5YWxOU3FUTEIxUjZheW5rWlJSemprWF9Jc2xPZjJzWHNWR0RRcUpQQVVtREpUM2RMd0dYT1lEUFFOeGVrdkVyaGNROTdZcUgwTHJ6eVhIZld0NEpVOW9CTVY3dHpTajk3V1N1V0pYdmZNcXgzV3lpTlV6OWRWandnQ3FMUGg2bDVpX19jdnUyQS1acDVscGItMEFEMDJNMUk3R2t1RkhDYnhTdUVmTFZ0X2Q0RkdaeTFQa1VQWExrSlQ5Ti13eUZ2OHNJdw?oc=5",
+   "pub": "Thu, 03 Dec 2026 21:55:00 GMT"
   },
   {
    "title": "矽谷人形機器人峰會美國製造崛起、中企受衝擊浮現| 科技",
@@ -166,16 +142,22 @@
    "pub": "Thu, 03 Dec 2026 06:22:00 GMT"
   },
   {
-   "title": "川普「產能過剩關稅」恐再遇法律戰！曾扳倒對等關稅的律師事務所準備出手",
-   "src": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0xN2NmS3JpVVhnem5Cb2cwM3d2UTlwb0NSenRCRk9CYVVQYzdZSjJNR1BlT2RwMVpSSEJNUVpIMGVETGZQYnZIdUJfVQ?oc=5",
-   "pub": "Tue, 01 Dec 2026 00:50:23 GMT"
+   "title": "川普力挺黃仁勳！稱聽證會沒看到犯罪行為",
+   "src": "Yahoo新聞",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSUNvM2JhbHdiNmtsZ09CbDVCem15M216MlM3Skg4VWkxQklOcExfX3NmUjBXcVFHZ2lCejlTOEFnYjFwbC0wSWRVbVVYTjNNNFZBSW5vMzFaOHpzRDJWMnB6NnpCckwwN1lPTmNTZ2VEa05xdHZMdm9wbWViMlVNM0NyTWxkX09MMjRpa3h4bng4Q3RfZjhHd2poeU1GUHFwS0FDSEtJWUthR1d2bGRKVTZESUkyOUQ0ODB2OFpqcVRUbWVsY2hCa1Qzb3dvNnJJQkRiQ2Y3Vk9uM2FTUHFVaEs3NVJnX3Z2MF9qS2RNaC1OU0pkenNsWS15dWJGS3RleHg0SlZQZDBJZmxBNFF3b3FDMGtoWVR3OGVBQ0gzRVFuSldFYjNXRi1Qbjk?oc=5",
+   "pub": "Fri, 04 Dec 2026 14:52:25 GMT"
   },
   {
-   "title": "黃仁勳將出席國會聽證會 川普持續力挺稱「他是個天才」",
+   "title": "黃仁勳赴美國會聽證會坦言相信輝達晶片遭走私運中｜20261204 公視午間新聞｜ 公視新聞PNN",
    "src": "公視新聞",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fQnhBRWQ2YVhDb2V0NHh1OC1HbG9nbkJQUWsyeDBaaXpXTFByMUpDMTRhMDBPWDlyT09GNFNONnVZZERZTzFabnZRRTFJODA?oc=5",
-   "pub": "Mon, 30 Nov 2026 04:34:40 GMT"
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NMjJvZ3NabC15Njl4Sl84YjBLWUxhOGV2dTZSUFFud2FfM09lY21YX1BSMnRrV0VJQUdGd29Fc2QyRmRKU2k3WF9vQQ?oc=5",
+   "pub": "Fri, 04 Dec 2026 06:49:00 GMT"
+  },
+  {
+   "title": "星國總理痛批川普關稅理由變來變去 矢言不會妥協",
+   "src": "經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42T2RabUtHSVlneFllTnNhb3UtX3JmRDE4N1lzY1czR1NFVUI4ODJ2UlNiQXNrbEhyM1VqM2Z5Nk1TYlcyVzBTeFp0bzFISWVCNTIxV2FjRUQtd9IBX0FVX3lxTE5la2ZZcE50aUNzbWVnSFB4c1JYQzRkcVV5Y1ZpNm1kVzZ6NmZGU0hUdUF2dktDQ29GaUVoNktxZ2tzVVBla25aZnZYTHlpU28tTllMc05KRC15Z0lNUllr?oc=5",
+   "pub": "Mon, 30 Nov 2026 12:08:59 GMT"
   }
  ]
 }

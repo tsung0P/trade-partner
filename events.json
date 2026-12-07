@@ -1,109 +1,322 @@
 {
- "updated": "2026-12-05T07:26+08:00",
+ "updated": "2026-12-08T07:29+08:00",
  "ff": [
   "thisweek.json"
  ],
  "events": [
   {
-   "t": "2026-12-03T21:30+08:00",
+   "t": "2026-12-07T17:15+08:00",
+   "c": "GBP",
+   "i": "Medium",
+   "n": "BOE Gov Bailey 講話",
+   "en": "BOE Gov Bailey Speaks",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-07T21:30+08:00",
+   "c": "EUR",
+   "i": "High",
+   "n": "ECB President-Designate Hernandez de Cos 講話",
+   "en": "ECB President-Designate Hernandez de Cos Speaks",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-08T11:30+08:00",
+   "c": "AUD",
+   "i": "High",
+   "n": "Cash Rate",
+   "en": "Cash Rate",
+   "f": "4.85%",
+   "p": "4.85%"
+  },
+  {
+   "t": "2026-12-08T11:30+08:00",
+   "c": "AUD",
+   "i": "High",
+   "n": "RBA Rate Statement",
+   "en": "RBA Rate Statement",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-08T12:30+08:00",
+   "c": "AUD",
+   "i": "High",
+   "n": "RBA Press Conference",
+   "en": "RBA Press Conference",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-08T15:03+08:00",
+   "c": "EUR",
+   "i": "Holiday",
+   "n": "Italian Bank Holiday",
+   "en": "Italian Bank Holiday",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-09T09:00+08:00",
+   "c": "NZD",
+   "i": "High",
+   "n": "Official Cash Rate",
+   "en": "Official Cash Rate",
+   "f": "3.00%",
+   "p": "2.75%"
+  },
+  {
+   "t": "2026-12-09T09:00+08:00",
+   "c": "NZD",
+   "i": "High",
+   "n": "RBNZ Monetary Policy Statement",
+   "en": "RBNZ Monetary Policy Statement",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-09T09:00+08:00",
+   "c": "NZD",
+   "i": "High",
+   "n": "RBNZ Rate Statement",
+   "en": "RBNZ Rate Statement",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-09T10:00+08:00",
+   "c": "NZD",
+   "i": "High",
+   "n": "RBNZ Press Conference",
+   "en": "RBNZ Press Conference",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-09T17:10+08:00",
+   "c": "EUR",
+   "i": "Medium",
+   "n": "ECB President Lagarde 講話",
+   "en": "ECB President Lagarde Speaks",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-09T22:45+08:00",
+   "c": "CAD",
+   "i": "High",
+   "n": "BOC Rate Statement",
+   "en": "BOC Rate Statement",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-09T22:45+08:00",
+   "c": "CAD",
+   "i": "High",
+   "n": "Overnight Rate",
+   "en": "Overnight Rate",
+   "f": "2.75%",
+   "p": "2.50%"
+  },
+  {
+   "t": "2026-12-09T23:30+08:00",
+   "c": "CAD",
+   "i": "High",
+   "n": "BOC Press Conference",
+   "en": "BOC Press Conference",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-09T23:30+08:00",
+   "c": "USD",
+   "i": "Low",
+   "n": "EIA 原油庫存",
+   "en": "Crude Oil Inventories",
+   "f": "",
+   "p": "3.3M"
+  },
+  {
+   "t": "2026-12-10T03:00+08:00",
+   "c": "USD",
+   "i": "High",
+   "n": "聯邦基金利率（利率決議）",
+   "en": "Federal Funds Rate",
+   "f": "4.25%",
+   "p": "4.00%"
+  },
+  {
+   "t": "2026-12-10T03:00+08:00",
+   "c": "USD",
+   "i": "High",
+   "n": "FOMC 經濟預測摘要",
+   "en": "FOMC Economic Projections",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-10T03:00+08:00",
+   "c": "USD",
+   "i": "High",
+   "n": "FOMC 聲明",
+   "en": "FOMC Statement",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-10T03:30+08:00",
+   "c": "USD",
+   "i": "High",
+   "n": "FOMC 記者會",
+   "en": "FOMC Press Conference",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-10T16:30+08:00",
+   "c": "CHF",
+   "i": "High",
+   "n": "SNB Monetary Policy Assessment",
+   "en": "SNB Monetary Policy Assessment",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-10T16:30+08:00",
+   "c": "CHF",
+   "i": "High",
+   "n": "SNB Policy Rate",
+   "en": "SNB Policy Rate",
+   "f": "0.00%",
+   "p": "0.00%"
+  },
+  {
+   "t": "2026-12-10T17:00+08:00",
+   "c": "CHF",
+   "i": "High",
+   "n": "SNB Press Conference",
+   "en": "SNB Press Conference",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-10T21:30+08:00",
+   "c": "USD",
+   "i": "High",
+   "n": "核心 CPI 月率",
+   "en": "Core CPI m/m",
+   "f": "0.2%",
+   "p": "0.3%"
+  },
+  {
+   "t": "2026-12-10T21:30+08:00",
+   "c": "USD",
+   "i": "High",
+   "n": "核心 CPI 年率",
+   "en": "Core CPI y/y",
+   "f": "2.9%",
+   "p": "2.6%"
+  },
+  {
+   "t": "2026-12-10T21:30+08:00",
+   "c": "USD",
+   "i": "High",
+   "n": "CPI 月率",
+   "en": "CPI m/m",
+   "f": "-0.1%",
+   "p": "0.4%"
+  },
+  {
+   "t": "2026-12-10T21:30+08:00",
+   "c": "USD",
+   "i": "High",
+   "n": "CPI 年率",
+   "en": "CPI y/y",
+   "f": "3.7%",
+   "p": "3.7%"
+  },
+  {
+   "t": "2026-12-10T21:30+08:00",
    "c": "USD",
    "i": "Low",
    "n": "初請失業金人數",
    "en": "Unemployment Claims",
    "f": "192K",
-   "p": "189K"
+   "p": "181K"
   },
   {
-   "t": "2026-12-03T23:00+08:00",
-   "c": "USD",
-   "i": "Medium",
-   "n": "ISM 服務業 PMI",
-   "en": "ISM Services PMI",
-   "f": "54.6",
-   "p": "54.5"
-  },
-  {
-   "t": "2026-12-04T21:30+08:00",
-   "c": "CAD",
+   "t": "2026-12-11T15:00+08:00",
+   "c": "GBP",
    "i": "High",
-   "n": "Employment Change",
-   "en": "Employment Change",
-   "f": "19.2K",
-   "p": "-4.7K"
+   "n": "GDP m/m",
+   "en": "GDP m/m",
+   "f": "0.1%",
+   "p": "0.2%"
   },
   {
-   "t": "2026-12-04T21:30+08:00",
-   "c": "CAD",
-   "i": "High",
-   "n": "失業率",
-   "en": "Unemployment Rate",
-   "f": "6.7%",
-   "p": "6.7%"
-  },
-  {
-   "t": "2026-12-04T21:30+08:00",
+   "t": "2026-12-11T22:40+08:00",
    "c": "USD",
-   "i": "High",
-   "n": "平均時薪月率",
-   "en": "Average Hourly Earnings m/m",
-   "f": "0.3%",
-   "p": "0.4%"
-  },
-  {
-   "t": "2026-12-04T21:30+08:00",
-   "c": "USD",
-   "i": "High",
-   "n": "非農就業人數",
-   "en": "Non-Farm Employment Change",
-   "f": "92K",
-   "p": "165K"
-  },
-  {
-   "t": "2026-12-04T21:30+08:00",
-   "c": "USD",
-   "i": "High",
-   "n": "失業率",
-   "en": "Unemployment Rate",
-   "f": "4.1%",
-   "p": "4.1%"
-  },
-  {
-   "t": "2026-12-04T23:00+08:00",
-   "c": "USD",
-   "i": "Medium",
-   "n": "密大消費者信心初值",
-   "en": "Prelim UoM Consumer Sentiment",
-   "f": "53.4",
-   "p": "51.0"
-  },
-  {
-   "t": "2026-12-04T23:00+08:00",
-   "c": "USD",
-   "i": "Medium",
-   "n": "Prelim UoM Inflation Expectations",
-   "en": "Prelim UoM Inflation Expectations",
+   "i": "Low",
+   "n": "FOMC 委員 Barkin 講話",
+   "en": "FOMC Member Barkin Speaks",
    "f": "",
-   "p": "4.3%"
+   "p": ""
+  },
+  {
+   "t": "2026-12-11T22:40+08:00",
+   "c": "USD",
+   "i": "Low",
+   "n": "FOMC 委員 Goolsbee 講話",
+   "en": "FOMC Member Goolsbee Speaks",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-12T03:00+08:00",
+   "c": "USD",
+   "i": "Medium",
+   "n": "FOMC 委員 Waller 講話",
+   "en": "FOMC Member Waller Speaks",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-12T03:15+08:00",
+   "c": "USD",
+   "i": "Low",
+   "n": "FOMC 委員 Cook 講話",
+   "en": "FOMC Member Cook Speaks",
+   "f": "",
+   "p": ""
   }
  ],
  "news": [
   {
-   "title": "黃仁勳赴美參院聽證會稱輝達晶片隨組裝電腦遭走私| 國際",
+   "title": "不赴美設廠就課重稅！川普喊最高300%關稅 點名中日韓等5國",
+   "src": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQbWJCdUVSSkRsY3AxS21rX3RXaEtYSzlMQks5UHprVUxVQWRKRTN3WldJODNPMnkxdmVSMy11emQwQ3Rxa3BRd2NKTnJLVFEtOHhjQVA0V2kzcTJ0UHI3Vk13dGkxbEpianZRRXZWTUNvZ2hqV2lDVnc5ZDJyc2RrWENOcVpaYThtaGM3VXhhTnNGczF1TWY5ZV8tQTBLU2I1bFlQQ2o2QmM1clFVdXA3SEhwZ2xOcllhY2F3ZmlKeVNhb2IzdWhNWGM5YVdDVWoyNjdNM20yLXZBbE1sZXpoRHhIektkZzNIY0xZVUtyVlZjNDNzMjRkaGJwWFdFdWlFZ2VydmJvbHNramVoSU0tUjUxYlV2ODdzYlJZR2prM0JHOGFtNTVobGw5Um0xeFh6NkIzUUxTQjMxV2JvTU1FZlN1aDUwWWJud3MtOFpxUTNrc1VTOTNyV2ZjR0NhUDdESUFIckl6NjNMVUFMaWpESTdEd184RlF5?oc=5",
+   "pub": "Sun, 06 Dec 2026 00:35:41 GMT"
+  },
+  {
+   "title": "川普再揮關稅大棒 警告未赴美設廠企業恐面臨300%關稅",
    "src": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zUGJDcWtGbmFIRzhCOUVpZlNPcDlmZlBZZ1NXN0FZRzV0VGRHRUN3TWZUWkF2YUtnb3FhTU9SQTVYZXN5bFBRMFRxZm1zbmowcl9lWGc2M2FBYXBlQ2tR?oc=5",
-   "pub": "Thu, 03 Dec 2026 15:58:00 GMT"
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aSW83ZXpJOWc5dWFGYS1kZk03UmplZ05jR3hQVXJCM1dJX1FXdWhWbTdUVzhfSWFZRjNTYzBLdTFGT0p5SEs5SW9lOV9uVWlMWlhYcjNOMlNBMlJFRE1J?oc=5",
+   "pub": "Sat, 05 Dec 2026 18:22:00 GMT"
   },
   {
-   "title": "川普喊話國會快結束聽證會 力挺黃仁勳：沒看到犯罪證據",
-   "src": "鏡週刊Mirror Media",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vX2M2cENKaEhvUm1fSVRPV3h2TFFKVzRXUk04NUpVM21HWTBGZGR5MHJWemw3QXJHVk5RYVRrc0VTSjNIY3ZYbmUtc3kyV3phQVlGR2ZBd2RPSnM?oc=5",
-   "pub": "Fri, 04 Dec 2026 14:41:00 GMT"
+   "title": "美國產能過剩關稅點名東協六國：越南上限最高，稱對美協議「基本談定」",
+   "src": "TNL The News Lens 關鍵評論網",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9objVIalY5MGJOLWtlSG5WcERRVmpZX2Q1X2l0WkRfMlQ1U3Z2VS1RNFNqWnNSd0pIU1JQZFMtWklBTVEwMFdfZDRqbndkSmVzYjNSZw?oc=5",
+   "pub": "Tue, 01 Dec 2026 04:53:00 GMT"
   },
   {
-   "title": "黃仁勳赴美國會聽證會 坦言相信輝達晶片遭走私運中",
-   "src": "公視新聞",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YQk9saVlzZDhKT215WTFGV3pYemVkVl9ubkcyUXhWUjk5bVZTalJvTHFYNFNjQUxRVGJ4bkFBUVRVX2sxZUJ1TENUdDlLR3M?oc=5",
-   "pub": "Fri, 04 Dec 2026 06:36:22 GMT"
+   "title": "川普：未在美設廠 最高300％關稅",
+   "src": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82dWpYOHZ3b3Q4eWFiM29uQjM3bUU4ZmxJUFE1R1NzY0FDTTV0b1pOMy1PdUo3OXV5bHVEX1JPeFdidjdTZXFnN25udHd2N0N00gFWQVVfeXFMTlJjdW4wZDg1MVBDV3JsdFlGSlk3cEhzbEdWWFdjclZOb05qNDJtUVhDLWwya3F6U2tZU0J4S2NHTERzQUZfck95bnNlWHo4YzEzN1JaSEE?oc=5",
+   "pub": "Sun, 06 Dec 2026 16:00:00 GMT"
   },
   {
    "title": "美國國會議員如何拷問黃仁勳？",
@@ -112,52 +325,46 @@
    "pub": "Fri, 04 Dec 2026 11:33:31 GMT"
   },
   {
-   "title": "黃仁勳赴聽證會輝達走跌！道瓊跌100點 費半大漲3.9%重返萬點",
-   "src": "三立新聞",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xOEdPSFJpeS14c1Z5NVBZY1VTY19DUFRBQlVJSjJfbEJVeEZ4MHNyWFhOX3FRX1VuWWpWX1d5YTNPczJKbjdhUGdvNA?oc=5",
-   "pub": "Thu, 03 Dec 2026 22:03:05 GMT"
+   "title": "黃仁勳赴美國會聽證會 坦言相信輝達晶片遭走私運中",
+   "src": "公視新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YQk9saVlzZDhKT215WTFGV3pYemVkVl9ubkcyUXhWUjk5bVZTalJvTHFYNFNjQUxRVGJ4bkFBUVRVX2sxZUJ1TENUdDlLR3M?oc=5",
+   "pub": "Fri, 04 Dec 2026 06:36:22 GMT"
   },
   {
-   "title": "曾否認輝達晶片轉運中國 黃仁勳赴公開聽證會前改口「要查清楚」",
+   "title": "川普：在美國生產 關稅就是零",
+   "src": "短新聞SHOTNEWS",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uMVJlbzBKTWN4d0RKY2c5bEhCTk5yZmcxbUsxOVRfZXl2aWw4S040QXRqMEc0UmNJVWsta0Z0TEJkbERDUWFHaGpjYVNqV0tqOElIdw?oc=5",
+   "pub": "Sat, 05 Dec 2026 07:30:00 GMT"
+  },
+  {
+   "title": "黃仁勳赴美國參議院聽證會、金控法說周、0050換股 本周大事回顧",
    "src": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FQlQ1ZUdOZWpTWWtxbFJHMFFFLTVMbHQxOFN6SzBRQVZ3dndwXzBIRUwxbERKUzZEaU9YRmJZMnAtTkRReV91ODF3RDd4RVE?oc=5",
-   "pub": "Thu, 03 Dec 2026 14:33:24 GMT"
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fd0k4RnpSUEZPTEwyQTl1ZE1MdUlPZVZPYWpfaVBWdTFoM1pDRV85S005MklVU2Y1cDdYV2lKMlBYYmxiODJJbEY0emM1LWc?oc=5",
+   "pub": "Sat, 05 Dec 2026 04:10:03 GMT"
+  },
+  {
+   "title": "疫情、關稅、輝達重挫都打不倒！盤點4大股災逆勢指標案 單月照樣賣破百戶",
+   "src": "自由時報",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE0xdFRCUk5ibkR3UUJpaUphdmxqT3dnMG1XR3RBWThZQ3RuVkVMbGV1aFVoaGYwRW5RY0lpWWtva0FtY1JwaG12elBuckxaYUZi?oc=5",
+   "pub": "Fri, 04 Dec 2026 01:20:00 GMT"
+  },
+  {
+   "title": "川普喊話國會快結束聽證會 力挺黃仁勳：沒看到犯罪證據",
+   "src": "鏡週刊Mirror Media",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vX2M2cENKaEhvUm1fSVRPV3h2TFFKVzRXUk04NUpVM21HWTBGZGR5MHJWemw3QXJHVk5RYVRrc0VTSjNIY3ZYbmUtc3kyV3phQVlGR2ZBd2RPSnM?oc=5",
+   "pub": "Fri, 04 Dec 2026 14:41:00 GMT"
+  },
+  {
+   "title": "黃仁勳聽證會重點整理川普致電內幕、晶片走私疑雲一次看| 國際",
+   "src": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBGVk1pRWJCVUtNX1dOVFlNUjFaV3BYbHN1Q0xPM2hPZi02cV83TkNXSnI0N25rOVA1YTZoMmdjQnB2OFFnN2RSaFlMa0xzSFEwN0JKeVJ6N19sLTRMaW5V?oc=5",
+   "pub": "Fri, 04 Dec 2026 01:54:00 GMT"
   },
   {
    "title": "「利潤不能凌駕愛國心」：黃仁勳出席參議院聽證會，為何仍未取得美國兩黨信任？",
    "src": "轉角國際udn Global",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WRU85WXk5Vmg0b1lHOV85MUY4dGdacWVPRjgtUXl0Nk5SaVNmRU5XZ2F3MFNjN1h3SnFXdThNUExIWGJ5OElMdFN1SVdjVUFTYlVVQTlycm5uQjJ0eDZqMkVuWlhJZ9IBa0FVX3lxTE9tVmdtWm50WFQxSWF4WXNyZk8yLVF6LVQ2SFBrdE5Xa3dISFZ3ZlEzOEprRkd0YkFRV2dod2NFZ3dDZ0tDQXRFSEMtUkxRQS1Qd0pNNS1rVDZVTlJhc2o4QWdyZFFyMFYwV2dR?oc=5",
    "pub": "Fri, 04 Dec 2026 05:07:12 GMT"
-  },
-  {
-   "title": "黃仁勳赴聽證會輝達走跌！道瓊跌100點 費半大漲3.9%重返萬點",
-   "src": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOdURyaWZoQ1loZTFFQjZiLUQ0bVkxZTBVYllIY0dENGJ1UVVueC1vdXpfSHBGblliVm16T0tuZmJzUTQ5aWdCVEUtampWdndheHVIVEpOR2JFb1VvRno5WVFqaUR2Ml9fRHRaNEg3TEJ3U2N0M3JxOElFWU0zS0Y0czRYV2dqMlY2Mkt3dHpTRld6RldzbWRaZWw0UUlFaWpCb2RCZmlCZXNQanBCdFQ5YWxOU3FUTEIxUjZheW5rWlJSemprWF9Jc2xPZjJzWHNWR0RRcUpQQVVtREpUM2RMd0dYT1lEUFFOeGVrdkVyaGNROTdZcUgwTHJ6eVhIZld0NEpVOW9CTVY3dHpTajk3V1N1V0pYdmZNcXgzV3lpTlV6OWRWandnQ3FMUGg2bDVpX19jdnUyQS1acDVscGItMEFEMDJNMUk3R2t1RkhDYnhTdUVmTFZ0X2Q0RkdaeTFQa1VQWExrSlQ5Ti13eUZ2OHNJdw?oc=5",
-   "pub": "Thu, 03 Dec 2026 21:55:00 GMT"
-  },
-  {
-   "title": "矽谷人形機器人峰會美國製造崛起、中企受衝擊浮現| 科技",
-   "src": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBONHFFN2xjanI2cE53OVktU3dMRXpuc081cTdwNllaZTNQcUktRXNxNW9UTmlnSHRWajFiRWFDUnFqbHM0NVA2WVA4bW9mRkhfREFRNTVoNm1Vd2M3Ync?oc=5",
-   "pub": "Thu, 03 Dec 2026 06:22:00 GMT"
-  },
-  {
-   "title": "川普力挺黃仁勳！稱聽證會沒看到犯罪行為",
-   "src": "Yahoo新聞",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPSUNvM2JhbHdiNmtsZ09CbDVCem15M216MlM3Skg4VWkxQklOcExfX3NmUjBXcVFHZ2lCejlTOEFnYjFwbC0wSWRVbVVYTjNNNFZBSW5vMzFaOHpzRDJWMnB6NnpCckwwN1lPTmNTZ2VEa05xdHZMdm9wbWViMlVNM0NyTWxkX09MMjRpa3h4bng4Q3RfZjhHd2poeU1GUHFwS0FDSEtJWUthR1d2bGRKVTZESUkyOUQ0ODB2OFpqcVRUbWVsY2hCa1Qzb3dvNnJJQkRiQ2Y3Vk9uM2FTUHFVaEs3NVJnX3Z2MF9qS2RNaC1OU0pkenNsWS15dWJGS3RleHg0SlZQZDBJZmxBNFF3b3FDMGtoWVR3OGVBQ0gzRVFuSldFYjNXRi1Qbjk?oc=5",
-   "pub": "Fri, 04 Dec 2026 14:52:25 GMT"
-  },
-  {
-   "title": "黃仁勳赴美國會聽證會坦言相信輝達晶片遭走私運中｜20261204 公視午間新聞｜ 公視新聞PNN",
-   "src": "公視新聞",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NMjJvZ3NabC15Njl4Sl84YjBLWUxhOGV2dTZSUFFud2FfM09lY21YX1BSMnRrV0VJQUdGd29Fc2QyRmRKU2k3WF9vQQ?oc=5",
-   "pub": "Fri, 04 Dec 2026 06:49:00 GMT"
-  },
-  {
-   "title": "星國總理痛批川普關稅理由變來變去 矢言不會妥協",
-   "src": "經濟日報",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE42T2RabUtHSVlneFllTnNhb3UtX3JmRDE4N1lzY1czR1NFVUI4ODJ2UlNiQXNrbEhyM1VqM2Z5Nk1TYlcyVzBTeFp0bzFISWVCNTIxV2FjRUQtd9IBX0FVX3lxTE5la2ZZcE50aUNzbWVnSFB4c1JYQzRkcVV5Y1ZpNm1kVzZ6NmZGU0hUdUF2dktDQ29GaUVoNktxZ2tzVVBla25aZnZYTHlpU28tTllMc05KRC15Z0lNUllr?oc=5",
-   "pub": "Mon, 30 Nov 2026 12:08:59 GMT"
   }
  ]
 }

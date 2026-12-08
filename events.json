@@ -1,18 +1,9 @@
 {
- "updated": "2026-12-08T07:29+08:00",
+ "updated": "2026-12-09T07:29+08:00",
  "ff": [
   "thisweek.json"
  ],
  "events": [
-  {
-   "t": "2026-12-07T17:15+08:00",
-   "c": "GBP",
-   "i": "Medium",
-   "n": "BOE Gov Bailey 講話",
-   "en": "BOE Gov Bailey Speaks",
-   "f": "",
-   "p": ""
-  },
   {
    "t": "2026-12-07T21:30+08:00",
    "c": "EUR",
@@ -55,6 +46,15 @@
    "i": "Holiday",
    "n": "Italian Bank Holiday",
    "en": "Italian Bank Holiday",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-08T22:30+08:00",
+   "c": "USD",
+   "i": "Medium",
+   "n": "Treasury Sec Bessent 講話",
+   "en": "Treasury Sec Bessent Speaks",
    "f": "",
    "p": ""
   },
@@ -136,7 +136,7 @@
    "i": "Low",
    "n": "EIA 原油庫存",
    "en": "Crude Oil Inventories",
-   "f": "",
+   "f": "1.5M",
    "p": "3.3M"
   },
   {
@@ -295,52 +295,10 @@
  ],
  "news": [
   {
-   "title": "不赴美設廠就課重稅！川普喊最高300%關稅 點名中日韓等5國",
-   "src": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQbWJCdUVSSkRsY3AxS21rX3RXaEtYSzlMQks5UHprVUxVQWRKRTN3WldJODNPMnkxdmVSMy11emQwQ3Rxa3BRd2NKTnJLVFEtOHhjQVA0V2kzcTJ0UHI3Vk13dGkxbEpianZRRXZWTUNvZ2hqV2lDVnc5ZDJyc2RrWENOcVpaYThtaGM3VXhhTnNGczF1TWY5ZV8tQTBLU2I1bFlQQ2o2QmM1clFVdXA3SEhwZ2xOcllhY2F3ZmlKeVNhb2IzdWhNWGM5YVdDVWoyNjdNM20yLXZBbE1sZXpoRHhIektkZzNIY0xZVUtyVlZjNDNzMjRkaGJwWFdFdWlFZ2VydmJvbHNramVoSU0tUjUxYlV2ODdzYlJZR2prM0JHOGFtNTVobGw5Um0xeFh6NkIzUUxTQjMxV2JvTU1FZlN1aDUwWWJud3MtOFpxUTNrc1VTOTNyV2ZjR0NhUDdESUFIckl6NjNMVUFMaWpESTdEd184RlF5?oc=5",
-   "pub": "Sun, 06 Dec 2026 00:35:41 GMT"
-  },
-  {
    "title": "川普再揮關稅大棒 警告未赴美設廠企業恐面臨300%關稅",
    "src": "中央社 CNA",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aSW83ZXpJOWc5dWFGYS1kZk03UmplZ05jR3hQVXJCM1dJX1FXdWhWbTdUVzhfSWFZRjNTYzBLdTFGT0p5SEs5SW9lOV9uVWlMWlhYcjNOMlNBMlJFRE1J?oc=5",
    "pub": "Sat, 05 Dec 2026 18:22:00 GMT"
-  },
-  {
-   "title": "美國產能過剩關稅點名東協六國：越南上限最高，稱對美協議「基本談定」",
-   "src": "TNL The News Lens 關鍵評論網",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9objVIalY5MGJOLWtlSG5WcERRVmpZX2Q1X2l0WkRfMlQ1U3Z2VS1RNFNqWnNSd0pIU1JQZFMtWklBTVEwMFdfZDRqbndkSmVzYjNSZw?oc=5",
-   "pub": "Tue, 01 Dec 2026 04:53:00 GMT"
-  },
-  {
-   "title": "川普：未在美設廠 最高300％關稅",
-   "src": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82dWpYOHZ3b3Q4eWFiM29uQjM3bUU4ZmxJUFE1R1NzY0FDTTV0b1pOMy1PdUo3OXV5bHVEX1JPeFdidjdTZXFnN25udHd2N0N00gFWQVVfeXFMTlJjdW4wZDg1MVBDV3JsdFlGSlk3cEhzbEdWWFdjclZOb05qNDJtUVhDLWwya3F6U2tZU0J4S2NHTERzQUZfck95bnNlWHo4YzEzN1JaSEE?oc=5",
-   "pub": "Sun, 06 Dec 2026 16:00:00 GMT"
-  },
-  {
-   "title": "美國國會議員如何拷問黃仁勳？",
-   "src": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUcjF6eS1lMG94am1aY0FWR1N2b0EyY3JUQkdtLVBUc3VyVU5lTDZ3NjhnSWZkbHlRd2VCLVJlQmhFaEQwMVZwRE1JX1R4VG54Y3RheU1QU1BUR0YzVVlQbFJvT1VGVzTSAWxBVV95cUxNZ2NaTFR2OWV0WVFPSUJsNmp3TktsVEVFMTVYRmMybU41VWN2V0xvZThJc2xfLUFMbUQ5MWFYTzRVS2sxTHNjSVo0YUNNS1NEZm1xa1FYb1E2WUR2dnRfU0R2VEt4WUxwUkNyUUQ?oc=5",
-   "pub": "Fri, 04 Dec 2026 11:33:31 GMT"
-  },
-  {
-   "title": "黃仁勳赴美國會聽證會 坦言相信輝達晶片遭走私運中",
-   "src": "公視新聞",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YQk9saVlzZDhKT215WTFGV3pYemVkVl9ubkcyUXhWUjk5bVZTalJvTHFYNFNjQUxRVGJ4bkFBUVRVX2sxZUJ1TENUdDlLR3M?oc=5",
-   "pub": "Fri, 04 Dec 2026 06:36:22 GMT"
-  },
-  {
-   "title": "川普：在美國生產 關稅就是零",
-   "src": "短新聞SHOTNEWS",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uMVJlbzBKTWN4d0RKY2c5bEhCTk5yZmcxbUsxOVRfZXl2aWw4S040QXRqMEc0UmNJVWsta0Z0TEJkbERDUWFHaGpjYVNqV0tqOElIdw?oc=5",
-   "pub": "Sat, 05 Dec 2026 07:30:00 GMT"
-  },
-  {
-   "title": "黃仁勳赴美國參議院聽證會、金控法說周、0050換股 本周大事回顧",
-   "src": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fd0k4RnpSUEZPTEwyQTl1ZE1MdUlPZVZPYWpfaVBWdTFoM1pDRV85S005MklVU2Y1cDdYV2lKMlBYYmxiODJJbEY0emM1LWc?oc=5",
-   "pub": "Sat, 05 Dec 2026 04:10:03 GMT"
   },
   {
    "title": "疫情、關稅、輝達重挫都打不倒！盤點4大股災逆勢指標案 單月照樣賣破百戶",
@@ -349,10 +307,52 @@
    "pub": "Fri, 04 Dec 2026 01:20:00 GMT"
   },
   {
+   "title": "「利潤不能凌駕愛國心」：黃仁勳出席參議院聽證會，為何仍未取得美國兩黨信任？",
+   "src": "轉角國際udn Global",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WRU85WXk5Vmg0b1lHOV85MUY4dGdacWVPRjgtUXl0Nk5SaVNmRU5XZ2F3MFNjN1h3SnFXdThNUExIWGJ5OElMdFN1SVdjVUFTYlVVQTlycm5uQjJ0eDZqMkVuWlhJZ9IBa0FVX3lxTE9tVmdtWm50WFQxSWF4WXNyZk8yLVF6LVQ2SFBrdE5Xa3dISFZ3ZlEzOEprRkd0YkFRV2dod2NFZ3dDZ0tDQXRFSEMtUkxRQS1Qd0pNNS1rVDZVTlJhc2o4QWdyZFFyMFYwV2dR?oc=5",
+   "pub": "Fri, 04 Dec 2026 05:07:12 GMT"
+  },
+  {
    "title": "川普喊話國會快結束聽證會 力挺黃仁勳：沒看到犯罪證據",
    "src": "鏡週刊Mirror Media",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vX2M2cENKaEhvUm1fSVRPV3h2TFFKVzRXUk04NUpVM21HWTBGZGR5MHJWemw3QXJHVk5RYVRrc0VTSjNIY3ZYbmUtc3kyV3phQVlGR2ZBd2RPSnM?oc=5",
    "pub": "Fri, 04 Dec 2026 14:41:00 GMT"
+  },
+  {
+   "title": "黃仁勳赴美國會聽證會 坦言相信輝達晶片遭走私運中",
+   "src": "公視新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1YQk9saVlzZDhKT215WTFGV3pYemVkVl9ubkcyUXhWUjk5bVZTalJvTHFYNFNjQUxRVGJ4bkFBUVRVX2sxZUJ1TENUdDlLR3M?oc=5",
+   "pub": "Fri, 04 Dec 2026 06:36:22 GMT"
+  },
+  {
+   "title": "國會聽證會淪政治審判？美國律師剖析參議員華倫質詢黃仁勳三大法律爭議",
+   "src": "TechNews 科技新報",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQW1URm1QVmRrQmtfUXlXNlBmaFFMODl1NGVwdEswbmF3N2xvdFNvR25NTFdNRVJDWWd5VjJ3YVZ5akJFQkNCMVJUSjJQdFRUSFdhTmQzbG5zM0h4SzJLeGhETzJEdGxzTzVJYVhXT3dHYkM3MzFkSS13UXNyZ0N6a0xYS0lvVklIQndyWWg2NTl0UQ?oc=5",
+   "pub": "Mon, 07 Dec 2026 08:07:33 GMT"
+  },
+  {
+   "title": "輝達推太空AI運算系統 黃仁勳赴美參議院聽證會遭質疑",
+   "src": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNWVJrQWhjOXdnREZTZWY3WGpDTUhFUFdKeTZtLVN3MXdURVBlLWdzVHZXRERocnRicjZUamRFUXIzU1lsVndLNmVoTWE1eVRIV0lUTGxtaVJfdTl2RFA3Z0ZEQU5vUnVwMnZ1TXlhSmVOejZtQ3ZialJqUHNacm5zZVBnVTFsQlFmNm5iSzVOWnlseW9WeWpUU2pyelBpVG9zX0VOcGVIUUFYZnZwTVZnSHpzVlVpZnk0Vk1lUElGT3oydGNrZWdaYXF4UXJpVUE2VXcwV1ZLN0lMNGlpWjZLLVV4R1MwazFvTURfWExTUGQ4S1RwanFHYWJEc1M2Zkl3MGVBS3dtSE9RNWx6OS1BXzZoR3h5Z0tVVTlvOTg1X2Z3VklWTXdWTkNONGJNQXFCYjdSMXFqR0d5RDJkbHJCRENvZEkwNWQ5cFZpTjVmX3lnaHo1YjdoNDlUUG4wUWpDSnhabjFHbnFraUg0TVNrQ2o3UQ?oc=5",
+   "pub": "Sat, 05 Dec 2026 06:25:45 GMT"
+  },
+  {
+   "title": "被川普放生了？黃仁勳聽證會表現惹議「司法介入、財報難產」 市場瘋押這時間前走人- 國際",
+   "src": "旺得富理財網",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE83WTlfTUdDUnVvX25iTVBCbmg4V3UteDdZSUU4R0ZjVC1qUEhmQ2NPMzJoUlhCSkFWMkJkcktKajFMYmdneXNMWWpPc3lhQ0tFcWtaeFJ4b3lFblJCZkhCbHRURk1uazEtZlE?oc=5",
+   "pub": "Sun, 06 Dec 2026 02:20:39 GMT"
+  },
+  {
+   "title": "美國國會議員如何拷問黃仁勳？",
+   "src": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBUcjF6eS1lMG94am1aY0FWR1N2b0EyY3JUQkdtLVBUc3VyVU5lTDZ3NjhnSWZkbHlRd2VCLVJlQmhFaEQwMVZwRE1JX1R4VG54Y3RheU1QU1BUR0YzVVlQbFJvT1VGVzTSAWxBVV95cUxNZ2NaTFR2OWV0WVFPSUJsNmp3TktsVEVFMTVYRmMybU41VWN2V0xvZThJc2xfLUFMbUQ5MWFYTzRVS2sxTHNjSVo0YUNNS1NEZm1xa1FYb1E2WUR2dnRfU0R2VEt4WUxwUkNyUUQ?oc=5",
+   "pub": "Fri, 04 Dec 2026 11:33:31 GMT"
+  },
+  {
+   "title": "黃仁勳赴美國參議院聽證會、金控法說周、0050換股 本周大事回顧",
+   "src": "鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9fd0k4RnpSUEZPTEwyQTl1ZE1MdUlPZVZPYWpfaVBWdTFoM1pDRV85S005MklVU2Y1cDdYV2lKMlBYYmxiODJJbEY0emM1LWc?oc=5",
+   "pub": "Sat, 05 Dec 2026 04:10:03 GMT"
   },
   {
    "title": "黃仁勳聽證會重點整理川普致電內幕、晶片走私疑雲一次看| 國際",
@@ -361,10 +361,10 @@
    "pub": "Fri, 04 Dec 2026 01:54:00 GMT"
   },
   {
-   "title": "「利潤不能凌駕愛國心」：黃仁勳出席參議院聽證會，為何仍未取得美國兩黨信任？",
-   "src": "轉角國際udn Global",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WRU85WXk5Vmg0b1lHOV85MUY4dGdacWVPRjgtUXl0Nk5SaVNmRU5XZ2F3MFNjN1h3SnFXdThNUExIWGJ5OElMdFN1SVdjVUFTYlVVQTlycm5uQjJ0eDZqMkVuWlhJZ9IBa0FVX3lxTE9tVmdtWm50WFQxSWF4WXNyZk8yLVF6LVQ2SFBrdE5Xa3dISFZ3ZlEzOEprRkd0YkFRV2dod2NFZ3dDZ0tDQXRFSEMtUkxRQS1Qd0pNNS1rVDZVTlJhc2o4QWdyZFFyMFYwV2dR?oc=5",
-   "pub": "Fri, 04 Dec 2026 05:07:12 GMT"
+   "title": "川普：未在美設廠 最高300％關稅",
+   "src": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE82dWpYOHZ3b3Q4eWFiM29uQjM3bUU4ZmxJUFE1R1NzY0FDTTV0b1pOMy1PdUo3OXV5bHVEX1JPeFdidjdTZXFnN25udHd2N0N00gFWQVVfeXFMTlJjdW4wZDg1MVBDV3JsdFlGSlk3cEhzbEdWWFdjclZOb05qNDJtUVhDLWwya3F6U2tZU0J4S2NHTERzQUZfck95bnNlWHo4YzEzN1JaSEE?oc=5",
+   "pub": "Sun, 06 Dec 2026 16:00:00 GMT"
   }
  ]
 }

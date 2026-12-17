@@ -1,126 +1,9 @@
 {
- "updated": "2026-12-17T06:59+08:00",
+ "updated": "2026-12-18T06:58+08:00",
  "ff": [
   "thisweek.json"
  ],
  "events": [
-  {
-   "t": "2026-12-15T20:00+08:00",
-   "c": "USD",
-   "i": "Low",
-   "n": "FOMC 委員 Bowman 講話",
-   "en": "FOMC Member Bowman Speaks",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-15T21:30+08:00",
-   "c": "USD",
-   "i": "High",
-   "n": "核心 PPI 月率",
-   "en": "Core PPI m/m",
-   "f": "0.2%",
-   "p": "0.3%"
-  },
-  {
-   "t": "2026-12-15T21:30+08:00",
-   "c": "USD",
-   "i": "High",
-   "n": "PPI 月率",
-   "en": "PPI m/m",
-   "f": "-0.1%",
-   "p": "0.3%"
-  },
-  {
-   "t": "2026-12-15T23:00+08:00",
-   "c": "USD",
-   "i": "Low",
-   "n": "FOMC 委員 Bowman 講話",
-   "en": "FOMC Member Bowman Speaks",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-16T02:15+08:00",
-   "c": "USD",
-   "i": "Low",
-   "n": "FOMC 委員 Williams 講話",
-   "en": "FOMC Member Williams Speaks",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-16T03:20+08:00",
-   "c": "CAD",
-   "i": "Medium",
-   "n": "BOC Gov Macklem 講話",
-   "en": "BOC Gov Macklem Speaks",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-16T15:00+08:00",
-   "c": "GBP",
-   "i": "High",
-   "n": "CPI 年率",
-   "en": "CPI y/y",
-   "f": "3.7%",
-   "p": "3.6%"
-  },
-  {
-   "t": "2026-12-16T16:15+08:00",
-   "c": "EUR",
-   "i": "Medium",
-   "n": "French Flash Manufacturing PMI",
-   "en": "French Flash Manufacturing PMI",
-   "f": "47.9",
-   "p": "47.9"
-  },
-  {
-   "t": "2026-12-16T16:15+08:00",
-   "c": "EUR",
-   "i": "Medium",
-   "n": "French Flash Services PMI",
-   "en": "French Flash Services PMI",
-   "f": "48.1",
-   "p": "46.6"
-  },
-  {
-   "t": "2026-12-16T16:30+08:00",
-   "c": "EUR",
-   "i": "Medium",
-   "n": "German Flash Manufacturing PMI",
-   "en": "German Flash Manufacturing PMI",
-   "f": "54.8",
-   "p": "55.0"
-  },
-  {
-   "t": "2026-12-16T16:30+08:00",
-   "c": "EUR",
-   "i": "Medium",
-   "n": "German Flash Services PMI",
-   "en": "German Flash Services PMI",
-   "f": "54.6",
-   "p": "54.0"
-  },
-  {
-   "t": "2026-12-16T17:30+08:00",
-   "c": "GBP",
-   "i": "Medium",
-   "n": "製造業 PMI 初值",
-   "en": "Flash Manufacturing PMI",
-   "f": "52.9",
-   "p": "52.7"
-  },
-  {
-   "t": "2026-12-16T17:30+08:00",
-   "c": "GBP",
-   "i": "Medium",
-   "n": "服務業 PMI 初值",
-   "en": "Flash Services PMI",
-   "f": "53.0",
-   "p": "52.0"
-  },
   {
    "t": "2026-12-16T21:30+08:00",
    "c": "USD",
@@ -349,16 +232,16 @@
    "pub": "Mon, 14 Dec 2026 08:21:00 GMT"
   },
   {
-   "title": "G20首日交鋒 川普宣揚關稅、讚台積",
-   "src": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1QODJIWm9XVTdqeDFSQkdUZFZNRWttUlJ3NU1pWGpBUV8wRTUySHcyVjFDRWJPRmNucEVOTTMtNmRhQnU0NjdfLWZHWWZsUHVE0gFWQVVfeXFMUDFnWHNkZnNqazBpRnF2ZU5aQ0pzdXFWTlFlYXI5dnExdzRlWWVJVmRJMWtzZUoxd0UwMm0wZUNpQkhhNXBCZ3E4M0ZmQ3R0UkIxYktWOUE?oc=5",
-   "pub": "Tue, 15 Dec 2026 16:00:00 GMT"
+   "title": "G20峰會的五大要點：川普習近平「形影相伴」 - 紐約時報中文網",
+   "src": "纽约时报中文网",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xbEZTckRQM1ZRNlVzWGhEN2xKN19LNE5ucEs4QXRKblRhUzVOSFhYclY0MUV6THRod0k2NlR5T21iWXY1WmtvV2tsX1RJaHVQSmwyWUlTVGZSSXgxdkkwTGJBRm0xVm5GV05PVm9SRDhneC00dXUzb04xdw?oc=5",
+   "pub": "Wed, 16 Dec 2026 06:35:12 GMT"
   },
   {
-   "title": "墨西哥總統稱暫不與美國達成關稅協議",
-   "src": "RFI",
-   "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNaWlVWW9vMVIzeWRPX0N6WVV4UEJlZUNMeURhSGpiaWRsS2pjb1YwUE02SGxiZmd3dzVNLW1QeVh4OWpYSDA2RlEyRnducFhaYXJiVF9iMmk5ZEN0enlaOHJWa1BNY3l3aWxocjlXSFhnY0N2WFNBVUhLTW1Qd3ZYTVJqOC1xUWxFanR6Qmo2aGEyODUwTkRkR1lnX1NvNVJmcE5UYUN3cnV2MDY1X1Z5aWd4SElFdmFpQW1UTmppSXR3aFhRNWxKOVJxOWFwaGJZa0xJVVNXcV8xSkVhOHFLUm5seEt3WkRWU3FraG5XZHpLNWREckxJRnFjaTBNS1JqYVk4aTlLR2MyZ1ZTQUU0ZzVaV2VHWmVxZjFNaDNxZllTaG16QWc3T0xOTQ?oc=5",
-   "pub": "Mon, 14 Dec 2026 18:34:38 GMT"
+   "title": "盧特尼克出席聽證會：輝達未直供 Megaspeed",
+   "src": "經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WM3pWNUduVkpPRkE5UHpjOEFwUTZUWldXVkdtWngzd1REVS1CRGpCc0U1Z2l6ZENjTXlpdEFKTFU0anoxb1NITGEzdVRyVGdBekg3djBvR2gzUdIBX0FVX3lxTFBHOEFIVUFfcGExenNJcFBPYVhkRHREbnBKbkp6ZzZJS0lJS0dYamhRaDRCdXF2THlzU1hOVm45ZzNuVnEwckhwSm1xS3o0X25xOW5jZU1SMS1zNV9VRWx3?oc=5",
+   "pub": "Thu, 17 Dec 2026 19:35:54 GMT"
   },
   {
    "title": "G20峰會》川普致詞宣揚關稅政績 點名台積電讚魏哲家「了不起的人物」",
@@ -367,10 +250,10 @@
    "pub": "Tue, 15 Dec 2026 04:10:00 GMT"
   },
   {
-   "title": "台積電又被點名！川普G20峰會力挺關稅 大讚魏哲家是「了不起人物」",
-   "src": "自由財經",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0X3hQeGtWeUFlQ0FHdWducVlDNGF5dmxockVtZ2szSzI1dUd4elhSQ0FCTTNZNzlqMGc4aWZmN0xKRGdLb0RZaV9vMjlYTzEtV3pYclNzako4SFJmeWlz0gFkQVVfeXFMTnY1QUZJYWN0ZDhrNVczM2JJdWlFS1FSVkQzM215c2NqckJZX0NFekVCcllwTm5IRHpYSE0zOFFBbWU4WnRvbjgxcmd4VzBQdFp3Qks1N3dZbVlGdEt1WUNqLTN2Rw?oc=5",
-   "pub": "Tue, 15 Dec 2026 00:10:53 GMT"
+   "title": "川普G20演說捍衛關稅政策 點名台積電盛讚魏哲家 | 國際",
+   "src": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lT2FfSDB4d2NQVnRnaWk5YkF3SnJZd0lkLUNVUC1FYlZ2bnFvYUhITFZ3akdRSVZoaTk0RU0xWnpRZXpnYVpEMTZzV3k4R3h4V095dUNCcFF2elFDdHlJ?oc=5",
+   "pub": "Mon, 14 Dec 2026 21:28:00 GMT"
   },
   {
    "title": "美國總統川普在佛州G20峰會演說大力捍衛關稅政策，點名台積電亞利桑那州廠是美國史上最大製造業投資，並盛讚董事長魏哲家「非常傑出」；他強調在美設廠就免關稅，否則將面臨懲罰。\n\n緊接著發言的中國國家主席習近平則反駁，保護主義保護不出新產業與競爭力；此外，美中關稅休戰協議明年1月到期，川習兩人將於當地時間15日晚間舉行雙邊晚宴。",
@@ -379,28 +262,28 @@
    "pub": "Tue, 15 Dec 2026 04:20:37 GMT"
   },
   {
-   "title": "G20峰會邁阿密登場 川普俱樂部迎各國",
-   "src": "三立新聞",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FWFBqdmFldll2d1B6bkQzNHVWZFp5VEJFWTRUOV9PVUl0OUswM3BOZmt4WmtrX1NfRU1tcTBKNWFReVV1dTlyVkpPTjRrQQ?oc=5",
-   "pub": "Tue, 15 Dec 2026 00:21:04 GMT"
+   "title": "貿易順差破兆：川普關稅為何打不痛中國？習近平「這戰略」布局全球經濟",
+   "src": "遠見雜誌",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKbzRJUEdXc0pGLUFReFhKUzBERkxPUVYwRU00Y3VaTzFyZkNsWFVwRG11YUJYd3VZOUVzdm1tVlNhWFBWM3JDazk4OEpaQQ?oc=5",
+   "pub": "Fri, 11 Dec 2026 08:00:00 GMT"
   },
   {
-   "title": "G20 峰會川普盛讚台積電赴美設廠，習近平批保護主義，黃仁勳傳缺席晚宴",
-   "src": "口袋證券",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5PT1RsWmRONXBhRHZUNjI0Mzk5aWRXLXY0cFBaM1d4MlJjbHpvQXh2aFM5VHJjblVjbFRTUFhiRTg2WGVBSHUyT19qaG5QenI4NFVBcUZuLUtTQWVERVU0MGlMbFY2UQ?oc=5",
-   "pub": "Tue, 15 Dec 2026 04:17:41 GMT"
+   "title": "G20變川普期末考！關稅將復活、輝達縮手，台灣3大考題解析",
+   "src": "商業周刊",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZVy1NSWRNY0k1RXhNR3JTMHZKbjF0MFA5THVGUDltMTR3MDczdDAtY3ZSMlg1NzRQSmR2V0pLWmwzaVpGN2VwSVdiLWZJUVp4dlloRE1lX3BTU1lMdDBySzdMcXQ0aUlNSllJZw?oc=5",
+   "pub": "Wed, 16 Dec 2026 11:05:01 GMT"
   },
   {
-   "title": "川普G20演說捍衛關稅政策 點名台積電盛讚魏哲家 | 國際",
-   "src": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lT2FfSDB4d2NQVnRnaWk5YkF3SnJZd0lkLUNVUC1FYlZ2bnFvYUhITFZ3akdRSVZoaTk0RU0xWnpRZXpnYVpEMTZzV3k4R3h4V095dUNCcFF2elFDdHlJ?oc=5",
-   "pub": "Mon, 14 Dec 2026 21:28:00 GMT"
+   "title": "取消美製品關稅、採購波音飛機 美國越南貿易協定重點一次看",
+   "src": "公視新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hS2wzMHBfMWkzYWtZUHRrX0xJX1F4QU9mbVQ2SHJ2WUxWRk9yZmdmSmRaekRzeUtOakU0ekhYVEhEMWl6dHRuemh6T1l2bk0?oc=5",
+   "pub": "Tue, 15 Dec 2026 08:27:14 GMT"
   },
   {
-   "title": "G20峰會的五大要點：川普習近平「形影相伴」 - 紐約時報中文網",
-   "src": "纽约时报中文网",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xbEZTckRQM1ZRNlVzWGhEN2xKN19LNE5ucEs4QXRKblRhUzVOSFhYclY0MUV6THRod0k2NlR5T21iWXY1WmtvV2tsX1RJaHVQSmwyWUlTVGZSSXgxdkkwTGJBRm0xVm5GV05PVm9SRDhneC00dXUzb04xdw?oc=5",
-   "pub": "Wed, 16 Dec 2026 06:35:12 GMT"
+   "title": "川普G20峰會再掀關稅大戲！印度、越南有望與美國簽署貿易協議 關稅稅率曝光",
+   "src": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNTmRXOFlvN0FwTDMwTVNTRXpkdnNrNzRSdk9ZNTJlQlJiZ3ktbGxvd24xTVBWNldWdWJkVVJxVk42Q0ZlNm83MVhRQmpGQzFsQXZ6ZDN5aEJickkwWTZIQ3BGMi1FcE5MYzJCM3g0TzNyZjJfZU1VLXlud2hKb0NZdUtLc1NFbUZxelh5MllGX3h3cDBfa0NxZHB0cjhrSEpRbVYwR2R0UzV2VlQwNTBPSVdHTnZnbUVOUnhkZy1pRlk2Z3FxR0dzam9rTi1zZERJZ1NFT1hlSnVZRjk1bURJeE5MVl9ENEg4c1ZQbFRkT2hYQTdSb1VDREVqY2lfREJMTnJMZDJhek1SYm9ydjVtLUpfNFItWjJ2RElTekh6VG4zcDQ3OUZXM01QYUw5Q3VwMi1BbV9GcXJsTEw3dG4zd1lUYm9RSkxXY1ZGY0tQS0NPdDRackF0bFFLQjFHamZtTWNYeVh4ek42ZU44X19KQzlrbnlSTjJLRnBpOXAwQUlWZHNlWlJ5QTl5U04zSGZrdF9DMVFKUlh6RnFsbFFXSExYMkY4ZjRuR1dNeUZicDVud0pPZzlEQmpJNHRRNy1pOUFwOUJZdmF3Q1VLS0hYNnVDbEVCVFU?oc=5",
+   "pub": "Sun, 13 Dec 2026 13:16:00 GMT"
   }
  ]
 }

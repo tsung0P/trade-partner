@@ -1,72 +1,9 @@
 {
- "updated": "2026-12-18T06:58+08:00",
+ "updated": "2026-12-19T06:59+08:00",
  "ff": [
   "thisweek.json"
  ],
  "events": [
-  {
-   "t": "2026-12-16T21:30+08:00",
-   "c": "USD",
-   "i": "High",
-   "n": "核心零售銷售月率",
-   "en": "Core Retail Sales m/m",
-   "f": "-0.1%",
-   "p": "0.6%"
-  },
-  {
-   "t": "2026-12-16T21:30+08:00",
-   "c": "USD",
-   "i": "High",
-   "n": "零售銷售月率",
-   "en": "Retail Sales m/m",
-   "f": "0.0%",
-   "p": "0.2%"
-  },
-  {
-   "t": "2026-12-16T22:00+08:00",
-   "c": "USD",
-   "i": "Low",
-   "n": "FOMC 委員 Bowman 講話",
-   "en": "FOMC Member Bowman Speaks",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-16T23:30+08:00",
-   "c": "USD",
-   "i": "Low",
-   "n": "EIA 原油庫存",
-   "en": "Crude Oil Inventories",
-   "f": "2.1M",
-   "p": "2.4M"
-  },
-  {
-   "t": "2026-12-17T05:45+08:00",
-   "c": "NZD",
-   "i": "High",
-   "n": "GDP q/q",
-   "en": "GDP q/q",
-   "f": "0.5%",
-   "p": "0.2%"
-  },
-  {
-   "t": "2026-12-17T08:30+08:00",
-   "c": "AUD",
-   "i": "High",
-   "n": "Employment Change",
-   "en": "Employment Change",
-   "f": "21.5K",
-   "p": "-43.5K"
-  },
-  {
-   "t": "2026-12-17T08:30+08:00",
-   "c": "AUD",
-   "i": "High",
-   "n": "失業率",
-   "en": "Unemployment Rate",
-   "f": "4.9%",
-   "p": "4.9%"
-  },
   {
    "t": "2026-12-17T19:15+08:00",
    "c": "EUR",
@@ -149,7 +86,7 @@
    "p": ""
   },
   {
-   "t": "2026-12-18T11:30+08:00",
+   "t": "2026-12-18T10:53+08:00",
    "c": "JPY",
    "i": "High",
    "n": "日銀利率決議",
@@ -158,7 +95,7 @@
    "p": "<1.25%"
   },
   {
-   "t": "2026-12-18T11:30+08:00",
+   "t": "2026-12-18T10:53+08:00",
    "c": "JPY",
    "i": "High",
    "n": "Monetary Policy Statement",
@@ -214,16 +151,28 @@
  ],
  "news": [
   {
-   "title": "全球股市迎年底重大考驗！G20峰會12/14登場 美中關稅、輝達晶片風波等5大焦點一次看",
-   "src": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMi5gNBVV95cUxNMFFTNVYtYjBHQnZBT2ZnNWw2NGpnVmJjVmlacmFXR0h4U1JxODZaQ0xoM2pGT3Z4QnpxSkVuYVpnNW5VeUNjcGlGUmUwWll1Wmk3aUFYM0JxOVdwTDFET2RIVkwydldJM3kzX1dURFZMRVBScTQ1bXZyX3dhTFFUaFlTb2ZrYVc5YkVmc0lLRkItZXp0b3JueFNYa0xpcVRKaFpveUE3bTZfUTBHMS1OVkk4UFJxcHBHNXp4U2VBYjQ2TlFmUW5CTGpzaTZ0WDREVW1OM2JlYUQ2Uk5fVU84ZWkxVGhUUjBvVHg2cjN6MWhKSTRCVjJpMHpDcDlXQ3ZObnVyUG54QzA2MTgxMzBYZkJoQlFIMTNVaTA3TlVLeWZNQXJVRXI2NHAtZ0J5SUZMT09ZcDhySjV6UTNRbGloa3VOdmtEaUlKQzh6YnQzRnhjSU1kdk52VGJFZVUwaTNLTlM1b2dYb1NzclF6ano3WUp5cG1WMmVjT0M1QkpiTEpfY1pPTHVBdFpucUxlYUUtdnBsbEllRzE0dUFLcFlGMkNfS1JGRk1INFFfeTZPNC1YdGhYak54XzVXbWlFWGlrZEw0YjdmUzJ1UGJHeHNORDBxUWJwVE5zTDhFRDEwdk10TVJrMnc?oc=5",
-   "pub": "Sun, 13 Dec 2026 23:20:00 GMT"
+   "title": "G20峰會五大重點！川習四會談台灣與晶片 美中貿易休兵延長未拍板",
+   "src": "鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zbjdyVjlLRkVwaGJ5cFJ6RU9qLS1sd2kxd2ZjWm5FMjJwNlR3RW81czBqTW9VaHduYXVBck4xYldDSUdWYnFoTUpHS1JocE0?oc=5",
+   "pub": "Wed, 16 Dec 2026 08:40:04 GMT"
+  },
+  {
+   "title": "美商務部長赴國會談輝達案 聽證會發言重點一次看",
+   "src": "公視新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAySlJBRmVQQ25IWWZEeTlCUUpxMFg3YUg1d2thTkRzeEpldGZIdVBlcDR5VHNqbnZxYzZyN1VDNGNhY0hSc0VrSEpCNEhRZTQ?oc=5",
+   "pub": "Fri, 18 Dec 2026 06:03:54 GMT"
   },
   {
    "title": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點",
    "src": "BBC",
    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95VlA0NTdsNlVZQnM4dEdzaFNyWExqRUdmZUtkN2VUWjlDM0tEMld1em1GT1BwVWE1SGxMV2FGUTJPdjFObFgtckpDY2dfYVIzVG0zcUkwWE1pUjBFTmI2Q0ZQeC1pM2PSAWxBVV95cUxQX2tnU2hZTmd4c2xJcUJsWXgtUk1mWHFQU0JmVWRCYjB0VWFfc0J2VzBEemdkYzdseFIxcXpFQjRRTk9FbDFkbU9ueVp3ZzEwb3JEeDMybEVHaXZkR1Uwck9hUnB4dS1aTDlsYmY?oc=5",
    "pub": "Sun, 13 Dec 2026 03:14:36 GMT"
+  },
+  {
+   "title": "川普G20峰會再掀關稅大戲！印度、越南有望與美國簽署貿易協議 關稅稅率曝光",
+   "src": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNTmRXOFlvN0FwTDMwTVNTRXpkdnNrNzRSdk9ZNTJlQlJiZ3ktbGxvd24xTVBWNldWdWJkVVJxVk42Q0ZlNm83MVhRQmpGQzFsQXZ6ZDN5aEJickkwWTZIQ3BGMi1FcE5MYzJCM3g0TzNyZjJfZU1VLXlud2hKb0NZdUtLc1NFbUZxelh5MllGX3h3cDBfa0NxZHB0cjhrSEpRbVYwR2R0UzV2VlQwNTBPSVdHTnZnbUVOUnhkZy1pRlk2Z3FxR0dzam9rTi1zZERJZ1NFT1hlSnVZRjk1bURJeE5MVl9ENEg4c1ZQbFRkT2hYQTdSb1VDREVqY2lfREJMTnJMZDJhek1SYm9ydjVtLUpfNFItWjJ2RElTekh6VG4zcDQ3OUZXM01QYUw5Q3VwMi1BbV9GcXJsTEw3dG4zd1lUYm9RSkxXY1ZGY0tQS0NPdDRackF0bFFLQjFHamZtTWNYeVh4ek42ZU44X19KQzlrbnlSTjJLRnBpOXAwQUlWZHNlWlJ5QTl5U04zSGZrdF9DMVFKUlh6RnFsbFFXSExYMkY4ZjRuR1dNeUZicDVud0pPZzlEQmpJNHRRNy1pOUFwOUJZdmF3Q1VLS0hYNnVDbEVCVFU?oc=5",
+   "pub": "Sun, 13 Dec 2026 13:16:00 GMT"
   },
   {
    "title": "美國國會變天！台灣15%關稅未拍板　會計師點1／25迎大考",
@@ -244,28 +193,10 @@
    "pub": "Thu, 17 Dec 2026 19:35:54 GMT"
   },
   {
-   "title": "G20峰會》川普致詞宣揚關稅政績 點名台積電讚魏哲家「了不起的人物」",
-   "src": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zbW9QSXRNYi1BeWs1SWppZ1lVemZ6T0FWQVRzTzh6TEhvdzZ5dlEwczRiSnJSUkxKVDY2bjQzaG56MjVZcUZNelhwZUNOMEtJWC1iYkF3dWJob05NMmNv?oc=5",
-   "pub": "Tue, 15 Dec 2026 04:10:00 GMT"
-  },
-  {
    "title": "川普G20演說捍衛關稅政策 點名台積電盛讚魏哲家 | 國際",
    "src": "中央社 CNA",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lT2FfSDB4d2NQVnRnaWk5YkF3SnJZd0lkLUNVUC1FYlZ2bnFvYUhITFZ3akdRSVZoaTk0RU0xWnpRZXpnYVpEMTZzV3k4R3h4V095dUNCcFF2elFDdHlJ?oc=5",
    "pub": "Mon, 14 Dec 2026 21:28:00 GMT"
-  },
-  {
-   "title": "美國總統川普在佛州G20峰會演說大力捍衛關稅政策，點名台積電亞利桑那州廠是美國史上最大製造業投資，並盛讚董事長魏哲家「非常傑出」；他強調在美設廠就免關稅，否則將面臨懲罰。\n\n緊接著發言的中國國家主席習近平則反駁，保護主義保護不出新產業與競爭力；此外，美中關稅休戰協議明年1月到期，川習兩人將於當地時間15日晚間舉行雙邊晚宴。",
-   "src": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMikghBVV95cUxNaGNZUXh6MjhUbkppcW1mcTZfa0ZZVEttSjB3ZWxVTFFXMDc0SXFqWlpCTzNBcWdYeFdZZXBxTGd0d0VRSmZRbEtqRzZxQ2xRU2otb2pMcDEzTGkzbUgwUFBWWDdBSEphdmotSHltekxNMmE0MG5DU2w0QUcwUGN6NE56QmF0NVByM1JmdmN2YzQ4b3ZCck8zam5LZkh1V2E4UW4zcXUzTllKajBraTJSNXM4ZjlZREp0Wl85MVQ3LVpIVHViTVdlLTVBdFUwc1J6S1ZSeFV5Z0lXOXBiekZrM09yZlJvaG5pQzZScVZDOWZpY0REeGZPX21PZTA2d0F4SzMxMHg0S3UxQkZ2U2hPM1hNVzhNNXBDc2lRbEFiLWRIajhSSmpzSmN6Zk5xZklpYmpQcnRfdTNCLVRjQzR0bVQ2aHVjYTRVdzJOMFJKMVlrcVMtR2JNdVJ3NWluX2hxSWFZcTdFcFNkblhjQy1EUjNscDB3V2hwUlNKUXN5ODlxQl9CcWlWdVpKRWh3REtsTTNVVlU0U19hdHd4X0dNa1RzV3JhRlROYllJNDYzVGZ2UWtxMzVFODZFN2xIMG9YbXFUWlRlRlhWVlVLLXctM0hjZFBXRm4xYWpzcXNPaHg0aUpyUHU3cG5WUWpWd0RIV2VaQ2dIZzdTVGtaQUIzeVRDZHNlSXdLQ181WGZZbkVZTi0wWS1Bd1JMa01zNERmYVJwU2dMMFc2elJwUHZzSHdram9CN0Q3RkI5M2ZmRDBQMUFzM05EOVVTX0tGQ3FLVElfNUVKN2QxWURRb3RTZkJvVndGNmg3bFZ5M2ZRX0syRTV3NVdELWE1ZTNoZW9LYXJmS2hralF4OWtUZU1oSUFvSVp1NDJQOXdVSG1XeURVeE9faFBBVTZ1UDh5b2hJY0JGOEkyVEpWajNpck54UEYxSnRVUWhWOE5ya1AyUDhOeElCVldQTmdKckxxRWlEMTZkek9pTlU1SEVXTHpIQjNMRVN6aXZFcUZKMFpOUXhYamU3LWdBd25UbkFKS3RXRGN5NEtyWThrQlVBN25neW54QVhXWE9qaGNzSFZ1bFRVZmw2YjRBMWI4MGU5V2VIUUJoNjl5enN6VnlwMUJFMDBzUTZBek02SFZtWkpBcVotSlRNd0VJQk5rWTJHaXB4cjRHZkpfREl5ZktQUk1NNmpRNnVXVVhySkt4T0pOekdITEVTVFo5bWpfTFFBODM5TnlJTGNrSHNLNV9leHlSMm1tUXVpYVRLa3E4dDB4bkRCRlZzSXBmVFJnWFZPa0x3WmN3Tzk3UzVCSV8wVlNpR0IzSzFQcF81RFIzbEJaXzRlRE9ESXFGYThBVzZ5LWFiNWg2UGN4S0xpNFNnVVczNnVR?oc=5",
-   "pub": "Tue, 15 Dec 2026 04:20:37 GMT"
-  },
-  {
-   "title": "貿易順差破兆：川普關稅為何打不痛中國？習近平「這戰略」布局全球經濟",
-   "src": "遠見雜誌",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBKbzRJUEdXc0pGLUFReFhKUzBERkxPUVYwRU00Y3VaTzFyZkNsWFVwRG11YUJYd3VZOUVzdm1tVlNhWFBWM3JDazk4OEpaQQ?oc=5",
-   "pub": "Fri, 11 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "G20變川普期末考！關稅將復活、輝達縮手，台灣3大考題解析",
@@ -274,16 +205,22 @@
    "pub": "Wed, 16 Dec 2026 11:05:01 GMT"
   },
   {
-   "title": "取消美製品關稅、採購波音飛機 美國越南貿易協定重點一次看",
-   "src": "公視新聞",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5hS2wzMHBfMWkzYWtZUHRrX0xJX1F4QU9mbVQ2SHJ2WUxWRk9yZmdmSmRaekRzeUtOakU0ekhYVEhEMWl6dHRuemh6T1l2bk0?oc=5",
-   "pub": "Tue, 15 Dec 2026 08:27:14 GMT"
+   "title": "盧特尼克聽證會頻提台灣！直言中國若攻台：我們就麻煩大了",
+   "src": "自由財經",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJMWdLbDZ2eEE3RFJHZDdKcmQ0UXhHZmdkdXhBcTF3Z19OWlE4ZzgtMlIzNjY1RFpfTkQ0US1VUlJKdS1WZ1libGZ6Z05NNVhtaVJ5cW4yTnRzR0haVXNj0gFkQVVfeXFMTTBjSHhwZWhFamNWNWhuaHBiTFIzb2M2c1V5T3JWcmpvZmtKaXhBZHRGd25hbDVoMlVGcGZ6LTNzTjFjN0UzMzA1c1FoSHFpc2ZuWkVVVWZleTltR3hIbnR2Wjh6Uw?oc=5",
+   "pub": "Fri, 18 Dec 2026 00:23:35 GMT"
   },
   {
-   "title": "川普G20峰會再掀關稅大戲！印度、越南有望與美國簽署貿易協議 關稅稅率曝光",
-   "src": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNTmRXOFlvN0FwTDMwTVNTRXpkdnNrNzRSdk9ZNTJlQlJiZ3ktbGxvd24xTVBWNldWdWJkVVJxVk42Q0ZlNm83MVhRQmpGQzFsQXZ6ZDN5aEJickkwWTZIQ3BGMi1FcE5MYzJCM3g0TzNyZjJfZU1VLXlud2hKb0NZdUtLc1NFbUZxelh5MllGX3h3cDBfa0NxZHB0cjhrSEpRbVYwR2R0UzV2VlQwNTBPSVdHTnZnbUVOUnhkZy1pRlk2Z3FxR0dzam9rTi1zZERJZ1NFT1hlSnVZRjk1bURJeE5MVl9ENEg4c1ZQbFRkT2hYQTdSb1VDREVqY2lfREJMTnJMZDJhek1SYm9ydjVtLUpfNFItWjJ2RElTekh6VG4zcDQ3OUZXM01QYUw5Q3VwMi1BbV9GcXJsTEw3dG4zd1lUYm9RSkxXY1ZGY0tQS0NPdDRackF0bFFLQjFHamZtTWNYeVh4ek42ZU44X19KQzlrbnlSTjJLRnBpOXAwQUlWZHNlWlJ5QTl5U04zSGZrdF9DMVFKUlh6RnFsbFFXSExYMkY4ZjRuR1dNeUZicDVud0pPZzlEQmpJNHRRNy1pOUFwOUJZdmF3Q1VLS0hYNnVDbEVCVFU?oc=5",
-   "pub": "Sun, 13 Dec 2026 13:16:00 GMT"
+   "title": "G20峰會》川普端出《多勒爾宣言》 聚焦經濟成長、AI創新但未談巴西拒簽- 國際",
+   "src": "工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tSkZYd3p0SVdWZEo5azZmVUdCZmdRRGxKMEhYSkNfbXBEOERhVVJHaVQ1ZXRCYXRiZ1gzVDc2SGE4NjlUOHFkcFBWOFh4OU9oOXhINFNSWFgtekFSSWIw?oc=5",
+   "pub": "Tue, 15 Dec 2026 22:32:00 GMT"
+  },
+  {
+   "title": "川普G20當習近平面盛讚魏哲家！搬出台積電秀關稅政績",
+   "src": "鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZaTFXSVBMTms0SmlVTHZxTUFZNTVSYnZIeW0yZXZXd0ROOHFIRmc0aU1uQ2tlck82UlZNbHo0dWRTN0J3NHBHY2FQQVBXMW8?oc=5",
+   "pub": "Mon, 14 Dec 2026 22:45:53 GMT"
   }
  ]
 }

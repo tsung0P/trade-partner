@@ -1,185 +1,146 @@
 {
- "updated": "2026-12-19T06:59+08:00",
+ "updated": "2026-12-22T07:06+08:00",
  "ff": [
   "thisweek.json"
  ],
  "events": [
   {
-   "t": "2026-12-17T19:15+08:00",
-   "c": "EUR",
-   "i": "Medium",
-   "n": "EU Economic Summit",
-   "en": "EU Economic Summit",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-17T20:00+08:00",
-   "c": "GBP",
-   "i": "High",
-   "n": "Monetary Policy Summary",
-   "en": "Monetary Policy Summary",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-17T20:00+08:00",
-   "c": "GBP",
-   "i": "High",
-   "n": "MPC Official Bank Rate Votes",
-   "en": "MPC Official Bank Rate Votes",
-   "f": "5-0-4",
-   "p": "9-0-0"
-  },
-  {
-   "t": "2026-12-17T20:00+08:00",
-   "c": "GBP",
-   "i": "High",
-   "n": "英國央行利率決議",
-   "en": "Official Bank Rate",
-   "f": "4.25%",
-   "p": "4.00%"
-  },
-  {
-   "t": "2026-12-17T21:15+08:00",
-   "c": "EUR",
-   "i": "High",
-   "n": "歐洲央行利率決議",
-   "en": "Main Refinancing Rate",
-   "f": "2.90%",
-   "p": "2.65%"
-  },
-  {
-   "t": "2026-12-17T21:15+08:00",
-   "c": "EUR",
-   "i": "High",
-   "n": "Monetary Policy Statement",
-   "en": "Monetary Policy Statement",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-17T21:30+08:00",
+   "t": "2026-12-22T23:00+08:00",
    "c": "USD",
    "i": "Medium",
-   "n": "Philly Fed Manufacturing Index",
-   "en": "Philly Fed Manufacturing Index",
-   "f": "12.3",
-   "p": "6.3"
+   "n": "諮商會消費者信心",
+   "en": "CB Consumer Confidence",
+   "f": "101.6",
+   "p": "103.3"
   },
   {
-   "t": "2026-12-17T21:30+08:00",
+   "t": "2026-12-23T21:30+08:00",
+   "c": "CAD",
+   "i": "High",
+   "n": "GDP m/m",
+   "en": "GDP m/m",
+   "f": "0.2%",
+   "p": "-0.3%"
+  },
+  {
+   "t": "2026-12-23T21:30+08:00",
+   "c": "USD",
+   "i": "High",
+   "n": "核心 PCE 物價月率",
+   "en": "Core PCE Price Index m/m",
+   "f": "0.2%",
+   "p": "0.3%"
+  },
+  {
+   "t": "2026-12-23T21:30+08:00",
+   "c": "USD",
+   "i": "High",
+   "n": "GDP 季率終值",
+   "en": "Final GDP q/q",
+   "f": "4.3%",
+   "p": "4.3%"
+  },
+  {
+   "t": "2026-12-23T21:30+08:00",
+   "c": "USD",
+   "i": "Medium",
+   "n": "Final GDP Price Index q/q",
+   "en": "Final GDP Price Index q/q",
+   "f": "1.9%",
+   "p": "1.9%"
+  },
+  {
+   "t": "2026-12-23T23:30+08:00",
+   "c": "USD",
+   "i": "Low",
+   "n": "EIA 原油庫存",
+   "en": "Crude Oil Inventories",
+   "f": "",
+   "p": "-2.1M"
+  },
+  {
+   "t": "2026-12-24T09:05+08:00",
+   "c": "JPY",
+   "i": "High",
+   "n": "BOJ Gov Ueda 講話",
+   "en": "BOJ Gov Ueda Speaks",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-24T15:02+08:00",
+   "c": "EUR",
+   "i": "Holiday",
+   "n": "German Bank Holiday",
+   "en": "German Bank Holiday",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-24T21:30+08:00",
    "c": "USD",
    "i": "Low",
    "n": "初請失業金人數",
    "en": "Unemployment Claims",
-   "f": "195K",
-   "p": "193K"
+   "f": "190K",
+   "p": "181K"
   },
   {
-   "t": "2026-12-17T21:45+08:00",
+   "t": "2026-12-25T07:30+08:00",
+   "c": "JPY",
+   "i": "Medium",
+   "n": "Tokyo Core CPI y/y",
+   "en": "Tokyo Core CPI y/y",
+   "f": "3.2%",
+   "p": "2.9%"
+  },
+  {
+   "t": "2026-12-25T15:01+08:00",
    "c": "EUR",
-   "i": "High",
-   "n": "歐洲央行記者會",
-   "en": "ECB Press Conference",
+   "i": "Holiday",
+   "n": "French Bank Holiday",
+   "en": "French Bank Holiday",
    "f": "",
    "p": ""
   },
   {
-   "t": "2026-12-18T10:53+08:00",
-   "c": "JPY",
-   "i": "High",
-   "n": "日銀利率決議",
-   "en": "BOJ Policy Rate",
-   "f": "<1.50%",
-   "p": "<1.25%"
-  },
-  {
-   "t": "2026-12-18T10:53+08:00",
-   "c": "JPY",
-   "i": "High",
-   "n": "Monetary Policy Statement",
-   "en": "Monetary Policy Statement",
+   "t": "2026-12-25T15:02+08:00",
+   "c": "EUR",
+   "i": "Holiday",
+   "n": "German Bank Holiday",
+   "en": "German Bank Holiday",
    "f": "",
    "p": ""
   },
   {
-   "t": "2026-12-18T14:30+08:00",
-   "c": "JPY",
-   "i": "High",
-   "n": "日銀記者會",
-   "en": "BOJ Press Conference",
+   "t": "2026-12-25T15:03+08:00",
+   "c": "EUR",
+   "i": "Holiday",
+   "n": "Italian Bank Holiday",
+   "en": "Italian Bank Holiday",
    "f": "",
    "p": ""
   },
   {
-   "t": "2026-12-18T15:00+08:00",
+   "t": "2026-12-25T16:00+08:00",
    "c": "GBP",
-   "i": "Medium",
-   "n": "零售銷售月率",
-   "en": "Retail Sales m/m",
-   "f": "-0.3%",
-   "p": "0.7%"
-  },
-  {
-   "t": "2026-12-18T19:15+08:00",
-   "c": "EUR",
-   "i": "Medium",
-   "n": "EU Economic Summit",
-   "en": "EU Economic Summit",
+   "i": "Holiday",
+   "n": "休市",
+   "en": "Bank Holiday",
    "f": "",
    "p": ""
   },
   {
-   "t": "2026-12-18T23:00+08:00",
+   "t": "2026-12-25T21:00+08:00",
    "c": "USD",
-   "i": "Medium",
-   "n": "Revised UoM Consumer Sentiment",
-   "en": "Revised UoM Consumer Sentiment",
-   "f": "55.8",
-   "p": "55.7"
-  },
-  {
-   "t": "2026-12-18T23:00+08:00",
-   "c": "USD",
-   "i": "Medium",
-   "n": "Revised UoM Inflation Expectations",
-   "en": "Revised UoM Inflation Expectations",
+   "i": "Holiday",
+   "n": "休市",
+   "en": "Bank Holiday",
    "f": "",
-   "p": "3.5%"
+   "p": ""
   }
  ],
  "news": [
-  {
-   "title": "G20峰會五大重點！川習四會談台灣與晶片 美中貿易休兵延長未拍板",
-   "src": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9zbjdyVjlLRkVwaGJ5cFJ6RU9qLS1sd2kxd2ZjWm5FMjJwNlR3RW81czBqTW9VaHduYXVBck4xYldDSUdWYnFoTUpHS1JocE0?oc=5",
-   "pub": "Wed, 16 Dec 2026 08:40:04 GMT"
-  },
-  {
-   "title": "美商務部長赴國會談輝達案 聽證會發言重點一次看",
-   "src": "公視新聞",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAySlJBRmVQQ25IWWZEeTlCUUpxMFg3YUg1d2thTkRzeEpldGZIdVBlcDR5VHNqbnZxYzZyN1VDNGNhY0hSc0VrSEpCNEhRZTQ?oc=5",
-   "pub": "Fri, 18 Dec 2026 06:03:54 GMT"
-  },
-  {
-   "title": "習近平赴美出席G20峰會：接機規格、貿易、AI、能源等四大看點",
-   "src": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95VlA0NTdsNlVZQnM4dEdzaFNyWExqRUdmZUtkN2VUWjlDM0tEMld1em1GT1BwVWE1SGxMV2FGUTJPdjFObFgtckpDY2dfYVIzVG0zcUkwWE1pUjBFTmI2Q0ZQeC1pM2PSAWxBVV95cUxQX2tnU2hZTmd4c2xJcUJsWXgtUk1mWHFQU0JmVWRCYjB0VWFfc0J2VzBEemdkYzdseFIxcXpFQjRRTk9FbDFkbU9ueVp3ZzEwb3JEeDMybEVHaXZkR1Uwck9hUnB4dS1aTDlsYmY?oc=5",
-   "pub": "Sun, 13 Dec 2026 03:14:36 GMT"
-  },
-  {
-   "title": "川普G20峰會再掀關稅大戲！印度、越南有望與美國簽署貿易協議 關稅稅率曝光",
-   "src": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNTmRXOFlvN0FwTDMwTVNTRXpkdnNrNzRSdk9ZNTJlQlJiZ3ktbGxvd24xTVBWNldWdWJkVVJxVk42Q0ZlNm83MVhRQmpGQzFsQXZ6ZDN5aEJickkwWTZIQ3BGMi1FcE5MYzJCM3g0TzNyZjJfZU1VLXlud2hKb0NZdUtLc1NFbUZxelh5MllGX3h3cDBfa0NxZHB0cjhrSEpRbVYwR2R0UzV2VlQwNTBPSVdHTnZnbUVOUnhkZy1pRlk2Z3FxR0dzam9rTi1zZERJZ1NFT1hlSnVZRjk1bURJeE5MVl9ENEg4c1ZQbFRkT2hYQTdSb1VDREVqY2lfREJMTnJMZDJhek1SYm9ydjVtLUpfNFItWjJ2RElTekh6VG4zcDQ3OUZXM01QYUw5Q3VwMi1BbV9GcXJsTEw3dG4zd1lUYm9RSkxXY1ZGY0tQS0NPdDRackF0bFFLQjFHamZtTWNYeVh4ek42ZU44X19KQzlrbnlSTjJLRnBpOXAwQUlWZHNlWlJ5QTl5U04zSGZrdF9DMVFKUlh6RnFsbFFXSExYMkY4ZjRuR1dNeUZicDVud0pPZzlEQmpJNHRRNy1pOUFwOUJZdmF3Q1VLS0hYNnVDbEVCVFU?oc=5",
-   "pub": "Sun, 13 Dec 2026 13:16:00 GMT"
-  },
-  {
-   "title": "美國國會變天！台灣15%關稅未拍板　會計師點1／25迎大考",
-   "src": "ETtoday財經雲",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFAtMGlVaDduZVhISGRfdXkzNGJiWDJmQVhhVG14b0hfSWNkQlR0MjRCTGlHcHRQQndhOVAtYW81V0RsU0xHLUNlM0VFLXhKZ1FiLVHSAVBBVV95cUxOUGxYTXdFQ056eDJIMVQ1ekJVeW9hSlh3dG9QVldLci1xOG9taXFTdlBKanRDWG9YVmd2VXh2eldJQklNSk1sQzNJbjE2MHEzeQ?oc=5",
-   "pub": "Mon, 14 Dec 2026 08:21:00 GMT"
-  },
   {
    "title": "G20峰會的五大要點：川普習近平「形影相伴」 - 紐約時報中文網",
    "src": "纽约时报中文网",
@@ -193,22 +154,28 @@
    "pub": "Thu, 17 Dec 2026 19:35:54 GMT"
   },
   {
-   "title": "川普G20演說捍衛關稅政策 點名台積電盛讚魏哲家 | 國際",
+   "title": "美商務部長赴國會談輝達案 聽證會發言重點一次看",
+   "src": "公視新聞",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAySlJBRmVQQ25IWWZEeTlCUUpxMFg3YUg1d2thTkRzeEpldGZIdVBlcDR5VHNqbnZxYzZyN1VDNGNhY0hSc0VrSEpCNEhRZTQ?oc=5",
+   "pub": "Fri, 18 Dec 2026 06:03:54 GMT"
+  },
+  {
+   "title": "川普主場迎各方交鋒G20峰會首日5大重點整理| 國際",
    "src": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lT2FfSDB4d2NQVnRnaWk5YkF3SnJZd0lkLUNVUC1FYlZ2bnFvYUhITFZ3akdRSVZoaTk0RU0xWnpRZXpnYVpEMTZzV3k4R3h4V095dUNCcFF2elFDdHlJ?oc=5",
-   "pub": "Mon, 14 Dec 2026 21:28:00 GMT"
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lNWhVRHBpU1RpMW5vZ1RORk9tcUVVSFhIeHQwX3I2WWE4eXEwd0VheUQxRDRzaW1WTmVNV2tPdE5hek5qWmUwaVRDM1JzNGd3MmhaYVl6NC1Da3RCU3Yw?oc=5",
+   "pub": "Tue, 15 Dec 2026 01:10:00 GMT"
   },
   {
-   "title": "G20變川普期末考！關稅將復活、輝達縮手，台灣3大考題解析",
-   "src": "商業周刊",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZVy1NSWRNY0k1RXhNR3JTMHZKbjF0MFA5THVGUDltMTR3MDczdDAtY3ZSMlg1NzRQSmR2V0pLWmwzaVpGN2VwSVdiLWZJUVp4dlloRE1lX3BTU1lMdDBySzdMcXQ0aUlNSllJZw?oc=5",
-   "pub": "Wed, 16 Dec 2026 11:05:01 GMT"
+   "title": "摩根大通：美關稅壁壘或重回法院裁決前",
+   "src": "群益期貨",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQajFfT1ZERWZIOE9qdGR5enZGdDVMYUdiZ1RQZ1dodm1oMmJxRkt6WnZIYllRU29LLWZzYWM5QjBLTk9jOEI1a3g4d2QwdW1RZzQ4S1AtRWljWjVHVm1FS1ZkS2xwbDVKd3N6cmY1STByb3NNSnpPaGdSZ2YzV215dGRLU0ZEODdpb3hXYVllUQ?oc=5",
+   "pub": "Mon, 21 Dec 2026 03:52:04 GMT"
   },
   {
-   "title": "盧特尼克聽證會頻提台灣！直言中國若攻台：我們就麻煩大了",
-   "src": "自由財經",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJMWdLbDZ2eEE3RFJHZDdKcmQ0UXhHZmdkdXhBcTF3Z19OWlE4ZzgtMlIzNjY1RFpfTkQ0US1VUlJKdS1WZ1libGZ6Z05NNVhtaVJ5cW4yTnRzR0haVXNj0gFkQVVfeXFMTTBjSHhwZWhFamNWNWhuaHBiTFIzb2M2c1V5T3JWcmpvZmtKaXhBZHRGd25hbDVoMlVGcGZ6LTNzTjFjN0UzMzA1c1FoSHFpc2ZuWkVVVWZleTltR3hIbnR2Wjh6Uw?oc=5",
-   "pub": "Fri, 18 Dec 2026 00:23:35 GMT"
+   "title": "美國擴大出口管制清單 台灣實體罕見入列",
+   "src": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FbUVpOU4wdVhhSWI3ZXZIOVAzTVIzaEl1ckdZQnlsUVZhc1Y5MkwxdmhsVGd0c0N3Yko1QVgtVWlrSGFoa3lHR0JHbk5EcEphY2x1Y1pzUzVIWUJ6QndsbTZsVFZtbGvSAWxBVV95cUxON1lhamVCWW53czU4UDZvQVJ5QXJQSllUYnE0bHRkT1BZU0c2NG1yMnlJaF9YNFRqcm5Cc0dEd0xocnBzMlN4bkJXRk9hX1NTYW5ybzZRc3BHZEkxcS12UDBXejBIY1pQOGNnNmc?oc=5",
+   "pub": "Sun, 20 Dec 2026 12:11:26 GMT"
   },
   {
    "title": "G20峰會》川普端出《多勒爾宣言》 聚焦經濟成長、AI創新但未談巴西拒簽- 國際",
@@ -217,10 +184,34 @@
    "pub": "Tue, 15 Dec 2026 22:32:00 GMT"
   },
   {
-   "title": "川普G20當習近平面盛讚魏哲家！搬出台積電秀關稅政績",
-   "src": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ZaTFXSVBMTms0SmlVTHZxTUFZNTVSYnZIeW0yZXZXd0ROOHFIRmc0aU1uQ2tlck82UlZNbHo0dWRTN0J3NHBHY2FQQVBXMW8?oc=5",
-   "pub": "Mon, 14 Dec 2026 22:45:53 GMT"
+   "title": "盧特尼克聽證會神救援輝達！專家揭5大重點 對比黃仁勳：2人氣場完全不一樣",
+   "src": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxORzFRUUowTHNtMjBlUUc0RFQwUHl0eURKWWM4aDBNZmhnOU55TEVEUy1hQWFsY3RVMUN1aVhzVHpVaDFhVGVPMVN5b05XdW5ZYUxWaEFSbVV6MjdTWHAwaGVzR3lPSHVfejhfRWdTRll5c3RSbUYzSnhpWnFKd09WUEJKbVFfWkI1SUE4cENfS2ZHMlBPc2t6V0RNUVpLcjZ6b2tzNnlrU2huSGVYVi1lcnVuOUp2R3gxVTNsa19qX2ROcWxOakc1WkQxUWxPeGxwcnJrUzAyZndFUGx6LUFSN0p3a25QdHhxcjVsTUNYZURBNndwVEpLR2NPV3VIaWRwOUFaRDYtSGJ6NzZETmNBTjFGWVJwWVQ4ZVJHWTJPNURPMnpRZUxocjMzdy1LUHp4QkR3R1YtYzd5V1puN0VrZ0M3M2tta0FHVU5IbGZsVU5GbC1mLUdBMDdyNzdZTDBiREZRSXQtUUpoNnItQ1llN044VDhpYkRwak1uZV9rVlBOdVA3dUJWaThFOE9fM0ZIU3N2MUI0Qmg1amxFVkZoNXpUNmdrRWlMVmxpUFN2UVB1Mm1ZY1VLTDE0S2lqbjkxTUI3Q3dSY1dWU1E?oc=5",
+   "pub": "Sat, 19 Dec 2026 02:19:39 GMT"
+  },
+  {
+   "title": "美國關稅不再是最大風險 南韓出口業更忌憚中國",
+   "src": "DIGITIMES",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0szWkRncG5OUWlYUFZIeklabnp1OUJWOGxVMjZneHppMDJUamdLR0hHUVNhR2p4bkhKM29nS21FVlBMUFN1SzJ3MkhjNXYyOHo3cVhjUzl0Sjd3SXYxVVNRODh3c0JzRnFfZ0JFTWMtWVl5d3dqamw0WVJLRS1EdFJKNExYZjBDTmxITkVR?oc=5",
+   "pub": "Sun, 20 Dec 2026 18:55:00 GMT"
+  },
+  {
+   "title": "盧特尼克聽證會頻提台灣！直言中國若攻台：我們就麻煩大了",
+   "src": "自由財經",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJMWdLbDZ2eEE3RFJHZDdKcmQ0UXhHZmdkdXhBcTF3Z19OWlE4ZzgtMlIzNjY1RFpfTkQ0US1VUlJKdS1WZ1libGZ6Z05NNVhtaVJ5cW4yTnRzR0haVXNj0gFkQVVfeXFMTTBjSHhwZWhFamNWNWhuaHBiTFIzb2M2c1V5T3JWcmpvZmtKaXhBZHRGd25hbDVoMlVGcGZ6LTNzTjFjN0UzMzA1c1FoSHFpc2ZuWkVVVWZleTltR3hIbnR2Wjh6Uw?oc=5",
+   "pub": "Fri, 18 Dec 2026 00:23:35 GMT"
+  },
+  {
+   "title": "【法院推翻川普關稅！Costco「退稅近4.9億美元」 霸氣宣布降價】\n霸氣宣布將這筆錢回饋給消費者！  （#01J）",
+   "src": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMikwRBVV95cUxORllRWFVFMG1lTm9hZ1g4OEc4UW5WdnNmY3dFd1NiVy0yMFMySVJHdnlqU1hicldwaXYwVndzZXR4dE5vMEtidVhKc013ZEQxVThfQXpXbTJpQ1VfVTVvbC1iQVg0NTIzc29DbWViMGlndHJ3bTdJZUpxQ05fZ19kN1FFMmFRblNNUDE3ZFByZmktUGw1NUpPU2Nfb1JhZDFHdDB3bFMyek9oWnMwVHNQSzBlVzJBa2JVdnFoNENrUEszVldJYnZyQkJnczRnVHRiRGNvWVFPT1laVVFDU1dnRDBsWnVlTnU4NzVKSFFobWtGNHVDVVd4WFo5d3JfUno4a0twNWEwbnNyOUNvcHJRd21MZFlmUi1GbVQweE1JTVpZc1hRWlY3WUNnRWh6RGhEVkdRcXVPSVJXbzFqLUxLVVlTSUNzdXMxc0RIRXhoZjVqb2lqZDloaHl4ZEJLRmRLaU1uNkRqLWo0YmdQRkhubDB2N19wWGxIRU12UE9pa01ESnZHb1lSTlU5MUxkR1J2emN5VjhRTTNROFFIbkFDMHNIZWUySjFTS2l1eEVzRlJxTlpHeTZMVGh2bmZCRXMxbmxwZl9Kb2hKUFZZWlVKTU94cDZiOHNNdS0wVm80Uk5GM0xPWFJrMEtzX3ZmdDN4M1lDTjMtWGlpRmVzT3ZGcW9TZFcybEgyUEUtc05GR3Vjbjg?oc=5",
+   "pub": "Mon, 21 Dec 2026 04:18:32 GMT"
+  },
+  {
+   "title": "美國對進口無煙煤加徵100%關稅 台灣適用15%上限",
+   "src": "優分析 UAnalyze",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tRWhROHZBQjdQQ0VpeHo5NzJ0M3NIdGl0emNPajdIbFRYaG1IeWx1a1BXamxkeEFQWDJoU041VTgxcFB1RjFEMnhtMGVWTG1PN2N0eW1R?oc=5",
+   "pub": "Mon, 21 Dec 2026 22:02:00 GMT"
   }
  ]
 }

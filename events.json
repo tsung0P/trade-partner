@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T07:06+08:00",
+ "updated": "2026-12-23T07:01+08:00",
  "ff": [
   "thisweek.json"
  ],
@@ -55,7 +55,7 @@
    "i": "Low",
    "n": "EIA 原油庫存",
    "en": "Crude Oil Inventories",
-   "f": "",
+   "f": "-0.9M",
    "p": "-2.1M"
   },
   {
@@ -148,10 +148,10 @@
    "pub": "Wed, 16 Dec 2026 06:35:12 GMT"
   },
   {
-   "title": "盧特尼克出席聽證會：輝達未直供 Megaspeed",
-   "src": "經濟日報",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WM3pWNUduVkpPRkE5UHpjOEFwUTZUWldXVkdtWngzd1REVS1CRGpCc0U1Z2l6ZENjTXlpdEFKTFU0anoxb1NITGEzdVRyVGdBekg3djBvR2gzUdIBX0FVX3lxTFBHOEFIVUFfcGExenNJcFBPYVhkRHREbnBKbkp6ZzZJS0lJS0dYamhRaDRCdXF2THlzU1hOVm45ZzNuVnEwckhwSm1xS3o0X25xOW5jZU1SMS1zNV9VRWx3?oc=5",
-   "pub": "Thu, 17 Dec 2026 19:35:54 GMT"
+   "title": "美進口無煙煤100%關稅明年1月生效 台灣等國上限15%",
+   "src": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CWEw0V2xZeWdYMm5PUjhuUFNzb0xNX1VSdS1KbUFsM2VWX185OEc3a2FPRTRYWU5tdmMzVl9iVTU5d1NqRlNubVQtUk9sZW1JZWRfVjJjbjV4M0NlOG9n?oc=5",
+   "pub": "Tue, 22 Dec 2026 05:37:00 GMT"
   },
   {
    "title": "美商務部長赴國會談輝達案 聽證會發言重點一次看",
@@ -160,16 +160,22 @@
    "pub": "Fri, 18 Dec 2026 06:03:54 GMT"
   },
   {
-   "title": "川普主場迎各方交鋒G20峰會首日5大重點整理| 國際",
-   "src": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1lNWhVRHBpU1RpMW5vZ1RORk9tcUVVSFhIeHQwX3I2WWE4eXEwd0VheUQxRDRzaW1WTmVNV2tPdE5hek5qWmUwaVRDM1JzNGd3MmhaYVl6NC1Da3RCU3Yw?oc=5",
-   "pub": "Tue, 15 Dec 2026 01:10:00 GMT"
+   "title": "進口無煙煤衝擊國安！川普宣布加徵100%關稅、台灣稅率有15%上限",
+   "src": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNWWQxU1dtT0gxZGpwbFNnWmYwVDhjRXRqYXJGY1lSZEZheHlQbER6dG04bFlIQXlwNm8wcVI3Vk9pRnRvYnJGZmw2LWllUjdrb2RWM2VmUDZXTmdXX2pRVnFzbEl0N2JwZHlpdDA5YklxSzU2S0xzRzdleVpSQWJWTU43WG96WTBRY3l3OG5mVjE2NXQ4Zl9kUVpsMlRTSjhmcEYzbWNQMkZvZFpLanV3eko5WGdmeEVJRU53U2pEV3BGNlI2cjVOZl9OSURrUENFeFdlTDRIUUI1TS1URnFZdFhpVTEtckJiWmR0TFlDNld5a0lRc3ZpVnBXYW94NHkzbHd6RHN1ZjROWmpJNUhLcVpkNW5WSnBIaEhTT2JVRXFnQ25LbDRya1Z1TW14STJFblUydkxNVXg5NFp3Q0Q5VlR0QmpvNHpXMXgtOWs1SDVmVXhmc3cyNzNZVjVqUnJESThmOVdkcWRWX3EtUzdwQko1ZzJZYlhsNWZQaHVJNXBaSTRacVFB?oc=5",
+   "pub": "Tue, 22 Dec 2026 07:26:20 GMT"
   },
   {
-   "title": "摩根大通：美關稅壁壘或重回法院裁決前",
-   "src": "群益期貨",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQajFfT1ZERWZIOE9qdGR5enZGdDVMYUdiZ1RQZ1dodm1oMmJxRkt6WnZIYllRU29LLWZzYWM5QjBLTk9jOEI1a3g4d2QwdW1RZzQ4S1AtRWljWjVHVm1FS1ZkS2xwbDVKd3N6cmY1STByb3NNSnpPaGdSZ2YzV215dGRLU0ZEODdpb3hXYVllUQ?oc=5",
-   "pub": "Mon, 21 Dec 2026 03:52:04 GMT"
+   "title": "川普宣佈對無煙煤加徵100％進口關稅 台灣等夥伴享15％上限",
+   "src": "自由財經",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nbFpvMWRJUGpZdWNSeWFUeEhCTnF6YXBfMW5yRlk5djZmaS13MGY1MFY4ZVZZTWtVSXpydkJSRkptQ3VqUEViSS0tbmtReksxSW1ZODFlR25kX2RFYnFJ0gFkQVVfeXFMTWZaT3psc1M0cUFDc1pGN2FXYkpQWVppTnBjOExtcXZFV0ROVlU3cWRDRHRRdkN0Zm5iN2VFYkE5SUkyUEltNjVXOTV2V2VjbDI0M3Y5aGg5NkZKWVdJUklFamdLWg?oc=5",
+   "pub": "Tue, 22 Dec 2026 00:47:47 GMT"
+  },
+  {
+   "title": "中國半導體協會籲強力反制美國！點名關稅、制裁兩大手段 聲明卻遭下架",
+   "src": "鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1Q2QxSzVYamt0TWFEbWdwc3dPUDJnT2VPYXMzRkdGZjZTTXZBR3Y4M0RiazBPM2IwNWF2Y3J2aEtKVDlYVWpVaFZyemdUa1E?oc=5",
+   "pub": "Tue, 22 Dec 2026 14:50:02 GMT"
   },
   {
    "title": "美國擴大出口管制清單 台灣實體罕見入列",
@@ -178,40 +184,34 @@
    "pub": "Sun, 20 Dec 2026 12:11:26 GMT"
   },
   {
-   "title": "G20峰會》川普端出《多勒爾宣言》 聚焦經濟成長、AI創新但未談巴西拒簽- 國際",
-   "src": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8tSkZYd3p0SVdWZEo5azZmVUdCZmdRRGxKMEhYSkNfbXBEOERhVVJHaVQ1ZXRCYXRiZ1gzVDc2SGE4NjlUOHFkcFBWOFh4OU9oOXhINFNSWFgtekFSSWIw?oc=5",
-   "pub": "Tue, 15 Dec 2026 22:32:00 GMT"
+   "title": "川普宣布「無煙煤」加徵100%關稅　台灣稅率15％",
+   "src": "ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZTXMxY3JlTWxXejhmbFpUY2lDVEU5OHYtekgtZHFrTDRlQ1hEbFNDNGtTSFd4QU0wak1XTU91aVJQVzE5aHFfRDdHa2pnanpaYnl5Tng3a0dVLWNEbUHSAUtBVV95cUxQSW1xQnR3VjlrR2NzdDBTNlFsYkhGa1JZcWE2ZDFsdDdjc3F6NnozcERaTTFHLUlEZEwwOVFQaU1JSkJBcnBrcW0zVnM?oc=5",
+   "pub": "Mon, 21 Dec 2026 23:28:00 GMT"
   },
   {
-   "title": "盧特尼克聽證會神救援輝達！專家揭5大重點 對比黃仁勳：2人氣場完全不一樣",
-   "src": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMiywNBVV95cUxORzFRUUowTHNtMjBlUUc0RFQwUHl0eURKWWM4aDBNZmhnOU55TEVEUy1hQWFsY3RVMUN1aVhzVHpVaDFhVGVPMVN5b05XdW5ZYUxWaEFSbVV6MjdTWHAwaGVzR3lPSHVfejhfRWdTRll5c3RSbUYzSnhpWnFKd09WUEJKbVFfWkI1SUE4cENfS2ZHMlBPc2t6V0RNUVpLcjZ6b2tzNnlrU2huSGVYVi1lcnVuOUp2R3gxVTNsa19qX2ROcWxOakc1WkQxUWxPeGxwcnJrUzAyZndFUGx6LUFSN0p3a25QdHhxcjVsTUNYZURBNndwVEpLR2NPV3VIaWRwOUFaRDYtSGJ6NzZETmNBTjFGWVJwWVQ4ZVJHWTJPNURPMnpRZUxocjMzdy1LUHp4QkR3R1YtYzd5V1puN0VrZ0M3M2tta0FHVU5IbGZsVU5GbC1mLUdBMDdyNzdZTDBiREZRSXQtUUpoNnItQ1llN044VDhpYkRwak1uZV9rVlBOdVA3dUJWaThFOE9fM0ZIU3N2MUI0Qmg1amxFVkZoNXpUNmdrRWlMVmxpUFN2UVB1Mm1ZY1VLTDE0S2lqbjkxTUI3Q3dSY1dWU1E?oc=5",
-   "pub": "Sat, 19 Dec 2026 02:19:39 GMT"
+   "title": "川普宣布加徵100%無煙煤關稅！台灣列15％名單　生效時間、適用對象曝光",
+   "src": "三立新聞",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9mOVExdVdXV2cta1lNUEo4cHpDNXNUU0dpU0xOdEQ2M3lNUVprU2xHanRVWXdReVBBZm5yVk5aVXR6N1ZRRFpvcdIBTEFVX3lxTE1ySkRyY0x1ZTJwR1Npcm9lRVk0bFIzTV85UXo2c1hNQ3F4NHFmTUEzNFBkMXQ0el9sc0xpRzBpVnpqRVJVOVZ3d1MxVFE?oc=5",
+   "pub": "Mon, 21 Dec 2026 23:50:00 GMT"
+  },
+  {
+   "title": "川普簽署公告加徵100%無煙煤關稅！台灣合計稅率上限15%",
+   "src": "UDN",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4yNVlVblVpcVpPZnE4dHV5X056V0dUNUFyTEJNb1poU3ZhZWszMlhMZjBRbllyZVNQZHdmU1o5ejM3RW94OHJ5LVJvZmZ0ZmRG0gFWQVVfeXFMTUctdDlTb2tmNmRVem95SWw3N0tUVHB2SzA0c0JPdklZLXVOX2FkLVdkaUhTRTNkQTd1OExTbnNRY0RYYk0zNzNJVTdCeEtxMHRsOUtlM0E?oc=5",
+   "pub": "Tue, 22 Dec 2026 00:58:54 GMT"
+  },
+  {
+   "title": "川普宣布對進口無煙煤加徵100%關稅 台灣享15%稅率上限",
+   "src": "Rti 中央廣播電臺",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VaHBYSXptOVpsWHNKcmNwdW9QRTFma3Q3TWRXTjZDWVdyVVRGaFJKcDY4bVgxaWFOQmlDU1BIeUpHR3E3Y0Y1M2stUV80LTlSV2xJV3BuTEU?oc=5",
+   "pub": "Tue, 22 Dec 2026 00:56:15 GMT"
   },
   {
    "title": "美國關稅不再是最大風險 南韓出口業更忌憚中國",
    "src": "DIGITIMES",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQM0szWkRncG5OUWlYUFZIeklabnp1OUJWOGxVMjZneHppMDJUamdLR0hHUVNhR2p4bkhKM29nS21FVlBMUFN1SzJ3MkhjNXYyOHo3cVhjUzl0Sjd3SXYxVVNRODh3c0JzRnFfZ0JFTWMtWVl5d3dqamw0WVJLRS1EdFJKNExYZjBDTmxITkVR?oc=5",
    "pub": "Sun, 20 Dec 2026 18:55:00 GMT"
-  },
-  {
-   "title": "盧特尼克聽證會頻提台灣！直言中國若攻台：我們就麻煩大了",
-   "src": "自由財經",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJMWdLbDZ2eEE3RFJHZDdKcmQ0UXhHZmdkdXhBcTF3Z19OWlE4ZzgtMlIzNjY1RFpfTkQ0US1VUlJKdS1WZ1libGZ6Z05NNVhtaVJ5cW4yTnRzR0haVXNj0gFkQVVfeXFMTTBjSHhwZWhFamNWNWhuaHBiTFIzb2M2c1V5T3JWcmpvZmtKaXhBZHRGd25hbDVoMlVGcGZ6LTNzTjFjN0UzMzA1c1FoSHFpc2ZuWkVVVWZleTltR3hIbnR2Wjh6Uw?oc=5",
-   "pub": "Fri, 18 Dec 2026 00:23:35 GMT"
-  },
-  {
-   "title": "【法院推翻川普關稅！Costco「退稅近4.9億美元」 霸氣宣布降價】\n霸氣宣布將這筆錢回饋給消費者！  （#01J）",
-   "src": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMikwRBVV95cUxORllRWFVFMG1lTm9hZ1g4OEc4UW5WdnNmY3dFd1NiVy0yMFMySVJHdnlqU1hicldwaXYwVndzZXR4dE5vMEtidVhKc013ZEQxVThfQXpXbTJpQ1VfVTVvbC1iQVg0NTIzc29DbWViMGlndHJ3bTdJZUpxQ05fZ19kN1FFMmFRblNNUDE3ZFByZmktUGw1NUpPU2Nfb1JhZDFHdDB3bFMyek9oWnMwVHNQSzBlVzJBa2JVdnFoNENrUEszVldJYnZyQkJnczRnVHRiRGNvWVFPT1laVVFDU1dnRDBsWnVlTnU4NzVKSFFobWtGNHVDVVd4WFo5d3JfUno4a0twNWEwbnNyOUNvcHJRd21MZFlmUi1GbVQweE1JTVpZc1hRWlY3WUNnRWh6RGhEVkdRcXVPSVJXbzFqLUxLVVlTSUNzdXMxc0RIRXhoZjVqb2lqZDloaHl4ZEJLRmRLaU1uNkRqLWo0YmdQRkhubDB2N19wWGxIRU12UE9pa01ESnZHb1lSTlU5MUxkR1J2emN5VjhRTTNROFFIbkFDMHNIZWUySjFTS2l1eEVzRlJxTlpHeTZMVGh2bmZCRXMxbmxwZl9Kb2hKUFZZWlVKTU94cDZiOHNNdS0wVm80Uk5GM0xPWFJrMEtzX3ZmdDN4M1lDTjMtWGlpRmVzT3ZGcW9TZFcybEgyUEUtc05GR3Vjbjg?oc=5",
-   "pub": "Mon, 21 Dec 2026 04:18:32 GMT"
-  },
-  {
-   "title": "美國對進口無煙煤加徵100%關稅 台灣適用15%上限",
-   "src": "優分析 UAnalyze",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1tRWhROHZBQjdQQ0VpeHo5NzJ0M3NIdGl0emNPajdIbFRYaG1IeWx1a1BXamxkeEFQWDJoU041VTgxcFB1RjFEMnhtMGVWTG1PN2N0eW1R?oc=5",
-   "pub": "Mon, 21 Dec 2026 22:02:00 GMT"
   }
  ]
 }

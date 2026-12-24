@@ -1,18 +1,9 @@
 {
- "updated": "2026-12-24T07:07+08:00",
+ "updated": "2026-12-25T07:10+08:00",
  "ff": [
   "thisweek.json"
  ],
  "events": [
-  {
-   "t": "2026-12-22T23:00+08:00",
-   "c": "USD",
-   "i": "Medium",
-   "n": "諮商會消費者信心",
-   "en": "CB Consumer Confidence",
-   "f": "101.6",
-   "p": "103.3"
-  },
   {
    "t": "2026-12-23T21:30+08:00",
    "c": "CAD",
@@ -68,7 +59,7 @@
    "p": "-2.1M"
   },
   {
-   "t": "2026-12-24T09:05+08:00",
+   "t": "2026-12-24T11:44+08:00",
    "c": "JPY",
    "i": "High",
    "n": "BOJ Gov Ueda 講話",
@@ -148,16 +139,16 @@
    "pub": "Tue, 22 Dec 2026 07:26:20 GMT"
   },
   {
+   "title": "川普：美中貿易休戰延長6個月避免關稅局勢升級| 國際",
+   "src": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Cc2hxMUVDd3YxZldUSTV6cV8yUlF4OWZCM0VBcENmeFhzX2s2N2hFamh0N2lHWktIdkVmblhYQ0N1eHp4S05BdUdaN1pLT1E4NFNsRXJxQmplV1h5N3lR?oc=5",
+   "pub": "Thu, 24 Dec 2026 00:13:00 GMT"
+  },
+  {
    "title": "川普宣佈對無煙煤加徵100％進口關稅 台灣等夥伴享15％上限",
    "src": "自由財經",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nbFpvMWRJUGpZdWNSeWFUeEhCTnF6YXBfMW5yRlk5djZmaS13MGY1MFY4ZVZZTWtVSXpydkJSRkptQ3VqUEViSS0tbmtReksxSW1ZODFlR25kX2RFYnFJ0gFkQVVfeXFMTWZaT3psc1M0cUFDc1pGN2FXYkpQWVppTnBjOExtcXZFV0ROVlU3cWRDRHRRdkN0Zm5iN2VFYkE5SUkyUEltNjVXOTV2V2VjbDI0M3Y5aGg5NkZKWVdJUklFamdLWg?oc=5",
    "pub": "Tue, 22 Dec 2026 00:47:47 GMT"
-  },
-  {
-   "title": "美進口無煙煤100%關稅明年1月生效 台灣等國上限15%",
-   "src": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CWEw0V2xZeWdYMm5PUjhuUFNzb0xNX1VSdS1KbUFsM2VWX185OEc3a2FPRTRYWU5tdmMzVl9iVTU5d1NqRlNubVQtUk9sZW1JZWRfVjJjbjV4M0NlOG9n?oc=5",
-   "pub": "Tue, 22 Dec 2026 05:37:00 GMT"
   },
   {
    "title": "美商務部長赴國會談輝達案 聽證會發言重點一次看",
@@ -166,16 +157,16 @@
    "pub": "Fri, 18 Dec 2026 06:03:54 GMT"
   },
   {
-   "title": "墨西哥想把部分對美順差甩給台灣！拚關稅減免 盯上 AI 伺服器",
-   "src": "經濟日報",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE52MU9ONGNINDkzcTV5eDhnTlNhRTJ6N1ptSk5sX2M3VUgwNEpaMjg5cGk0WVEwRm5KblN3ajQ5SnEwcU1ZRHhPWVNMS1p4TXU1b0tfdV9JM2VqQdIBX0FVX3lxTE0wT0h2aFVmaW04cWZycUVKMndVMHJ0SVlFSGpXRktWc1RBWHVmOVlmT1R0UUhhMElGMWNTNzY4VkNTRDNGZWxxcGFwNnJKeEdiTXNHWDZTc2FQWlFyLVpR?oc=5",
-   "pub": "Tue, 22 Dec 2026 08:00:00 GMT"
+   "title": "美對進口無煙煤徵100％關稅 台灣稅率上限15％",
+   "src": "工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TWF9tcVNpVTFHX0VGMTRSS3ByOE1ZeGFXRkNKT28xTjYyb0RiTkVkWGhGSFhKQ05aX0dMRHVSOC1yQXlPSEYydGR6ZnZTc2NRelZWbE5uck0zdng2TmNJ?oc=5",
+   "pub": "Tue, 22 Dec 2026 19:00:00 GMT"
   },
   {
-   "title": "美國擴大出口管制清單 台灣實體罕見入列",
-   "src": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FbUVpOU4wdVhhSWI3ZXZIOVAzTVIzaEl1ckdZQnlsUVZhc1Y5MkwxdmhsVGd0c0N3Yko1QVgtVWlrSGFoa3lHR0JHbk5EcEphY2x1Y1pzUzVIWUJ6QndsbTZsVFZtbGvSAWxBVV95cUxON1lhamVCWW53czU4UDZvQVJ5QXJQSllUYnE0bHRkT1BZU0c2NG1yMnlJaF9YNFRqcm5Cc0dEd0xocnBzMlN4bkJXRk9hX1NTYW5ybzZRc3BHZEkxcS12UDBXejBIY1pQOGNnNmc?oc=5",
-   "pub": "Sun, 20 Dec 2026 12:11:26 GMT"
+   "title": "墨國拚減免關稅 打台灣 AI 伺服器供應鏈主意 牽動廣達、鴻海等後市",
+   "src": "經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jTldOMVdlYjVPMk9OcS1mcUhQLTFnSlpELW1tSnBZVXo4RVN6Y2piZXYwOGlicUhleUFIV010emJuTktBM0JaS1BlLXNPSDFvQUh0Q3g4RTBHZ9IBX0FVX3lxTE44Skd2d1lxdkVGRUQwZDFxM1NNalBJZnprWC1YZHd4dWRXbTMweDB1WlVyanNNTVpIMkZ1VFJZektqcFpvNWFsY24xcWxySHFKNU9mbXZuMTkwNVFvQU1F?oc=5",
+   "pub": "Wed, 23 Dec 2026 08:00:00 GMT"
   },
   {
    "title": "川普宣布加徵100%無煙煤關稅！台灣列15％名單　生效時間、適用對象曝光",
@@ -184,34 +175,34 @@
    "pub": "Mon, 21 Dec 2026 23:50:00 GMT"
   },
   {
+   "title": "美中關稅休戰延長但AI晶片沒休戰 美國出口管制趨嚴將對台廠造成哪些影響？",
+   "src": "財訊",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83bTZ0b1hacWdYQmdnVTk0UHBTN3E0UW9VZGY4SzNhU0hLdlluREJYclF1Z1ZwUi1IbE5KaVgyMjNXOHNrZlI5VXBZY2FpZk9VSnFPMVU3VlhlNC1QOXp3QTlDRm5XRlZ1ckg5SUhYZlJTLV9iREZRMnV6NA?oc=5",
+   "pub": "Thu, 24 Dec 2026 04:27:19 GMT"
+  },
+  {
    "title": "川普宣布「無煙煤」加徵100%關稅　台灣稅率15％",
    "src": "ETtoday新聞雲",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZTXMxY3JlTWxXejhmbFpUY2lDVEU5OHYtekgtZHFrTDRlQ1hEbFNDNGtTSFd4QU0wak1XTU91aVJQVzE5aHFfRDdHa2pnanpaYnl5Tng3a0dVLWNEbUHSAUtBVV95cUxQSW1xQnR3VjlrR2NzdDBTNlFsYkhGa1JZcWE2ZDFsdDdjc3F6NnozcERaTTFHLUlEZEwwOVFQaU1JSkJBcnBrcW0zVnM?oc=5",
    "pub": "Mon, 21 Dec 2026 23:28:00 GMT"
   },
   {
-   "title": "川普宣布對進口無煙煤加徵100%關稅 台灣享15%稅率上限",
-   "src": "Rti 中央廣播電臺",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VaHBYSXptOVpsWHNKcmNwdW9QRTFma3Q3TWRXTjZDWVdyVVRGaFJKcDY4bVgxaWFOQmlDU1BIeUpHR3E3Y0Y1M2stUV80LTlSV2xJV3BuTEU?oc=5",
-   "pub": "Tue, 22 Dec 2026 00:56:15 GMT"
-  },
-  {
-   "title": "川普祭100%無煙煤關稅！台灣等貿易夥伴設15%上限、英國10%",
-   "src": "鉅亨網",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11eFNiTXlmamRWc1dxUmRpNFdZLThQc1NaYks4YktPamxGWXJfb0V4WWI3WEQzV0RiRERJY1FJV1NBWm9NT28zNGJ2UHZDRFk?oc=5",
-   "pub": "Mon, 21 Dec 2026 23:11:27 GMT"
-  },
-  {
-   "title": "美國關稅版圖重洗牌，關稅退稅潮下的台廠權利保衛戰",
-   "src": "TechNews 科技新報",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVDkxcTJlRThEb3hpRkdfcWQwaDRiZVdLTlZvYVVIRVpuSmFMSVZzRVozUHFrVFVmaUVKWDh3VmJIZ2JnUlFGdjRhNHI0bEh4ZDNEcHlMLW1PMGVFWlpvbWp0WTBjNmhQTTBLUFRvU1RMYThfUk44bG1uaVhRc1JYaEZHTzVFVHZOZ1lmSHBrQVlCblJScmxrblR6V2RhN0xQYml2X29IdGI?oc=5",
-   "pub": "Tue, 22 Dec 2026 00:07:25 GMT"
-  },
-  {
    "title": "川普再度點名台積電！揚言「拜關稅所賜」美國很快就能生產全球50%晶片",
    "src": "Yahoo股市",
    "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxONGhCU2RmcVJROTRMTzlrWENWaFJZZDh0RUNsVXBPcUZIZjFGLWdhWXptX1FjLXRZWDhDYUo2eFVaTFVpNXVKUkZCZmlIWTBvVGc4MllzdktFTFdvYlVmdWp3aWR4eFdIbm0xVDlDXzlvdk43Vm5ONmpLaml2OWE0WFk4cU9uMzMtTWZidmJ5dllSWmdEcU5qOEh2RGVlUlgxQlJaTkpNcGp2TWh5eWRLY3hTcEE5WWJ1VndrVlV6M3dfR0pRUWFTemZOX1NXQUtjcnV6eDFrOUZENVNjRDl3SmlsT3BYT3FlQ0tIMW83aHM5V3BndXJ0allsMEFrM0k4d3hTbHF3ZE5WYldTY1kyVGZDMGQ0aERZRHhLMmxUMERsd3hFWVBhYVJUaUNLZnI0XzYzZ2ZRdHdVbV9wZUZWaTlWamh5YW51YzIyMG9BV1BXc0dsbjhWeWllaF9vcmU3TThWUVNCa0FkbS0tUTlGOHp2c290TXhGNk9Rd2pFOUlwYUVSUklGSHNpWng0UjZrOHQ0WFFHRzAwNkdVZTZmNjYzZ3FfVXo4VkkwQkxZSjhnQzg?oc=5",
    "pub": "Wed, 23 Dec 2026 02:01:51 GMT"
+  },
+  {
+   "title": "美進口無煙煤100%關稅明年1月生效 台灣等國上限15%",
+   "src": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CWEw0V2xZeWdYMm5PUjhuUFNzb0xNX1VSdS1KbUFsM2VWX185OEc3a2FPRTRYWU5tdmMzVl9iVTU5d1NqRlNubVQtUk9sZW1JZWRfVjJjbjV4M0NlOG9n?oc=5",
+   "pub": "Tue, 22 Dec 2026 05:37:00 GMT"
+  },
+  {
+   "title": "反制美晶片法案 中國半導體協會建議制裁美國企業",
+   "src": "自由財經",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94WlJxRGE3eXNXeVRRRWdBUTJTYk5tS3JaQWdMUVJDTW1wQjBQTWt3bXg3T1R5cU10alN5MEVmV1FxTUljQVlxV2s2SG1Td0xHaGpxYUcycUlYY3p2NXdr0gFkQVVfeXFMUHJ5RnFfQThnckV6VXotazlOWnRZc2c0Zy1VZmFYU1lxRDhqN1g3NTBRekJsUWl2SHhzdkdHMVMzZmZJVm0xcWUyTlZ0M2VUd2IxUkhtcGs0R2xDU19RTXpyRTVqag?oc=5",
+   "pub": "Wed, 23 Dec 2026 04:54:12 GMT"
   }
  ]
 }

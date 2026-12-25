@@ -1,81 +1,9 @@
 {
- "updated": "2026-12-25T07:10+08:00",
+ "updated": "2026-12-26T07:00+08:00",
  "ff": [
   "thisweek.json"
  ],
  "events": [
-  {
-   "t": "2026-12-23T21:30+08:00",
-   "c": "CAD",
-   "i": "High",
-   "n": "GDP m/m",
-   "en": "GDP m/m",
-   "f": "0.2%",
-   "p": "-0.3%"
-  },
-  {
-   "t": "2026-12-23T21:30+08:00",
-   "c": "USD",
-   "i": "High",
-   "n": "核心 PCE 物價月率",
-   "en": "Core PCE Price Index m/m",
-   "f": "0.2%",
-   "p": "0.3%"
-  },
-  {
-   "t": "2026-12-23T21:30+08:00",
-   "c": "USD",
-   "i": "High",
-   "n": "GDP 季率終值",
-   "en": "Final GDP q/q",
-   "f": "4.3%",
-   "p": "4.3%"
-  },
-  {
-   "t": "2026-12-23T21:30+08:00",
-   "c": "USD",
-   "i": "Medium",
-   "n": "Final GDP Price Index q/q",
-   "en": "Final GDP Price Index q/q",
-   "f": "1.9%",
-   "p": "1.9%"
-  },
-  {
-   "t": "2026-12-23T21:30+08:00",
-   "c": "USD",
-   "i": "Low",
-   "n": "初請失業金人數",
-   "en": "Unemployment Claims",
-   "f": "190K",
-   "p": "181K"
-  },
-  {
-   "t": "2026-12-23T23:30+08:00",
-   "c": "USD",
-   "i": "Low",
-   "n": "EIA 原油庫存",
-   "en": "Crude Oil Inventories",
-   "f": "-0.9M",
-   "p": "-2.1M"
-  },
-  {
-   "t": "2026-12-24T11:44+08:00",
-   "c": "JPY",
-   "i": "High",
-   "n": "BOJ Gov Ueda 講話",
-   "en": "BOJ Gov Ueda Speaks",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-24T15:02+08:00",
-   "c": "EUR",
-   "i": "Holiday",
-   "n": "German Bank Holiday",
-   "en": "German Bank Holiday",
-   "f": "",
-   "p": ""
-  },
   {
    "t": "2026-12-25T07:30+08:00",
    "c": "JPY",
@@ -136,7 +64,7 @@
    "title": "進口無煙煤衝擊國安！川普宣布加徵100%關稅、台灣稅率有15%上限",
    "src": "Yahoo股市",
    "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNWWQxU1dtT0gxZGpwbFNnWmYwVDhjRXRqYXJGY1lSZEZheHlQbER6dG04bFlIQXlwNm8wcVI3Vk9pRnRvYnJGZmw2LWllUjdrb2RWM2VmUDZXTmdXX2pRVnFzbEl0N2JwZHlpdDA5YklxSzU2S0xzRzdleVpSQWJWTU43WG96WTBRY3l3OG5mVjE2NXQ4Zl9kUVpsMlRTSjhmcEYzbWNQMkZvZFpLanV3eko5WGdmeEVJRU53U2pEV3BGNlI2cjVOZl9OSURrUENFeFdlTDRIUUI1TS1URnFZdFhpVTEtckJiWmR0TFlDNld5a0lRc3ZpVnBXYW94NHkzbHd6RHN1ZjROWmpJNUhLcVpkNW5WSnBIaEhTT2JVRXFnQ25LbDRya1Z1TW14STJFblUydkxNVXg5NFp3Q0Q5VlR0QmpvNHpXMXgtOWs1SDVmVXhmc3cyNzNZVjVqUnJESThmOVdkcWRWX3EtUzdwQko1ZzJZYlhsNWZQaHVJNXBaSTRacVFB?oc=5",
-   "pub": "Tue, 22 Dec 2026 07:26:20 GMT"
+   "pub": "Tue, 22 Dec 2026 07:18:00 GMT"
   },
   {
    "title": "川普：美中貿易休戰延長6個月避免關稅局勢升級| 國際",
@@ -151,22 +79,34 @@
    "pub": "Tue, 22 Dec 2026 00:47:47 GMT"
   },
   {
-   "title": "美商務部長赴國會談輝達案 聽證會發言重點一次看",
-   "src": "公視新聞",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFAySlJBRmVQQ25IWWZEeTlCUUpxMFg3YUg1d2thTkRzeEpldGZIdVBlcDR5VHNqbnZxYzZyN1VDNGNhY0hSc0VrSEpCNEhRZTQ?oc=5",
-   "pub": "Fri, 18 Dec 2026 06:03:54 GMT"
-  },
-  {
-   "title": "美對進口無煙煤徵100％關稅 台灣稅率上限15％",
-   "src": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TWF9tcVNpVTFHX0VGMTRSS3ByOE1ZeGFXRkNKT28xTjYyb0RiTkVkWGhGSFhKQ05aX0dMRHVSOC1yQXlPSEYydGR6ZnZTc2NRelZWbE5uck0zdng2TmNJ?oc=5",
-   "pub": "Tue, 22 Dec 2026 19:00:00 GMT"
-  },
-  {
    "title": "墨國拚減免關稅 打台灣 AI 伺服器供應鏈主意 牽動廣達、鴻海等後市",
    "src": "經濟日報",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jTldOMVdlYjVPMk9OcS1mcUhQLTFnSlpELW1tSnBZVXo4RVN6Y2piZXYwOGlicUhleUFIV010emJuTktBM0JaS1BlLXNPSDFvQUh0Q3g4RTBHZ9IBX0FVX3lxTE44Skd2d1lxdkVGRUQwZDFxM1NNalBJZnprWC1YZHd4dWRXbTMweDB1WlVyanNNTVpIMkZ1VFJZektqcFpvNWFsY24xcWxySHFKNU9mbXZuMTkwNVFvQU1F?oc=5",
-   "pub": "Wed, 23 Dec 2026 08:00:00 GMT"
+   "pub": "Thu, 24 Dec 2026 08:00:00 GMT"
+  },
+  {
+   "title": "美國專欄 - 美中關稅戰暫緩難解科技對抗",
+   "src": "RFI",
+   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPdUdyZDBmeGc3bUtFM2pWUUx6S3BDWHlmdm5pNEc2S1FucXdzTG5ZWm5UVHBoUFBlX0Y1cVRycUVxcGo5bWktZkxwSDhPQlRCd0kwb243NWZDTXJVbWQ4VWRSRkZ1XzZRV1NsVFRIcDVLOFM1blZKaU9SR2FXLW1WS0JZYzJ3R3RtOGlORk0yTS1jTFJPWThwLWwxTmhKZ2hKUk1wb2tib1ZPdDBhTE84RnN1ZVB4eDZENVIwc3FZRElBbjJGT2JFYlRnZXBXZ19hTUtyUzhTWHVQNmhvNks4THJJRGxJUHFxX0FKX09VdWZ5Mlg0VHdXZEpha1E5di0tck4yajB3cWYxckJQZExvblp2WVM2bkVWR3FGdWpJWVpHSFVHLXdUdFdFWnpfLXNwZWNxOWE5c0VULXgzbW1semYtZlY?oc=5",
+   "pub": "Fri, 25 Dec 2026 10:55:24 GMT"
+  },
+  {
+   "title": "川普再出手！美國對進口無煙煤課徵100%關稅 台灣上限15% - 頭條新聞 - 新聞",
+   "src": "MoneyDJ理財網",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdFkzbkNjckhFUzFuQlJ3djE5cFdKSzBvVl9WNFowSGRwRk1fWEc1THd0RW1XZUxFZnZBeU1GWTdYQnJWWjcwY0J3TFBDa0VSdmd6bktDRVg3czdCeFk3YldzVlVNODhHQVlPMEU2ZTBNZklfVHJtMzFqcjh2UWROcDFBenNlemFXd1JrcHhJQVZhQQ?oc=5",
+   "pub": "Tue, 22 Dec 2026 02:17:00 GMT"
+  },
+  {
+   "title": "川普宣布「無煙煤」加徵100％關稅台灣稅率15％ 這時生效- 國際",
+   "src": "工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HZDZYZmROWlVwc1RoTnBzdkgxc2pxM1kzaTdRQmo2NDJUSkFxM2pTcHdYNl9PNzBHWGszWkg1SEdKajk1R3I5YVFYc1M0TEdlaVhWZE1YVE91Mm9ScEpr?oc=5",
+   "pub": "Tue, 22 Dec 2026 01:55:00 GMT"
+  },
+  {
+   "title": "美進口無煙煤 100% 關稅明年 1 月生效，台灣等國上限 15%",
+   "src": "TechNews 科技新報",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56b2Z4cVE0cmhCekJ5SVRhZzFya1gyMWNOOG9xM0NEMDNJN2lZbkktTVkyMllGV0lFVUY2d2E3U0cwNk5NWDJNeThjRXVpWF8xTmNQRGRzRTR5bWdrQ19OcWNncWZWRnRhTERxMnRJQzVjQUNHYlZ5c2p3OA?oc=5",
+   "pub": "Tue, 22 Dec 2026 08:47:05 GMT"
   },
   {
    "title": "川普宣布加徵100%無煙煤關稅！台灣列15％名單　生效時間、適用對象曝光",
@@ -175,34 +115,22 @@
    "pub": "Mon, 21 Dec 2026 23:50:00 GMT"
   },
   {
+   "title": "川普宣布對進口無煙煤加徵100%關稅 台灣享15%稅率上限",
+   "src": "Rti 中央廣播電臺",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VaHBYSXptOVpsWHNKcmNwdW9QRTFma3Q3TWRXTjZDWVdyVVRGaFJKcDY4bVgxaWFOQmlDU1BIeUpHR3E3Y0Y1M2stUV80LTlSV2xJV3BuTEU?oc=5",
+   "pub": "Tue, 22 Dec 2026 00:56:15 GMT"
+  },
+  {
    "title": "美中關稅休戰延長但AI晶片沒休戰 美國出口管制趨嚴將對台廠造成哪些影響？",
    "src": "財訊",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83bTZ0b1hacWdYQmdnVTk0UHBTN3E0UW9VZGY4SzNhU0hLdlluREJYclF1Z1ZwUi1IbE5KaVgyMjNXOHNrZlI5VXBZY2FpZk9VSnFPMVU3VlhlNC1QOXp3QTlDRm5XRlZ1ckg5SUhYZlJTLV9iREZRMnV6NA?oc=5",
    "pub": "Thu, 24 Dec 2026 04:27:19 GMT"
   },
   {
-   "title": "川普宣布「無煙煤」加徵100%關稅　台灣稅率15％",
-   "src": "ETtoday新聞雲",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZTXMxY3JlTWxXejhmbFpUY2lDVEU5OHYtekgtZHFrTDRlQ1hEbFNDNGtTSFd4QU0wak1XTU91aVJQVzE5aHFfRDdHa2pnanpaYnl5Tng3a0dVLWNEbUHSAUtBVV95cUxQSW1xQnR3VjlrR2NzdDBTNlFsYkhGa1JZcWE2ZDFsdDdjc3F6NnozcERaTTFHLUlEZEwwOVFQaU1JSkJBcnBrcW0zVnM?oc=5",
-   "pub": "Mon, 21 Dec 2026 23:28:00 GMT"
-  },
-  {
-   "title": "川普再度點名台積電！揚言「拜關稅所賜」美國很快就能生產全球50%晶片",
-   "src": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMiswNBVV95cUxONGhCU2RmcVJROTRMTzlrWENWaFJZZDh0RUNsVXBPcUZIZjFGLWdhWXptX1FjLXRZWDhDYUo2eFVaTFVpNXVKUkZCZmlIWTBvVGc4MllzdktFTFdvYlVmdWp3aWR4eFdIbm0xVDlDXzlvdk43Vm5ONmpLaml2OWE0WFk4cU9uMzMtTWZidmJ5dllSWmdEcU5qOEh2RGVlUlgxQlJaTkpNcGp2TWh5eWRLY3hTcEE5WWJ1VndrVlV6M3dfR0pRUWFTemZOX1NXQUtjcnV6eDFrOUZENVNjRDl3SmlsT3BYT3FlQ0tIMW83aHM5V3BndXJ0allsMEFrM0k4d3hTbHF3ZE5WYldTY1kyVGZDMGQ0aERZRHhLMmxUMERsd3hFWVBhYVJUaUNLZnI0XzYzZ2ZRdHdVbV9wZUZWaTlWamh5YW51YzIyMG9BV1BXc0dsbjhWeWllaF9vcmU3TThWUVNCa0FkbS0tUTlGOHp2c290TXhGNk9Rd2pFOUlwYUVSUklGSHNpWng0UjZrOHQ0WFFHRzAwNkdVZTZmNjYzZ3FfVXo4VkkwQkxZSjhnQzg?oc=5",
-   "pub": "Wed, 23 Dec 2026 02:01:51 GMT"
-  },
-  {
-   "title": "美進口無煙煤100%關稅明年1月生效 台灣等國上限15%",
-   "src": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1CWEw0V2xZeWdYMm5PUjhuUFNzb0xNX1VSdS1KbUFsM2VWX185OEc3a2FPRTRYWU5tdmMzVl9iVTU5d1NqRlNubVQtUk9sZW1JZWRfVjJjbjV4M0NlOG9n?oc=5",
-   "pub": "Tue, 22 Dec 2026 05:37:00 GMT"
-  },
-  {
-   "title": "反制美晶片法案 中國半導體協會建議制裁美國企業",
-   "src": "自由財經",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94WlJxRGE3eXNXeVRRRWdBUTJTYk5tS3JaQWdMUVJDTW1wQjBQTWt3bXg3T1R5cU10alN5MEVmV1FxTUljQVlxV2s2SG1Td0xHaGpxYUcycUlYY3p2NXdr0gFkQVVfeXFMUHJ5RnFfQThnckV6VXotazlOWnRZc2c0Zy1VZmFYU1lxRDhqN1g3NTBRekJsUWl2SHhzdkdHMVMzZmZJVm0xcWUyTlZ0M2VUd2IxUkhtcGs0R2xDU19RTXpyRTVqag?oc=5",
-   "pub": "Wed, 23 Dec 2026 04:54:12 GMT"
+   "title": "川普關稅又來了！美國對進口無煙煤額外加徵100%關稅，台灣等貿易夥伴合計上限15% | 國際中心 | 新聞",
+   "src": "風傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOVlhFTGhlaXVwdG1EMjdWVVZBR3lHRkJ3alZubnBsOE5RTUhkNWlLWVZuc25CQ0pfaXBCazY2dkI0cWR2aWFUcmV4U2o5Zw?oc=5",
+   "pub": "Tue, 22 Dec 2026 08:37:00 GMT"
   }
  ]
 }

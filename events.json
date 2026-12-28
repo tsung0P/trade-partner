@@ -1,47 +1,11 @@
 {
- "updated": "2026-12-26T07:00+08:00",
+ "updated": "2026-12-29T07:09+08:00",
  "ff": [
   "thisweek.json"
  ],
  "events": [
   {
-   "t": "2026-12-25T07:30+08:00",
-   "c": "JPY",
-   "i": "Medium",
-   "n": "Tokyo Core CPI y/y",
-   "en": "Tokyo Core CPI y/y",
-   "f": "3.2%",
-   "p": "2.9%"
-  },
-  {
-   "t": "2026-12-25T15:01+08:00",
-   "c": "EUR",
-   "i": "Holiday",
-   "n": "French Bank Holiday",
-   "en": "French Bank Holiday",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-25T15:02+08:00",
-   "c": "EUR",
-   "i": "Holiday",
-   "n": "German Bank Holiday",
-   "en": "German Bank Holiday",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-25T15:03+08:00",
-   "c": "EUR",
-   "i": "Holiday",
-   "n": "Italian Bank Holiday",
-   "en": "Italian Bank Holiday",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-25T16:00+08:00",
+   "t": "2026-12-28T16:00+08:00",
    "c": "GBP",
    "i": "Holiday",
    "n": "休市",
@@ -50,7 +14,115 @@
    "p": ""
   },
   {
-   "t": "2026-12-25T21:00+08:00",
+   "t": "2026-12-28T22:30+08:00",
+   "c": "USD",
+   "i": "Medium",
+   "n": "President Trump 講話",
+   "en": "President Trump Speaks",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-30T23:30+08:00",
+   "c": "USD",
+   "i": "Low",
+   "n": "EIA 原油庫存",
+   "en": "Crude Oil Inventories",
+   "f": "",
+   "p": "0.8M"
+  },
+  {
+   "t": "2026-12-31T03:00+08:00",
+   "c": "USD",
+   "i": "High",
+   "n": "FOMC 會議紀要",
+   "en": "FOMC Meeting Minutes",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-31T08:00+08:00",
+   "c": "JPY",
+   "i": "Holiday",
+   "n": "休市",
+   "en": "Bank Holiday",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-31T15:02+08:00",
+   "c": "EUR",
+   "i": "Holiday",
+   "n": "German Bank Holiday",
+   "en": "German Bank Holiday",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2026-12-31T21:30+08:00",
+   "c": "USD",
+   "i": "Low",
+   "n": "初請失業金人數",
+   "en": "Unemployment Claims",
+   "f": "188K",
+   "p": "181K"
+  },
+  {
+   "t": "2027-01-01T08:00+08:00",
+   "c": "JPY",
+   "i": "Holiday",
+   "n": "休市",
+   "en": "Bank Holiday",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2027-01-01T08:01+08:00",
+   "c": "CNY",
+   "i": "Holiday",
+   "n": "休市",
+   "en": "Bank Holiday",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2027-01-01T15:01+08:00",
+   "c": "EUR",
+   "i": "Holiday",
+   "n": "French Bank Holiday",
+   "en": "French Bank Holiday",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2027-01-01T15:02+08:00",
+   "c": "EUR",
+   "i": "Holiday",
+   "n": "German Bank Holiday",
+   "en": "German Bank Holiday",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2027-01-01T15:03+08:00",
+   "c": "EUR",
+   "i": "Holiday",
+   "n": "Italian Bank Holiday",
+   "en": "Italian Bank Holiday",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2027-01-01T16:00+08:00",
+   "c": "GBP",
+   "i": "Holiday",
+   "n": "休市",
+   "en": "Bank Holiday",
+   "f": "",
+   "p": ""
+  },
+  {
+   "t": "2027-01-01T21:00+08:00",
    "c": "USD",
    "i": "Holiday",
    "n": "休市",
@@ -61,28 +133,16 @@
  ],
  "news": [
   {
-   "title": "進口無煙煤衝擊國安！川普宣布加徵100%關稅、台灣稅率有15%上限",
-   "src": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMihwNBVV95cUxNWWQxU1dtT0gxZGpwbFNnWmYwVDhjRXRqYXJGY1lSZEZheHlQbER6dG04bFlIQXlwNm8wcVI3Vk9pRnRvYnJGZmw2LWllUjdrb2RWM2VmUDZXTmdXX2pRVnFzbEl0N2JwZHlpdDA5YklxSzU2S0xzRzdleVpSQWJWTU43WG96WTBRY3l3OG5mVjE2NXQ4Zl9kUVpsMlRTSjhmcEYzbWNQMkZvZFpLanV3eko5WGdmeEVJRU53U2pEV3BGNlI2cjVOZl9OSURrUENFeFdlTDRIUUI1TS1URnFZdFhpVTEtckJiWmR0TFlDNld5a0lRc3ZpVnBXYW94NHkzbHd6RHN1ZjROWmpJNUhLcVpkNW5WSnBIaEhTT2JVRXFnQ25LbDRya1Z1TW14STJFblUydkxNVXg5NFp3Q0Q5VlR0QmpvNHpXMXgtOWs1SDVmVXhmc3cyNzNZVjVqUnJESThmOVdkcWRWX3EtUzdwQko1ZzJZYlhsNWZQaHVJNXBaSTRacVFB?oc=5",
-   "pub": "Tue, 22 Dec 2026 07:18:00 GMT"
-  },
-  {
-   "title": "川普：美中貿易休戰延長6個月避免關稅局勢升級| 國際",
-   "src": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Cc2hxMUVDd3YxZldUSTV6cV8yUlF4OWZCM0VBcENmeFhzX2s2N2hFamh0N2lHWktIdkVmblhYQ0N1eHp4S05BdUdaN1pLT1E4NFNsRXJxQmplV1h5N3lR?oc=5",
-   "pub": "Thu, 24 Dec 2026 00:13:00 GMT"
-  },
-  {
    "title": "川普宣佈對無煙煤加徵100％進口關稅 台灣等夥伴享15％上限",
    "src": "自由財經",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nbFpvMWRJUGpZdWNSeWFUeEhCTnF6YXBfMW5yRlk5djZmaS13MGY1MFY4ZVZZTWtVSXpydkJSRkptQ3VqUEViSS0tbmtReksxSW1ZODFlR25kX2RFYnFJ0gFkQVVfeXFMTWZaT3psc1M0cUFDc1pGN2FXYkpQWVppTnBjOExtcXZFV0ROVlU3cWRDRHRRdkN0Zm5iN2VFYkE5SUkyUEltNjVXOTV2V2VjbDI0M3Y5aGg5NkZKWVdJUklFamdLWg?oc=5",
    "pub": "Tue, 22 Dec 2026 00:47:47 GMT"
   },
   {
-   "title": "墨國拚減免關稅 打台灣 AI 伺服器供應鏈主意 牽動廣達、鴻海等後市",
+   "title": "川普關稅副作用浮現 歐洲築貿易高牆擋美企財路",
    "src": "經濟日報",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jTldOMVdlYjVPMk9OcS1mcUhQLTFnSlpELW1tSnBZVXo4RVN6Y2piZXYwOGlicUhleUFIV010emJuTktBM0JaS1BlLXNPSDFvQUh0Q3g4RTBHZ9IBX0FVX3lxTE44Skd2d1lxdkVGRUQwZDFxM1NNalBJZnprWC1YZHd4dWRXbTMweDB1WlVyanNNTVpIMkZ1VFJZektqcFpvNWFsY24xcWxySHFKNU9mbXZuMTkwNVFvQU1F?oc=5",
-   "pub": "Thu, 24 Dec 2026 08:00:00 GMT"
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA0M0tvTENSa182bnJzVnFUVVo4VUNOU1J3RjVnVDdvZ0tqWmtzc28yU2FibVNjTHo2TU5SbWlZV1VTV3gxMDFYaGtiZ0VhMTE3QlVtcXlkZ0x4d9IBX0FVX3lxTFA5ME9OUWZhRXRuQjVxVmw4MDFuLWV6RlZ3RmpWS0RSQVJqV1drU1F0WGRrOVJsVzFpbGxGSU5adEFBYlBheG5HbnoyaTN0d1VHMkk5bWtBR2I2M2FsYl8w?oc=5",
+   "pub": "Mon, 28 Dec 2026 18:50:02 GMT"
   },
   {
    "title": "美國專欄 - 美中關稅戰暫緩難解科技對抗",
@@ -91,46 +151,58 @@
    "pub": "Fri, 25 Dec 2026 10:55:24 GMT"
   },
   {
-   "title": "川普再出手！美國對進口無煙煤課徵100%關稅 台灣上限15% - 頭條新聞 - 新聞",
-   "src": "MoneyDJ理財網",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdFkzbkNjckhFUzFuQlJ3djE5cFdKSzBvVl9WNFowSGRwRk1fWEc1THd0RW1XZUxFZnZBeU1GWTdYQnJWWjcwY0J3TFBDa0VSdmd6bktDRVg3czdCeFk3YldzVlVNODhHQVlPMEU2ZTBNZklfVHJtMzFqcjh2UWROcDFBenNlemFXd1JrcHhJQVZhQQ?oc=5",
-   "pub": "Tue, 22 Dec 2026 02:17:00 GMT"
-  },
-  {
-   "title": "川普宣布「無煙煤」加徵100％關稅台灣稅率15％ 這時生效- 國際",
-   "src": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HZDZYZmROWlVwc1RoTnBzdkgxc2pxM1kzaTdRQmo2NDJUSkFxM2pTcHdYNl9PNzBHWGszWkg1SEdKajk1R3I5YVFYc1M0TEdlaVhWZE1YVE91Mm9ScEpr?oc=5",
-   "pub": "Tue, 22 Dec 2026 01:55:00 GMT"
-  },
-  {
-   "title": "美進口無煙煤 100% 關稅明年 1 月生效，台灣等國上限 15%",
-   "src": "TechNews 科技新報",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56b2Z4cVE0cmhCekJ5SVRhZzFya1gyMWNOOG9xM0NEMDNJN2lZbkktTVkyMllGV0lFVUY2d2E3U0cwNk5NWDJNeThjRXVpWF8xTmNQRGRzRTR5bWdrQ19OcWNncWZWRnRhTERxMnRJQzVjQUNHYlZ5c2p3OA?oc=5",
-   "pub": "Tue, 22 Dec 2026 08:47:05 GMT"
-  },
-  {
    "title": "川普宣布加徵100%無煙煤關稅！台灣列15％名單　生效時間、適用對象曝光",
    "src": "三立新聞",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9mOVExdVdXV2cta1lNUEo4cHpDNXNUU0dpU0xOdEQ2M3lNUVprU2xHanRVWXdReVBBZm5yVk5aVXR6N1ZRRFpvcdIBTEFVX3lxTE1ySkRyY0x1ZTJwR1Npcm9lRVk0bFIzTV85UXo2c1hNQ3F4NHFmTUEzNFBkMXQ0el9sc0xpRzBpVnpqRVJVOVZ3d1MxVFE?oc=5",
    "pub": "Mon, 21 Dec 2026 23:50:00 GMT"
   },
   {
-   "title": "川普宣布對進口無煙煤加徵100%關稅 台灣享15%稅率上限",
-   "src": "Rti 中央廣播電臺",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9VaHBYSXptOVpsWHNKcmNwdW9QRTFma3Q3TWRXTjZDWVdyVVRGaFJKcDY4bVgxaWFOQmlDU1BIeUpHR3E3Y0Y1M2stUV80LTlSV2xJV3BuTEU?oc=5",
-   "pub": "Tue, 22 Dec 2026 00:56:15 GMT"
+   "title": "伊朗諷刺美國直接談判提議：不談制裁和封鎖，算什麼外交？",
+   "src": "群益期貨",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM05ST2gxdHdOZHF4Q0RUZlMzbEVhVllYRUNWQUxfWFhBXzhuQXNQQ1FvVm1Qc2lCenFqM3MyenI3TFFYNXpnTTNNWUIyTFRuNUR3NEFMejl1NXo0dHVvbThzQW1ja1Vzd3lxSndGVUMtSV9qM3ZPZ3ZOSmtuTUFRMFNEYWNkVnl3LWxiQ0ZUNA?oc=5",
+   "pub": "Mon, 28 Dec 2026 11:43:03 GMT"
   },
   {
-   "title": "美中關稅休戰延長但AI晶片沒休戰 美國出口管制趨嚴將對台廠造成哪些影響？",
-   "src": "財訊",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE83bTZ0b1hacWdYQmdnVTk0UHBTN3E0UW9VZGY4SzNhU0hLdlluREJYclF1Z1ZwUi1IbE5KaVgyMjNXOHNrZlI5VXBZY2FpZk9VSnFPMVU3VlhlNC1QOXp3QTlDRm5XRlZ1ckg5SUhYZlJTLV9iREZRMnV6NA?oc=5",
-   "pub": "Thu, 24 Dec 2026 04:27:19 GMT"
+   "title": "美國關稅退款破千億美元 聯準會調查僅16%企業降價回饋 - 商傳媒",
+   "src": "SUN MEDIA",
+   "link": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNcXR3RTRBWG5JbjhLcnFSX2ZxcEdZWW1qanlkUVpEcnBZQ1R3LXhfNXhXRjFxN0RnS0I2RUlIYlp6LUlYdlVVWk5KVGc1TDZPbjBuUEsyell2eEItQVhPUXFSWWRtM05SLTJ0QnNIbmRfOGYyaHdjcWhSeHhmRU55UGcyQVVQUkExaVVxV2Z4cTZuMTFhYWJ1VUF2eEtyZE5jR3A2eHFOOEF6YUZnV3NlSTVYNVoydHR0R2dLNDJsUGkzXzRHTHNrN2xSVmdHcUQwaXhMSlA0aEtEby1QZWlLUnI5SW1jY0FpS1VaeDhIZEtQeGRPeDQxTDM5QXdlZW1ULVcxdWdFdjMtYmlCWVhvVlFBR3pFVlVQSlZhakdiYVRqVFJjenZRWmJHX09EWnFLVno2dVg1NEFFTV83VFQwS3hzNlR1bVlNdnlzU0szeDZWYW5teTZGdjIyTFlkWHA1bk5WMTBIUTllU1E2bVEtd0FFRmN0M1Y5X1BBZ0Nn?oc=5",
+   "pub": "Mon, 28 Dec 2026 00:21:32 GMT"
   },
   {
-   "title": "川普關稅又來了！美國對進口無煙煤額外加徵100%關稅，台灣等貿易夥伴合計上限15% | 國際中心 | 新聞",
-   "src": "風傳媒",
-   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBOVlhFTGhlaXVwdG1EMjdWVVZBR3lHRkJ3alZubnBsOE5RTUhkNWlLWVZuc25CQ0pfaXBCazY2dkI0cWR2aWFUcmV4U2o5Zw?oc=5",
-   "pub": "Tue, 22 Dec 2026 08:37:00 GMT"
+   "title": "川普簽署100%無煙煤關稅！保護美國國內煤礦業",
+   "src": "鉅亨網",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA1dHl2N2YwS2FGZmItZHVwNjJFQWltQm5SZXhWQXBMTmVQd2ZKa1I1dVc5NGdTLWZXZGQ3cVlTSEtCR2UxcDlKM3VSc1RveWs?oc=5",
+   "pub": "Fri, 25 Dec 2026 08:06:18 GMT"
+  },
+  {
+   "title": "川普宣布「無煙煤」加徵100%關稅　台灣稅率15％",
+   "src": "ETtoday新聞雲",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZTXMxY3JlTWxXejhmbFpUY2lDVEU5OHYtekgtZHFrTDRlQ1hEbFNDNGtTSFd4QU0wak1XTU91aVJQVzE5aHFfRDdHa2pnanpaYnl5Tng3a0dVLWNEbUHSAUtBVV95cUxQSW1xQnR3VjlrR2NzdDBTNlFsYkhGa1JZcWE2ZDFsdDdjc3F6NnozcERaTTFHLUlEZEwwOVFQaU1JSkJBcnBrcW0zVnM?oc=5",
+   "pub": "Mon, 21 Dec 2026 23:28:00 GMT"
+  },
+  {
+   "title": "美中貿易休兵再延半年！川普承諾關稅不再升級 AI晶片禁令成變數",
+   "src": "AASTOCKS.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR3E2ZEZmZ05uQXFkdkV3eFpQOWhSRzBxQzRkWk8zS1JkWUVyMmlDMl9BZEp6cHozbi02aklFQVBubkhnd1NGZlZQMHRjU1JWZWxFWG1ITWpJLXU1WXRTY2R2aEgwUThIV2pBZk1xSEtzR1JYODlMdC1rWHBVWG1iVlNvOUVJSEhn?oc=5",
+   "pub": "Wed, 23 Dec 2026 22:06:00 GMT"
+  },
+  {
+   "title": "財經一週：美國通膨警訊再起、美中關稅休戰半年、日本新年度預算創新高",
+   "src": "天下雜誌",
+   "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9vSGFJbGlNREJpR0dNX2JMVEQxa29GdVRMRk1aMmViX0s2RkR0SjJXS3dYM1JBcnJNbGowR3VSMzhQZ0p4R3dMSDMybHJrQQ?oc=5",
+   "pub": "Thu, 24 Dec 2026 16:02:00 GMT"
+  },
+  {
+   "title": "就職在即 台灣22名新任縣市長有哪些？",
+   "src": "www.hkcna.hk",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWZjlWWGhrSVpFZWJZeThVdFF4cEsyUTI0RkQ2NjFWUTh5SVhrSmk0U1lUeTdTM2g4N25ycXh3R0Z3VE1COFZOQktHMEsxbFZ0MDlVNE1YQ2k5RmFoUXh0WFM3Mkh0WVpYQm40eU9SYw?oc=5",
+   "pub": "Thu, 24 Dec 2026 09:55:00 GMT"
+  },
+  {
+   "title": "關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場",
+   "src": "Yahoo股市",
+   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOVEVBODlIM1lSX2drbWVjRlljcnV4enY2MWpLM3Z0SGdXSVF4MFdPczZuWmIxVVVZR1BCQWNnMkJaejZXdmlJVEhfZmdVV2RvNzdlWmF2YnQwYXB1ZnRVQ2ROczBBTTNYQ0tYUFpqeUVIUmg4NFpaZjZxWTFuTmRGQThBWGY2MTlpZUhNNVJBbGNPWkxLNU9wZ1ZZZmZkM3BoY3pNZFMwa1A5MHIyMzRIU0dVTTBBSk9ZaEtRUE1ZcFpqWUJMdkJib0hpU0hDTjJ4MWdPZFU3OHlicXcwLUU4OFMzWk5PaDhwbTB6NTNNTzNqSmpTSmt1a3pIejFxMUJoZWJ2UlhxQ1Rhc192eldld2tqWUt1WU9OZEEwbTNWRlNrdG5PYk5aUHhhbUZWWHJlQW9YSjhaWTBGcGFsRFBOLTF1d3ByQVJ3bjhUR0E3NGVqenBWT0taYnNZN1dmUW5lZVc5Vk1yalVJSmhaQW03VnM2M1hnejlQOFJqM1EtZlA4RnA4WnVCODR0NHJodnQ0TVlmekp4YmxZRkgyVTBGUS1ZclB4S1pDU3VQMlhn?oc=5",
+   "pub": "Fri, 25 Dec 2026 11:23:38 GMT"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:55+08:00",
+ "updated": "2026-12-31T10:56+08:00",
  "ff": [
   "thisweek.json"
  ],
@@ -115,12 +115,6 @@
  ],
  "news": [
   {
-   "title": "川普：美中貿易休戰延長6個月避免關稅局勢升級| 國際",
-   "src": "中央社 CNA",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Cc2hxMUVDd3YxZldUSTV6cV8yUlF4OWZCM0VBcENmeFhzX2s2N2hFamh0N2lHWktIdkVmblhYQ0N1eHp4S05BdUdaN1pLT1E4NFNsRXJxQmplV1h5N3lR?oc=5",
-   "pub": "Thu, 24 Dec 2026 00:13:00 GMT"
-  },
-  {
    "title": "川普關稅倒數！加拿大汽車恐遭課50%重稅 全北美車廠恐停擺",
    "src": "鉅亨網",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtTzFsQ2FfbkRXTUZvWXNsU182WUZkSzRiSWRrWW1hVjNXQ2VZTl9EZW1Hc1oxUEJUY3NBeVFSMzJ4bjNvZnFITFBSSQ?oc=5",
@@ -145,16 +139,34 @@
    "pub": "Tue, 29 Dec 2026 00:44:00 GMT"
   },
   {
-   "title": "美國專欄 - 美中關稅戰暫緩難解科技對抗",
-   "src": "RFI",
-   "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxPdUdyZDBmeGc3bUtFM2pWUUx6S3BDWHlmdm5pNEc2S1FucXdzTG5ZWm5UVHBoUFBlX0Y1cVRycUVxcGo5bWktZkxwSDhPQlRCd0kwb243NWZDTXJVbWQ4VWRSRkZ1XzZRV1NsVFRIcDVLOFM1blZKaU9SR2FXLW1WS0JZYzJ3R3RtOGlORk0yTS1jTFJPWThwLWwxTmhKZ2hKUk1wb2tib1ZPdDBhTE84RnN1ZVB4eDZENVIwc3FZRElBbjJGT2JFYlRnZXBXZ19hTUtyUzhTWHVQNmhvNks4THJJRGxJUHFxX0FKX09VdWZ5Mlg0VHdXZEpha1E5di0tck4yajB3cWYxckJQZExvblp2WVM2bkVWR3FGdWpJWVpHSFVHLXdUdFdFWnpfLXNwZWNxOWE5c0VULXgzbW1semYtZlY?oc=5",
-   "pub": "Fri, 25 Dec 2026 10:55:24 GMT"
+   "title": "美國將對加拿大產汽車、零組件關稅將調高至50% 業界憂兩敗俱傷",
+   "src": "信傳媒",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xT2NCMmlPdEJYMDNFcHFQR01zV19PNlc2QzQzaWxqWGY2Tmc3UW5wMXdZa1prOENBOV9ENkN2NE9QYmxfSzNteXdoOE1Wc091dmZmV3h2NUJRdw?oc=5",
+   "pub": "Tue, 29 Dec 2026 07:25:11 GMT"
   },
   {
-   "title": "「這不是商務部長的工作」：盧特尼克為輝達晶片案怪罪誰？｜Whatsnew",
-   "src": "端傳媒Initium Media",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNOVNzYzVnLXJxVG1fUDl2VkRiVmd4ZEhCVEZ5eVItZzNxc1JBWldpdFF3UlkyMHBsSGJSZGV5Ymd4MURENUdXeXl2TC1GUkJuNkx4ZGdpX0VXaVdmSTVDMFppUi0zOE9FMW9nVjYwRVJBaUpSeE9IYTlqYVRSRUJkcVdwWkxCZUtuVGpV?oc=5",
-   "pub": "Wed, 23 Dec 2026 07:18:45 GMT"
+   "title": "川普關稅讓「中國加一」變「中國繞一」！從原產地漏洞到零組件課稅，去中國化到底有多難？",
+   "src": "工商時報",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wQWdIZVlpRHlvRFJ4Q04yZWZ4WkRpRGZhRFZiQ1NtWm5FZUtsSmhPVTdxV3ZKeF9TR2ZpSXFkckZwcGM5UkExSHZEbkJyN1QwZFFiWVA1RWZfcE1iS0xv?oc=5",
+   "pub": "Thu, 31 Dec 2026 02:07:00 GMT"
+  },
+  {
+   "title": "美國民主黨擬加強AI監管 馬斯克等五大科技巨頭掌門人將出席國會聽證會",
+   "src": "RFI",
+   "link": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxQMVRQUi1fb2szSERqUU5FMjFjVXFobEdSSDc2a1NzYVdaazhqeTE2SFJoSWZKdXBjckszZVZGeFB1SVlWajVEcDJsQWJlRWVrQzVabTNvd2VtcGFWTWZ2YlppYy1uNktLMEtHQkIxeDcxU0FoZG5zN05PY3RQcUpGcjFOeThmbUxzTE4wTGRPVEswSC1aa0dZeHBHc2gzaWNKOUJVRUFLQktjOF9JQXlOc0dzakZYbGVxNk43SU9PYUNKV3NOYUhpbXFTUGlILXlabURkWGNnb2UydXJFYlRwM1VfdF94UGVKeTNORTZOUnJKUFRlYWVENkZmTnZBY3hJY2dsZlR5dUFLV0hrbk1OZnAzcGtMTmpuWWQzZlppOXVxMERwY2FyYnA0YmZfaktlTk1RdkhjcDd5U1d1THJVODBFUFFQMVRpUHdwRVBfOG8ybEVtVVVfenJSQk1SNmw4U2dweW5VVVJhMlhkUkNzSWItd2FRVjROQXFrb1lIUHRHWnVFWW1ZMHV5dXNaWVQwWThCRXFFMmk0VGpDT01raHhzWEEtVzh5REt2Y0VGeE1VZ1kwVC1kaW43OVFzcjl6eDJhdk1BQVpicm9id2Z0UkZOQ01tNUU?oc=5",
+   "pub": "Tue, 29 Dec 2026 21:36:29 GMT"
+  },
+  {
+   "title": "川普擬元旦將加拿大汽車及零組件關稅 調高至50%",
+   "src": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WZmhYNzhnc19scDhLRjgtRjF6Nno0SWNJcUpVTjdBY2xvOHUwaEVYSEplUWlLU2pIVlFZSHo2RWdyeGxOYU9qd0xHY0Jyd2tJY2F5Y2VIaDA3ZXNCbzVR?oc=5",
+   "pub": "Tue, 29 Dec 2026 03:26:00 GMT"
+  },
+  {
+   "title": "自由廣場》英國碳關稅上路，台灣出口產業準備好了嗎？",
+   "src": "自由評論網",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ZRDFKdmNYWHRZUzQ4YkhCcGdxWU9wU0U1a0E4OFlaTTI3MHlQZk1nR2NFM08tbW1jRnI1dFNxd2xMa2w3SGY0N3ZERTdwWWdBZzdQYVZYa1rSAV5BVV95cUxNMkp3ak5KTWI4cnZZcmpMUGtGTllsTEs3ekZlWWQ3RGxMa1pNRnRqVnNiS3I2Q01lM0FfOHZlYl80d3JNeFF3N2ZWWjI5NlQ4Rm9TdHI4U1I0MVRjLXhB?oc=5",
+   "pub": "Wed, 30 Dec 2026 21:30:00 GMT"
   },
   {
    "title": "美國關稅退款破千億美元 聯準會調查僅16%企業降價回饋 - 商傳媒",
@@ -163,28 +175,16 @@
    "pub": "Mon, 28 Dec 2026 00:21:32 GMT"
   },
   {
-   "title": "川普關稅倒數！加拿大汽車、零件稅率恐翻倍至50％ 豐田、本田首當其衝- 國際",
-   "src": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12cDFfdXFQTE91NHkybW1QS1FvWWpMYVdobjNVUjZnUkpFYVdnYjM3eFU0N1N4R0R5VWxxUzl4SndFNGZFeDVjaG05UUJyR0p1dUpBczdPanRfcVNMRmdn?oc=5",
-   "pub": "Tue, 29 Dec 2026 00:51:00 GMT"
-  },
-  {
-   "title": "關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場",
-   "src": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOVEVBODlIM1lSX2drbWVjRlljcnV4enY2MWpLM3Z0SGdXSVF4MFdPczZuWmIxVVVZR1BCQWNnMkJaejZXdmlJVEhfZmdVV2RvNzdlWmF2YnQwYXB1ZnRVQ2ROczBBTTNYQ0tYUFpqeUVIUmg4NFpaZjZxWTFuTmRGQThBWGY2MTlpZUhNNVJBbGNPWkxLNU9wZ1ZZZmZkM3BoY3pNZFMwa1A5MHIyMzRIU0dVTTBBSk9ZaEtRUE1ZcFpqWUJMdkJib0hpU0hDTjJ4MWdPZFU3OHlicXcwLUU4OFMzWk5PaDhwbTB6NTNNTzNqSmpTSmt1a3pIejFxMUJoZWJ2UlhxQ1Rhc192eldld2tqWUt1WU9OZEEwbTNWRlNrdG5PYk5aUHhhbUZWWHJlQW9YSjhaWTBGcGFsRFBOLTF1d3ByQVJ3bjhUR0E3NGVqenBWT0taYnNZN1dmUW5lZVc5Vk1yalVJSmhaQW03VnM2M1hnejlQOFJqM1EtZlA4RnA4WnVCODR0NHJodnQ0TVlmekp4YmxZRkgyVTBGUS1ZclB4S1pDU3VQMlhn?oc=5",
-   "pub": "Fri, 25 Dec 2026 11:23:38 GMT"
+   "title": "美國關稅退款破千億美元 聯準會調查僅16%企業降價回饋",
+   "src": "理財周刊",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4REZWdEZuanJ5R1l1cndJRTVsUkY4aEJoR3Z5bFo2aWVHbVM0YS0xRWlLWkhJdV9IM3JaeEE0OTBlNlFFSjNPWFRhd01tUm92Rk1CLXUtd3RrVG1hcTV4TjUxUFREY1BFTFhwbHJZTXA?oc=5",
+   "pub": "Mon, 28 Dec 2026 00:49:52 GMT"
   },
   {
    "title": "川普關稅擋不住AI狂買！美國11月商品貿易赤字衝1627億美元創紀錄 第4季成長恐剩0.8%",
    "src": "鉅亨網",
    "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9RLUtCc3AtTXZOUk05Z1dxWUFGUEN0REZ0b1FCdkRaYk9NWlI1WGNaSWlTZlRfN3lVWEZFMzRrLVJQSkpKOEVNYzVrWDNLQlE?oc=5",
    "pub": "Mon, 28 Dec 2026 21:02:16 GMT"
-  },
-  {
-   "title": "川普關稅吸金有副作用！歐洲築貿易高牆恐擋美企海外財路| 全球財經| 全球",
-   "src": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1ZamtqMXVueEpqS0hBdGFQbGFodzc4VDluejdkQ1Qwd0NHaUFrSzZFVS1qbklyUVMwVkYzaC1VSlpRWGx2Q1FKbksxcFQxVHhm?oc=5",
-   "pub": "Mon, 28 Dec 2026 02:25:53 GMT"
   }
  ]
 }

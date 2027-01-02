@@ -1,54 +1,9 @@
 {
- "updated": "2027-01-01T11:01+08:00",
+ "updated": "2027-01-02T10:49+08:00",
  "ff": [
   "thisweek.json"
  ],
  "events": [
-  {
-   "t": "2026-12-30T23:30+08:00",
-   "c": "USD",
-   "i": "Low",
-   "n": "EIA 原油庫存",
-   "en": "Crude Oil Inventories",
-   "f": "0.5M",
-   "p": "0.8M"
-  },
-  {
-   "t": "2026-12-31T03:00+08:00",
-   "c": "USD",
-   "i": "High",
-   "n": "FOMC 會議紀要",
-   "en": "FOMC Meeting Minutes",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-31T08:00+08:00",
-   "c": "JPY",
-   "i": "Holiday",
-   "n": "休市",
-   "en": "Bank Holiday",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-31T15:02+08:00",
-   "c": "EUR",
-   "i": "Holiday",
-   "n": "German Bank Holiday",
-   "en": "German Bank Holiday",
-   "f": "",
-   "p": ""
-  },
-  {
-   "t": "2026-12-31T21:30+08:00",
-   "c": "USD",
-   "i": "Low",
-   "n": "初請失業金人數",
-   "en": "Unemployment Claims",
-   "f": "188K",
-   "p": "181K"
-  },
   {
    "t": "2027-01-01T08:00+08:00",
    "c": "JPY",
@@ -115,10 +70,10 @@
  ],
  "news": [
   {
-   "title": "川普對精煉銅加徵關稅！銅價急漲，哪些企業有望受惠？(FCX、RIO、SCCO)｜美股評析｜豐雲學堂2026 年 12 月",
+   "title": "川普銅關稅元旦上路！精煉銅課15%、2028 年翻倍至30%，台股線纜股第一銅攻漲停｜股市話題｜豐雲學堂2026 年 12 月",
    "src": "永豐金證券",
-   "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPY0JvSmgyWkZwMVNBVElHUFZ0T1FQNWJPR2hGMmFvb2N3YkRXRnM5QjBKZWdWZXhYMmo5SnV1d015MzdxTGJFRERaUWFtb2ZTWXgzQVNHR0V6bHNGMzlSMUMtMUtlRXVmd3haZEtGekp4T3hhVXViaUN2MC1fRm9MQzgzVFRVSHRiTnBRT1JWLTluUzhoa3RKTXBnQ1U0YWNLZ1ZrRWNyM3FfQWxhV1JRNF82aEFGR3otSXF3QnFhRzVlUXlVTi1qOE1ya0dWSEktTnlpQTJXaHM4NWlKakVnTVo2YkRwRXhyeE1sQTdheldqVGN4Ykp0QlBGT1Nzc3VuMHJxcWFpb3NLQkpEb2J0TUU5NHNkbndUem1yVlUxQTlEQVZQcVFjbTAyeFhIYUp0NENCMTkzSTJUMl84RE1qZjdzMzhTNlZqZkdTcjY4NzBkS0JKdnZIdi1SelJGa1NYVTJHYWNUMmhOeVk5SFhya2lXemhfdW1jM0dhZjlGMW9lS1lkbnNicnBLS2NIODRwQW5ETEV6TU5YempMWUdySDFDMXJOaGFKb0huOFdsbTg0cmFqaTRpQ3YtOEVveHpuZzRFNmlHRDdwQVpyQXBaWGctSFE?oc=5",
-   "pub": "Thu, 31 Dec 2026 08:17:49 GMT"
+   "link": "https://news.google.com/rss/articles/CBMikwRBVV95cUxOZ3JtTlJGbEpJVUJOdlJSN2Z1WnJKcmpseWlBU2otTXpLbE5CYXhvQTZKMUE2UGtOY2FOMElaU1ZtSU9XQmJXRmNMRFpaeUZNRDFHeTZycUcySUZFM0J5d1VGanpLc2lWdk5jTXFRV2JILVJKRGkzMEpLY0lnOHRjX3FfMngwRzN6djI3QmNzWnVjZmpqZ2xvZ2FWS2dYYWhNdmh5OWVObkwwb3ZpbEFRZ01HR1ZkTE5kMTdSSVZFNzQwSjcta2EzUmZtMXBsZVBfc2FmTDlwMWJ4bEM0X0wzZlR2b1dOOVlocGhySEZwSEJEVU1iX2VZaXdYQzJzTUN5X1RvV1ZfQW5Yd3p2YWZaQld0dTc4eHRmRDQ1b0pQQnRkeWtsMVZ4SHVETmw1aWNTeTJfWF9YUUY0VUlZYi1ZWG5JX1V6cmlReFRkSzU1MEtubmVEUzd4Tm1QYUNBTXZlU2t3NWpoWllnZk5YWnpWeng1dmY0OWZZa2k3YU1Cb2pDNldGVmV3eG95Vkd0UkJhMFNYRUhvdkRDUzItWWtacG5XM19vQ05WdHpwVVItN0NhaktjRHRKMmZJZVFiTDlFWkpXeU4ta3pram5yWHRPRmNTSVl4Rnh0TlVtWEowUjNrYzJlUmE3SmxVTmc1OVpsY3EycnNYUkI0b3NBNDhmcEpfaUdiQUk4aEV1TjFZNjZ5RlE?oc=5",
+   "pub": "Thu, 31 Dec 2026 17:57:36 GMT"
   },
   {
    "title": "明年15%後年翻倍！ 川普拍板精煉銅關稅 第一銅亮燈攻漲停",
@@ -133,16 +88,22 @@
    "pub": "Tue, 29 Dec 2026 05:40:05 GMT"
   },
   {
-   "title": "川普對加拿大汽車課35%關稅業界酸：課死自己、便宜中國| 全球財經| 全球",
-   "src": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5DbHpzMzlZbjFkdWtkZG85RTZEcXc2UDBHakxLVlBLSTRPUURIbGxCUUZUTTRfSFZnVWlNQmZQWTdrWVBOdkdkdU5CTkFIOFRL?oc=5",
-   "pub": "Thu, 31 Dec 2026 23:48:45 GMT"
+   "title": "川普對進口精煉銅課徵15%關稅全球銅價飆漲供應恐更吃緊| 國際",
+   "src": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBndURqdDlKbVJmZ09uVXZXc0RlQ1hUdVZxbzJILUhpZjlhUUhuV3k4WV9vMGZ4ZFQ0OTh5R1A5VjBNTW9OS2d3RUZfdThxcS04c09lT0RhaEFUVzZjYkVJ?oc=5",
+   "pub": "Fri, 01 Jan 2027 00:16:00 GMT"
   },
   {
-   "title": "川普拍板精煉銅關稅！2027元旦起課15％、2028年翻倍至30％",
-   "src": "工商時報",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9PczJZdUMyakdNRUtXUFE4bVRVT0pROGhVRGNMQlJ0VnAtY1M5SlVEWnVpSVRFd09nR3VIV2ZCQ1FNV0RCMV9hcFJWLUxCa3ZMV1JFY2hmZld6cEYtbEJ3?oc=5",
-   "pub": "Thu, 31 Dec 2026 03:48:00 GMT"
+   "title": "川普拍板精煉銅關稅 明年15%後年30% 紐約銅價一度飆18% | 國際焦點 | 國際",
+   "src": "經濟日報",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ES3BqeEprZHdLRjhnYUh6QXZiWFdIWl9XSkdsdWdJYmR3bE1zd3VoSzVtZjdJYkszbjU5SzNQcGFTTS16SjZ3YTBwVVVVRVlUa2pxMmx5dzFtZw?oc=5",
+   "pub": "Thu, 31 Dec 2026 05:56:33 GMT"
+  },
+  {
+   "title": "川普關稅大逆襲：美中歐加全面緊繃 全球貿易戰2027再升級",
+   "src": "CMoney投資網誌",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSkhIZTkzQmhfQVdDaHpZazZjVXVrMHhHakNUcWdVTG8zU2k0M29WNkh2akZnZlFqRGQwLXhmUkFIYlpLRGs0a0lRS2ZUeGR6MThhQ1dDdGUxNzRxeVVMMmgwM0E4b3F4UlhRaDVXWHR5d0hoN1ZvT1RHMHE5QmpFY1FfX0R5c0k2WlRreTBR?oc=5",
+   "pub": "Fri, 01 Jan 2027 13:00:23 GMT"
   },
   {
    "title": "川普拍板精煉銅關稅！2027年課15％、2028年升至30％ 國際銅價飆漲",
@@ -151,22 +112,16 @@
    "pub": "Thu, 31 Dec 2026 07:54:28 GMT"
   },
   {
-   "title": "從一個馬克杯看懂川普關稅戰：貼上「越南製」，不代表擺脫中國供應鏈",
-   "src": "經理人",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5qNnRhN2hCeHVMVzlka3VZUHBkaDA0RV9vTHpsVXYtTUl0cEt6Z1cxcDJQcTYwTkg1RC1DUGpkUmp0OTVvQzBkWE1kYnl2cDhQV0xGdXd3YldFbWdQ?oc=5",
-   "pub": "Thu, 31 Dec 2026 02:10:00 GMT"
-  },
-  {
-   "title": "川普拍板精煉銅關稅 元旦起加徵15%、2028年升至30%",
-   "src": "優分析 UAnalyze",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vQjdGY2tlNGZtcTlhV01KQ1AyU256YWx0OXFGbTJPcHpxUDVhQXZIcklqNFBtRXA0eU9XdG5RLTNWLThtMXRIT2pXaVFBTGJBNHpNM2l3?oc=5",
-   "pub": "Thu, 31 Dec 2026 02:43:00 GMT"
-  },
-  {
    "title": "美國對精煉銅加徵關稅，第一銅（2009）漲停！線纜廠怎麼報價？",
    "src": "口袋證券",
    "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE16YUlWWS00RkRDeHhXWjB0LWRLTGJyYWNqNE8welpjaTdRN0o5OV95OXV0UHdKbmllaWVZMzRXV1pUVVlwR0JwX0JvUk1FeDI0UkhLS0U5Yl91djYxVmNDSnE2SlRCQQ?oc=5",
    "pub": "Thu, 31 Dec 2026 07:09:29 GMT"
+  },
+  {
+   "title": "川普對精煉銅加徵關稅！銅價急漲，哪些企業有望受惠？(FCX、RIO、SCCO)｜美股評析｜豐雲學堂2026 年 12 月",
+   "src": "永豐金證券",
+   "link": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxPY0JvSmgyWkZwMVNBVElHUFZ0T1FQNWJPR2hGMmFvb2N3YkRXRnM5QjBKZWdWZXhYMmo5SnV1d015MzdxTGJFRERaUWFtb2ZTWXgzQVNHR0V6bHNGMzlSMUMtMUtlRXVmd3haZEtGekp4T3hhVXViaUN2MC1fRm9MQzgzVFRVSHRiTnBRT1JWLTluUzhoa3RKTXBnQ1U0YWNLZ1ZrRWNyM3FfQWxhV1JRNF82aEFGR3otSXF3QnFhRzVlUXlVTi1qOE1ya0dWSEktTnlpQTJXaHM4NWlKakVnTVo2YkRwRXhyeE1sQTdheldqVGN4Ykp0QlBGT1Nzc3VuMHJxcWFpb3NLQkpEb2J0TUU5NHNkbndUem1yVlUxQTlEQVZQcVFjbTAyeFhIYUp0NENCMTkzSTJUMl84RE1qZjdzMzhTNlZqZkdTcjY4NzBkS0JKdnZIdi1SelJGa1NYVTJHYWNUMmhOeVk5SFhya2lXemhfdW1jM0dhZjlGMW9lS1lkbnNicnBLS2NIODRwQW5ETEV6TU5YempMWUdySDFDMXJOaGFKb0huOFdsbTg0cmFqaTRpQ3YtOEVveHpuZzRFNmlHRDdwQVpyQXBaWGctSFE?oc=5",
+   "pub": "Thu, 31 Dec 2026 08:17:49 GMT"
   },
   {
    "title": "美國元旦起對進口精煉銅課15%關稅！2028年升至30% 紐約銅價一度飆18%",
@@ -175,16 +130,16 @@
    "pub": "Thu, 31 Dec 2026 04:42:13 GMT"
   },
   {
-   "title": "川普跨年前再祭關稅大刀！元旦起精煉銅課徵15%、後年翻倍 上海銅價飆9%漲停",
+   "title": "美國開徵15%精煉銅關稅 期貨盤中飆漲近18%重燃通膨疑慮",
    "src": "Yahoo股市",
-   "link": "https://news.google.com/rss/articles/CBMizANBVV95cUxQcDJOZlNRUVZkcTBhNXZlalUyWEJZeDBaelY0YlRyZXk3MVBwVFExQTRGcFNhOHdIYzBwd3RfbGZ0VkRYVlZiYm5Edkx0bmdDeUFIZnFOcUJuTkFxb1R3VVFsLTZteHF6NS1ZYkM5ZjRNR3BmV2xrdjhpNzFEYzMyN1NxV2tMUEpLVTAtdHJsdHE4YnEtNExRWW1aNDVQNFhyRzZjTTlHRlBXSTNsRGVyM1RMbTdNQ0cyU01FUkg4TmFVaFU2bW1iM2k3bEtBTU1Wb1NqTXBDcFpKX19XY052S2hCaFB3dnIwNDVOMHg3aVY2NXFTeFVuWnVtSUtYTDYzcWhaaWFlZzd5ajZjRFNOVndoeW1IMzltVExIazFtdEhwNjhIVGRDMVhPTHR5M2VEWG41NHRRUU1iMkNncVQ2OTY0Q0dMX3VrOXNoWE9Majh6SUpGVEM3eWpWTW1UZEVUUHFYT05xaEFSVzZlcm90TFdPamV5R1l2dzJlU3pNc1cyQXVDZW9fZXQyWmdzbkE2ak85YzJzOGtFRXpxV04tMVBPRDliQ2xRX0FDa19VZ1hPRm9OdENFMjJYQXF3bDhLTF9hTldxLUNvT2xK?oc=5",
-   "pub": "Thu, 31 Dec 2026 11:50:00 GMT"
+   "link": "https://news.google.com/rss/articles/CBMi7AJBVV95cUxQYmdKZVlxSGVRUlQ0SUJhNUZOM3BzR1VJZk5SdzVWSm9oV1JLSnU0WTdJZGRvMXpYazVSc1pXTHllTnZ3RnFsZHZBUXFSOFg4d2hsbXRpVUVETFpYSklQTVk5NHp6RHdBQ3lPUS1GVl9UOFBNWVU3aHlsMXlScU9NN2E1VTk1N3hRWmRJc0tTSmNLS0ZGdDBIOVlreGVuSmdkYjZ0TzFkM1dnYkg0TWxLVXQ3OWJvbnZZdG5WOGZncmhISUxSRWV4U2xFbXR6U1B1ajRxRDNaaUloOWxIWDVBOTkwLVczUW85X29KMzByTjFKTTQ2anpxOVlyMkt0dWFvVjhOTHBUZHpFOHdFOHV5TXA0SzBKRTdaOXlrQmxRT0diY2dySTBuSWtpX3BaTERrOHlGZVZmVXpGWm1kc3JTUWJSb295UzFocW1HdFVpOWlMOHhUc0lGRUphWnVMVGEwMHQ3RXlwZG01Z2N1?oc=5",
+   "pub": "Fri, 01 Jan 2027 04:04:41 GMT"
   },
   {
-   "title": "川普對進口精煉銅課徵15%關稅全球銅價飆漲供應恐更吃緊| 全球財經| 全球",
-   "src": "UDN",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zU1N0Vzl6Z1hDdk5LdE5kcmR3SmFfUEQwX2hpVjNHNllGTngxWHRLQUZjZWhwSWtLaDhVdjhQS1Jxc0JNRGVNUnhsRGxfWF93?oc=5",
-   "pub": "Fri, 01 Jan 2027 01:19:50 GMT"
+   "title": "川普跨年夜出招 關稅伊朗古巴議題全包",
+   "src": "中央社 CNA",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94bkl3V1hmdGcwRF9yXzhqZ1h1ZzQ4RkFSLTBDNHppbGNtTUVMdGpvdFBYZ25nLUxRMm1oUV9Ec0dzYV9DSkVhUkhCeFAzVElJMTRR?oc=5",
+   "pub": "Fri, 01 Jan 2027 09:04:18 GMT"
   }
  ]
 }
